@@ -22,7 +22,7 @@ function boot(signOutResult, extraStore = {}, con = console) {
     localStorage: { getItem: k => store[k] ?? null, setItem: (k, v) => { store[k] = v; }, removeItem: k => { calls.removed.push(k); delete store[k]; } },
     document: { addEventListener: (t, f) => { if (t === 'click') clickHandler = f; }, hidden: false },
     navigator: { userAgent: 'node' }, location: { origin: 'x', pathname: '/', href: 'x', reload: () => { calls.reloads++; } },
-    console: con, setTimeout, clearTimeout, Date, JSON, Promise, Map, Set, CNHTracker: require('../static/tracker_core.js'),
+    console: con, setTimeout, clearTimeout, setInterval: () => {}, Date, JSON, Promise, Map, Set, CNHTracker: require('../static/tracker_core.js'),
   };
   vm.createContext(ctx);
   vm.runInContext(src, ctx);
@@ -59,7 +59,7 @@ function bootDelete({ confirmed, rpcError }) {
     document: { addEventListener: (t, f) => { if (t === 'click') clickHandler = f; }, hidden: false },
     navigator: { userAgent: 'node' }, location: { origin: 'x', pathname: '/', href: 'x', reload: () => { calls.reloads++; } },
     confirm: () => confirmed, alert: (m) => { calls.alerts.push(m); },
-    console, setTimeout, clearTimeout, Date, JSON, Promise, Map, Set, CNHTracker: require('../static/tracker_core.js'),
+    console, setTimeout, clearTimeout, setInterval: () => {}, Date, JSON, Promise, Map, Set, CNHTracker: require('../static/tracker_core.js'),
   };
   vm.createContext(ctx);
   vm.runInContext(src, ctx);

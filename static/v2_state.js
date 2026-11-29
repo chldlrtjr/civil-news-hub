@@ -5,7 +5,7 @@ const savedListeners = [];
 try { JSON.parse(localStorage.getItem('cnh-saved') || '[]').forEach(id => saved.add(id)); } catch(e){}
 let savedUid = null, savedWriteT = null, savedWriting = false, savedAgain = false, savedRetryMs = 0;
 // savedPulled: 로그인 후 첫 불러오기 전엔 저장 금지(다른 기기 기록 보호) / savedDirty: 올릴 변경이 남아 있음
-let savedPulled = false, savedDirty = false;
+let savedPulled = false, savedDirty = false, savedGen = 0;  // savedGen: 이 탭에서 바꾼 횟수
 // 이 브라우저의 북마크·진행 카드가 어느 계정의 사본인지 (비로그인 때 모은 목록이면 없음)
 const SYNC_UID_KEY = 'cnh-saved-uid';
 const syncedUid = () => { try { return localStorage.getItem(SYNC_UID_KEY); } catch(e){ return null; } };
@@ -15,7 +15,7 @@ let tracked = [];
 try { const t = JSON.parse(localStorage.getItem('cnh-tracked') || '[]'); if (Array.isArray(t)) tracked = t; } catch(e){}
 function storeTrackedLocal(){ try { localStorage.setItem('cnh-tracked', JSON.stringify(tracked)); } catch(e){} }
 function persistTracked(){
-  savedDirty = true;
+  savedDirty = true; savedGen++;
   storeTrackedLocal(); notifySaved();
   clearTimeout(savedWriteT); savedWriteT = setTimeout(writeSavedRemote, 300);
 }
@@ -60,7 +60,7 @@ function capSynced(){
   notifySaved();
 }
 function persistSaved(){
-  savedDirty = true;
+  savedDirty = true; savedGen++;
   storeSavedLocal(); notifySaved();
   clearTimeout(savedWriteT); savedWriteT = setTimeout(writeSavedRemote, 300);
 }
@@ -76,14 +76,15 @@ async function pullSavedRemote(){
   const uid = savedUid;
   if (!uid) return;
   if (savedPulled && (savedWriting || savedDirty)) return;  // 올릴 변경이 먼저: 옛 사본으로 덮지 않게
+  const gen = savedGen;
   const { data, error } = await SB.from('user_saved').select('ids, tracked').eq('user_id', uid).maybeSingle();
   if (uid !== savedUid) return;  // 기다리는 사이 로그아웃·계정 전환: 옛 계정 목록을 다시 쓰지 않게
   if (error){ console.warn('북마크 불러오기 실패:', error.message); return; }
   const firstPull = !savedPulled;
-  if (!firstPull && (savedWriting || savedDirty)) return;  // 기다리는 사이 누른 변경이 먼저
+  if (!firstPull && (savedWriting || savedDirty || gen !== savedGen)) return;  // 기다리는 사이 누른 변경이 먼저(이미 올렸어도 이 응답은 옛 것)
   savedPulled = true;
   const remote = data && Array.isArray(data.ids) ? data.ids : [];
-  const before = [...saved].join('\n');
+  const before = [...saved].join('\n'), beforeTracked = tracked;
   const owner = syncedUid();
   if (owner && owner !== uid){ saved.clear(); tracked = []; storeTrackedLocal(); }  // 다른 계정의 사본은 섞지 않아요
   // 비로그인 때 모은 목록만 로그인할 때 계정에 합쳐요. 이미 이 계정의 사본이면 계정 목록이 기준
@@ -99,7 +100,8 @@ async function pullSavedRemote(){
   if (!CNHTracker.sameTracked(mergedTracked, tracked)){ tracked = mergedTracked; storeTrackedLocal(); }
   if (saved.size !== remote.length || trackedChanged) writeSavedRemote();
   else savedDirty = false;  // 합친 결과가 계정과 같으면 올릴 게 없어요 (남겨 두면 탭 복귀 불러오기가 계속 건너뛰어짐)
-  notifySaved();
+  // 바뀐 게 없으면 다시 그리지 않아요: 주기 불러오기마다 열어 둔 메뉴·스크롤이 초기화되지 않게
+  if (firstPull || tracked !== beforeTracked || [...saved].join('\n') !== before) notifySaved();
 }
 if (SB){
   SB.auth.onAuthStateChange((event, session) => {
@@ -116,6 +118,9 @@ if (SB){
   // 다른 기기에서 바꾼 북마크는 이 탭으로 돌아올 때 가져와요
   // 못 올린 변경이 남아 있으면 불러오기보다 먼저 올려요 (불러오기는 그동안 건너뛰어져요)
   document.addEventListener('visibilitychange', () => { if (!document.hidden) (savedDirty && savedPulled ? writeSavedRemote() : pullSavedRemote()); });
+  // 화면을 켜 둔 채로도 다른 기기의 변경이 들어오게 10초마다 확인해요
+  // shortcut: 주기 확인이라 최대 10초 늦어요. 즉시 반영이 필요하거나 사용자가 늘면 Supabase Realtime으로
+  setInterval(() => { if (!document.hidden) pullSavedRemote(); }, 10000);
 }
 // 계정 사본은 서버에 남아서 다시 로그인하면 돌아와요
 function clearAccountLocal(){

@@ -10,7 +10,7 @@ const Tracker = require('../static/tracker_core.js');
 
 function boot(block, remoteRow, initialStore = {}, opts = {}) {
   const calls = [];
-  let authCb = null, clickH = null, visH = null;
+  let authCb = null, clickH = null, visH = null, pollH = null;
   let failUpserts = opts.failUpserts || 0;
   let resolveSelect;
   const fakeSB = {
@@ -28,10 +28,11 @@ function boot(block, remoteRow, initialStore = {}, opts = {}) {
     navigator: { userAgent: 'node' }, location: { origin: 'x', pathname: '/', href: 'x' },
     matchMedia: () => ({ matches: false }), console, setTimeout, clearTimeout, Date, JSON, Promise, Map, Set,
     CNHTracker: Tracker, alert: () => {},
+    setInterval: f => { pollH = f; },
   };
   vm.createContext(ctx);
-  vm.runInContext(block + '\n;this.__t = { get saved(){ return saved; }, get tracked(){ return tracked; }, set tracked(v){ tracked = v; }, persistTracked, persistSaved, trackRemove, pullSavedRemote };', ctx);
-  return { ctx, calls, store, login: () => authCb('SIGNED_IN', { user: { id: 'u1', user_metadata: {} } }), emit: (ev, s) => authCb(ev, s), resolveSelect: () => resolveSelect(),
+  vm.runInContext(block + '\n;this.__t = { get saved(){ return saved; }, get tracked(){ return tracked; }, savedListeners, set tracked(v){ tracked = v; }, persistTracked, persistSaved, trackRemove, pullSavedRemote };', ctx);
+  return { ctx, calls, store, login: () => authCb('SIGNED_IN', { user: { id: 'u1', user_metadata: {} } }), emit: (ev, s) => authCb(ev, s), resolveSelect: () => resolveSelect(), poll: () => pollH(),
     click: auth => clickH({ target: { closest: () => ({ dataset: { auth } }) } }), visible: () => visH() };
 }
 const tick = (ms = 0) => new Promise(r => setTimeout(r, ms));
@@ -203,4 +204,32 @@ test('[static/v2_state.js] 계정에 올릴 때 북마크·진행 카드를 DB �
   assert.equal(up.tracked.length, 200);
   assert.equal(b.ctx.__t.saved.size, 1000);  // 이 브라우저 사본도 같이 잘라야 다음 불러오기 때 또 올리지 않아요
   assert.equal(b.ctx.__t.tracked.length, 200);
+});
+
+test('[static/v2_state.js] 화면을 켜 둔 채로도 다른 기기의 저장이 들어오고, 바뀐 게 없으면 다시 그리지 않아요', async () => {
+  const row = { ids: [], tracked: [] };
+  const b = boot(V2, row);
+  b.login(); await tick(5); b.resolveSelect(); await tick(20);
+  let renders = 0;
+  b.ctx.__t.savedListeners.push(() => renders++);
+  b.poll(); await tick(5); b.resolveSelect(); await tick(5);
+  assert.equal(renders, 0);
+  row.ids = ['PHONE'];  // 휴대폰에서 저장
+  b.poll(); await tick(5); b.resolveSelect(); await tick(5);
+  assert.deepEqual([...b.ctx.__t.saved], ['PHONE']);
+  assert.equal(renders, 1);
+  b.ctx.document.hidden = true;
+  const selects = b.calls.filter(c => c[0] === 'select').length;
+  b.poll(); await tick(5);
+  assert.equal(b.calls.filter(c => c[0] === 'select').length, selects);
+});
+
+test('[static/v2_state.js] 불러오는 사이 저장이 끝나도 늦게 온 옛 응답이 덮지 않아요', async () => {
+  const row = { ids: ['OLD'], tracked: [] };
+  const b = boot(V2, row);
+  b.login(); await tick(5); b.resolveSelect(); await tick(20);
+  b.poll(); await tick(5);  // 응답은 아직
+  b.ctx.__t.saved.add('NEW'); b.ctx.__t.persistSaved(); await tick(400);  // 그 사이 저장 완료
+  b.resolveSelect(); await tick(20);
+  assert.deepEqual([...b.ctx.__t.saved].sort(), ['NEW', 'OLD']);
 });
