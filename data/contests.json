@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-11-30 15:01:09",
-  "last_updated_display": "11월 30일 15:01",
-  "total_count": 32,
-  "featured_count": 32,
+  "last_updated": "2026-11-30 16:01:07",
+  "last_updated_display": "11월 30일 16:01",
+  "total_count": 33,
+  "featured_count": 33,
   "categories": [
     "ALL",
     "토목",
@@ -709,6 +709,35 @@
       "dday_info": {
         "text": "D-11",
         "days": 11,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-220470",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "[현장실습지원센터] 2026 산학협력현장실습 우수수기 공모전 개최 안내",
+      "organizer": "현장실습지원센터",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.30 ~ 12.13 (23:59 마감)",
+      "deadline_date": "2026-12-13",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "﻿ ■ 개요 - 접수기간: 2026.12. 7.(월) 00:00 ~ 12.13.(일) 23:59 - 응모대상: 2025학년도 2학기·동기, 2026학년도 1학기·하기 산학협력현장실습을 이수한 학생 중 재학생 - 응모방법: 현장실습지원센터 홈페이지 내 [우수수기 신청] 메뉴를 통한 온라인 접수 ■ 모집분야 - 수기문: 붙임 파일 의 서식으로 작성한 산학협력현…",
+      "link": "https://www.jbnu.ac.kr/web/Board/220470/detailView.do",
+      "image": "",
+      "is_active": true,
+      "track": "campus",
+      "dday_info": {
+        "text": "D-13",
+        "days": 13,
         "is_urgent": false,
         "is_closed": false
       }
