@@ -1,7 +1,3 @@
----
-name: madia-design
-description: 웹 UI를 만들거나 고칠 때 이 디자이너의 기준으로 판단하기 위한 스킬
----
 
 # Madia Design(마디아 디자인) 웹 UI 디자인 스킬
 
