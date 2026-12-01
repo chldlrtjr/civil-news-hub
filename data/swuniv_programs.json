@@ -1,7 +1,26 @@
 {
-  "updated_at": "2026-12-01 13:01",
-  "total_count": 1,
+  "updated_at": "2026-12-01 14:01",
+  "total_count": 2,
   "programs": [
+    {
+      "id": "VcWVuzjk8FNd",
+      "title": "2026학년도 하반기 J-Point 장학생 선발",
+      "category": "선발/장학",
+      "thumbnail": "https://swuniv.jbnu.ac.kr/r/VcWUh5vUZRc4?t=1796101299",
+      "link": "https://swuniv.jbnu.ac.kr/main/jbnusw?gc=Program&do=view&page=1&program_id=VcWVuzjk8FNd",
+      "raw_status": "신청하기",
+      "status": "접수중",
+      "dday": "D-6",
+      "days_left": 6,
+      "deadline_date": "2026-12-07",
+      "activity_period": "26.12.01(화) ~ 26.12.18(금)",
+      "apply_period": "26.12.01(화) ~ 26.12.07(월)",
+      "location": "-",
+      "capacity": "무제한",
+      "point": "-",
+      "source": "program_board",
+      "collected_at": "2026-12-01 14:01"
+    },
     {
       "id": "VJOBioAdVu0j",
       "title": "2026 SW전공생을 위한 실전모의면접 컨설팅 운영 안내",
@@ -19,7 +38,7 @@
       "capacity": "상세 공고 참조",
       "point": "-",
       "source": "notice_board",
-      "collected_at": "2026-12-01 13:01"
+      "collected_at": "2026-12-01 14:01"
     }
   ]
 }
