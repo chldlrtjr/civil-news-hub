@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01 23:01",
-  "last_updated_display": "2026년 12월 01일 23:01",
+  "last_updated": "2026-12-02 00:01",
+  "last_updated_display": "2026년 12월 02일 00:01",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 34,
+  "total_count": 32,
   "failed_sources": [],
   "categories": [
     {
@@ -23,76 +23,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "alio-307106",
-      "source": "잡알리오",
-      "company": "한국수자원공사",
-      "company_type": "공공기관",
-      "category_id": "public",
-      "category_name": "공기업·공공기관",
-      "title": "[한국수자원공사] (재공고) 청송권지사 청송현대화사업팀 특수직(기술관리_건설사업) 채용 공고",
-      "fields": [
-        "사업관리",
-        "건설",
-        "기계",
-        "전기.전자",
-        "정보통신",
-        "환경.에너지.안전"
-      ],
-      "career": "신입·경력",
-      "is_intern": false,
-      "intern_type": "",
-      "civil_match": "건설 분야 · 공고문 확인",
-      "location": "경북",
-      "period": "2026.11.17 ~ 2026.12.01",
-      "deadline_date": "2026-12-01",
-      "tags": [
-        "건설 분야 · 공고문 확인",
-        "비정규직",
-        "1명"
-      ],
-      "link": "https://k-water.recruiter.co.kr/",
-      "summary": "□ 연령, 성별, 학력 제한 없음 □ 남자의 경우 병역필 또는 면제자(병역특례 근무중인 자 제외) □ 우리 공사 인사규정에 의한 결격사유가 없는 자 □ 채용예정일부터 현업 전일근무가 가능한 자",
-      "steps": [
-        "1차 전형",
-        "인성검사",
-        "2차 전형",
-        "인성면접",
-        "실무면접"
-      ]
-    },
-    {
-      "id": "w24-186270",
-      "source": "고용24 공채속보",
-      "company": "한국동서발전",
-      "company_type": "공기업",
-      "category_id": "public",
-      "category_name": "공기업·공공기관",
-      "title": "2027년 상반기 신입직원 (대졸수준(일반/보훈) 및 고졸) 채용공고",
-      "fields": [
-        "[경영관리] 사무 상경 外"
-      ],
-      "career": "신입",
-      "is_intern": false,
-      "intern_type": "채용형",
-      "location": "울산",
-      "period": "2026.11.24 ~ 2026.12.01",
-      "deadline_date": "2026-12-01",
-      "tags": [
-        "정규직전환형",
-        "기간제",
-        "공기업"
-      ],
-      "link": "https://ewp.saramin.co.kr/service/ewp/4037/applicant/apply/recruit_default.asp",
-      "summary": "[경영관리] - 사무 상경 / 사무 법정 [발전운영관리] - 발전기계 / 발전전기 / 화학 [건설공사관리] - 토목 / 건축 ※ 모집분야별 상세 내용은 채용 홈페이지 및 채용 홈페이지 내 직무기술서 첨부파일을 참조하시기 바랍니다.",
-      "steps": [
-        "서류전형",
-        "필기전형",
-        "자기소개서 제출 및 평가",
-        "면접전형",
-        "신체검사, 신원조회 등"
-      ]
-    },
     {
       "id": "alio-307211",
       "source": "잡알리오",
