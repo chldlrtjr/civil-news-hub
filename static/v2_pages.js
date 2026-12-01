@@ -145,7 +145,7 @@
     // 종류 이름은 여러 종류가 섞이는 화면(홈·저장·검색·마이)에서만
     const kindTag = ['home', 'saved', 'search', 'my'].includes(ui.route) ? `<p class="dt-kind">${KIND_NAME[kind]}</p>` : '';
     return `<article class="dt">${kindTag}<h2 class="dt-t"${titleId ? ` id="${titleId}"` : ''}>${esc(kind === 'job' ? x.role : x.title)}</h2>${meta ? `<p class="dt-meta">${esc(meta)}</p>` : ''}`
-      + `${media}${rows.length ? `<dl class="dt-dl">${rows.join('')}</dl>` : ''}${lede}${blocks.join('')}${bar ? `<div class="dt-bar">${bar}</div>` : ''}</article>`;
+      + `${rows.length ? `<dl class="dt-dl">${rows.join('')}</dl>` : ''}${media}${lede}${blocks.join('')}${bar ? `<div class="dt-bar">${bar}</div>` : ''}</article>`;
   }
 
   /* ---------- 탭마다 무엇을 보여 줄지 (두 화면이 같이 써요) ---------- */
@@ -293,7 +293,7 @@
     const legalLinks = '<p class="acct-legal"><a href="./privacy.html"><b>개인정보 처리방침</b></a> · <a href="./terms.html">이용약관</a></p>';
     const acct = authUser
       ? `<div class="acct-name">${esc(meta.full_name || meta.name || '내 계정')}님</div><p class="acct-hint">저장 목록과 진행 상황이 PC와 휴대폰에서 같이 보여요</p><div class="acct-acts"><button type="button" class="btn" data-auth="logout">로그아웃</button><button type="button" class="btn" data-auth="delete">계정 삭제</button></div>${legalLinks}`
-      : `<h2>로그인</h2><p class="acct-hint">${SB ? '로그인하면 PC와 휴대폰에서 같은 저장 목록과 진행 상황을 봐요' : '저장한 항목은 이 브라우저에 보관돼요'}</p>${SB ? '<button type="button" class="btn pri" data-auth="login">Google 계정으로 로그인</button>' : ''}${legalLinks}`;
+      : `<h2>로그인</h2><p class="acct-hint">${SB ? '로그인하면 PC와 휴대폰에서 같은 저장 목록과 진행 상황을 봐요' : '저장한 항목은 이 브라우저에 보관돼요'}</p>${SB ? '<button type="button" class="btn pri" data-auth="login">구글 로그인</button>' : ''}${legalLinks}`;
     const groups = CNHv2.INTEREST_GROUPS.map((g) => `<div class="h-group"><h3>${g.title}</h3><div class="h-chips">${g.options.map(([v, l]) =>
       `<button type="button" class="h-chip" data-interest="${g.key}:${esc(v)}" aria-pressed="${interests[g.key].includes(v)}">${esc(l)}</button>`).join('')}</div></div>`).join('');
     return { active, recs, savedEntries, segs, body, acct, groups };
@@ -317,7 +317,7 @@
   }
   function mMyHtml() {
     const m = myModel('m');
-    return `<div class="m-head"><h1>마이</h1><p>진행 중인 도전 ${m.active.length}개 · 저장한 항목 ${m.savedEntries.length}개</p></div>
+    return `<div class="m-head"><h1>마이페이지</h1><p>진행 중인 도전 ${m.active.length}개 · 저장한 항목 ${m.savedEntries.length}개</p></div>
       <div class="m-acct">${m.acct}</div>
       <div class="m-fbar m-sticky">${m.segs}</div><section class="m-sec">${m.body}</section>
       <section class="m-sec m-pad"><h2 class="m-h">관심 분야</h2><p class="acct-hint">홈의 "내 관심 분야 새 소식"에 쓰여요</p><div class="me-groups">${m.groups}</div></section>

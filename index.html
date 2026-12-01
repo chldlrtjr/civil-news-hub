@@ -268,8 +268,8 @@ a.h-row:hover .h-t{text-decoration:underline}
 .grp-h span{color:var(--muted);font-weight:500}
 .kws{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:14px;color:var(--muted)}
 .kws > span{margin-right:4px}
-.kw{padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);transition:border-color .3s}
-.kw:hover{border-color:var(--ink)}
+.kw{padding:4px 2px;color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px;transition:text-decoration-color .3s}  /* 검색 링크라 필터 칩과 모양을 다르게 */
+.kw:hover{text-decoration-color:var(--ink)}
 .fold{border-top:1px solid var(--line)}
 .fold summary{display:flex;align-items:center;gap:8px;padding:16px 24px;font-size:14px;font-weight:600;cursor:pointer;list-style:none}
 .fold summary::-webkit-details-marker{display:none}
@@ -465,7 +465,7 @@ a.tk-t:hover{text-decoration:underline}
       <button class="ibtn" type="button" data-theme-toggle aria-label="어두운 화면" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
     </header>
     <nav class="ntabs" aria-label="주요 메뉴">
-      <a href="#home" data-route="home">오늘</a>
+      <a href="#home" data-route="home">홈</a>
       <a href="#news" data-route="news">뉴스</a>
       <a href="#contests" data-route="contests">공모전</a>
       <a href="#jobs" data-route="jobs">채용</a>
@@ -503,6 +503,6 @@ a.tk-t:hover{text-decoration:underline}
 <script src="./static/v2_state.js?v=20261129"></script>
 <script src="./static/v2_exams.js?v=20261126b"></script>
 <script src="./static/v2_main.js?v=20261201a"></script>
-<script src="./static/v2_pages.js?v=20261127f"></script>
+<script src="./static/v2_pages.js?v=20261201b"></script>
 </body>
 </html>
