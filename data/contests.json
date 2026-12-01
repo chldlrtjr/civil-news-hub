@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01 20:01:15",
-  "last_updated_display": "12월 01일 20:01",
-  "total_count": 30,
-  "featured_count": 30,
+  "last_updated": "2026-12-01 21:01:01",
+  "last_updated_display": "12월 01일 21:01",
+  "total_count": 31,
+  "featured_count": 31,
   "categories": [
     "ALL",
     "토목",
@@ -405,6 +405,39 @@
       "prize_total": "1천만원이하",
       "prize_first": "20만원",
       "homepage": "https://bigtori.kalis.or.kr/contest/ai-idea-contest",
+      "dday_info": {
+        "text": "D-9",
+        "days": 9,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "devevent-76fdcf9ce0",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "Supabase Builder Day: Seoul",
+      "organizer": "Supabase / Dev Korea",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.23 ~ 12.10 마감",
+      "start_date": "2026-11-23",
+      "deadline_date": "2026-12-10",
+      "deadline_time": "23:59",
+      "fields": [
+        "오프라인(서울 강남구)",
+        "대회",
+        "AI"
+      ],
+      "description": "Supabase / Dev Korea 주최 · 오프라인(서울 강남구), 무료, 대회, AI",
+      "link": "https://luma.com/supabase-builder-day-seoul",
+      "image": "",
+      "is_active": true,
       "dday_info": {
         "text": "D-9",
         "days": 9,
