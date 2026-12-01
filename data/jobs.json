@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-01 09:01",
-  "last_updated_display": "2026년 12월 01일 09:01",
+  "last_updated": "2026-12-01 10:00",
+  "last_updated_display": "2026년 12월 01일 10:00",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 29,
+  "total_count": 30,
   "failed_sources": [],
   "categories": [
     {
@@ -896,6 +896,43 @@
       ],
       "link": "https://k-water.recruiter.co.kr",
       "summary": "□ 연령, 성별, 학력 제한 없음 □ 남자의 경우 병역필 또는 면제자(병역특례 근무중인 자 제외) □ 우리 공사 인사규정에 의한 결격사유가 없는 자 □ 채용예정일부터 현업 전일근무가 가능한 자",
+      "steps": [
+        "1차 전형",
+        "인성검사",
+        "2차 전형",
+        "인성면접",
+        "실무면접"
+      ]
+    },
+    {
+      "id": "alio-307632",
+      "source": "잡알리오",
+      "company": "한국수자원공사",
+      "company_type": "공공기관",
+      "category_id": "public",
+      "category_name": "공기업·공공기관",
+      "title": "[한국수자원공사] 낙동강보관리단 특수직(기술관리_댐부대시설관리) 채용 공고",
+      "fields": [
+        "건설",
+        "기계",
+        "전기.전자",
+        "정보통신",
+        "환경.에너지.안전"
+      ],
+      "career": "신입·경력",
+      "is_intern": false,
+      "intern_type": "",
+      "civil_match": "건설 분야 · 공고문 확인",
+      "location": "대구",
+      "period": "2026.12.01 ~ 2026.12.15",
+      "deadline_date": "2026-12-15",
+      "tags": [
+        "건설 분야 · 공고문 확인",
+        "비정규직",
+        "7명"
+      ],
+      "link": "https://k-water.recruiter.co.kr/",
+      "summary": "□ 연령, 성별, 학력 제한 없음 □ 남자의 경우 병역필 또는 면제자(병역특례 근무중인 자 제외) □ 우리 공사 인사규정에 의한 결격사유가 없는 자 □ 채용예정일로부터 현업 근무가 가능한 자",
       "steps": [
         "1차 전형",
         "인성검사",

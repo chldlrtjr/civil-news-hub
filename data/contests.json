@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-01 09:01:03",
-  "last_updated_display": "12월 01일 09:01",
+  "last_updated": "2026-12-01 10:00:51",
+  "last_updated_display": "12월 01일 10:00",
   "total_count": 31,
   "featured_count": 31,
   "categories": [
@@ -175,39 +175,6 @@
         "text": "D-3",
         "days": 3,
         "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "devevent-e9ccd69dca",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "Codex Community Hackathon – Suwon",
-      "organizer": "Codex Community",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.05 행사 시작 전 신청",
-      "start_date": "",
-      "deadline_date": "2026-12-05",
-      "deadline_time": "12:00",
-      "fields": [
-        "오프라인(경기 수원)",
-        "대회",
-        "AI"
-      ],
-      "description": "Codex Community 주최 · 오프라인(경기 수원), 무료, 대회, AI",
-      "link": "https://luma.com/hwl5f9xx",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
         "is_closed": false
       }
     },
@@ -537,6 +504,39 @@
       ],
       "description": "AI Builders · GMI Cloud · F5 · NVIDIA 주최 · 오프라인(서울), 무료, 대회, AI",
       "link": "https://luma.com/aisecurityseoul",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-10",
+        "days": 10,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "devevent-a0b9e63841",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "2026 비 마이 에이전트(Be My Agent) 공모전",
+      "organizer": "과학기술정보통신부 · 한국지능정보사회진흥원(NIA) · 카카오",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.27 ~ 12.11 마감",
+      "start_date": "2026-11-27",
+      "deadline_date": "2026-12-11",
+      "deadline_time": "15:00",
+      "fields": [
+        "온라인",
+        "대회",
+        "AI"
+      ],
+      "description": "과학기술정보통신부 · 한국지능정보사회진흥원(NIA) · 카카오 주최 · 온라인, 무료, 대회, AI",
+      "link": "https://aifactory.space/ko/competitions/9323",
       "image": "",
       "is_active": true,
       "dday_info": {
