@@ -69,6 +69,12 @@ function ensureFresh(){
   try { LS.setItem('cnh-v2-seen', JSON.stringify(CNHv2.rememberSeen(seen, V2.fresh.map(x => x.id)))); } catch(e){}
 }
 
+// 저장한 게 없을 때 제목: 빈 상태 안내 대신 이 화면의 주인공(오늘 마감 공고 수)을 크게
+function urgentTitle(d, today){
+  const n = CNHv2.urgentFallback({ contests: d.CONTESTS, jobs: d.JOBS }, today, Infinity).filter(x => x.date === today).length;
+  return n ? `오늘 마감 공고 ${n}개` : '마감이 가까운 공고';
+}
+
 function homeHtml(){
   const d = V2.data, today = V2.today;
   const sched = CNHv2.scheduleItems({ saved: [...saved], tracked, contests: d.CONTESTS, jobs: d.JOBS, albas: d.ALBA }, today);
@@ -76,7 +82,7 @@ function homeHtml(){
   const dateText = `${dt.getMonth() + 1}월 ${dt.getDate()}일 ${'일월화수목금토'[dt.getDay()]}요일`;
   const head = sched.length
     ? `<div class="h-head"><h1>오늘 챙길 것 ${sched.length}개</h1><p>${dateText} · 저장한 항목 기준</p></div>`
-    : `<div class="h-head"><h1>저장한 일정이 없어요</h1><p>${dateText} · 마감이 가까운 공고부터 보여 드려요</p></div>`;
+    : `<div class="h-head"><h1>${urgentTitle(d, today)}</h1><p>${dateText} · 저장하면 마감일을 챙겨 드려요</p></div>`;
 
   const list = sched.length ? sched : CNHv2.urgentFallback({ contests: d.CONTESTS, jobs: d.JOBS }, today);
   const schedRows = list.slice(0, 3).map(x => rowHtml(x.id, x.label, x.label === 'D-DAY' ? 'hot' : '', x.title, x.what === 'result' ? '발표' : KIND[x.kind])).join('');
@@ -141,7 +147,7 @@ function pcHomeHtml(){
 
   const head = `<div class="p-head"><p class="date">${monthDay(today)} ${CNHv2.weekdayOf(today)}요일</p>${sched.length
     ? `<h1>오늘 챙길 것 ${sched.length}개</h1><p class="sub">저장한 공고와 진행 중인 도전에서 다가오는 마감과 발표를 모았어요</p>`
-    : `<h1>저장한 일정이 없어요</h1><p class="sub">공고를 저장하면 마감일을 여기서 챙겨 드려요. 지금은 마감이 가까운 공고를 보여 드려요</p>`}</div>`;
+    : `<h1>${urgentTitle(d, today)}</h1><p class="sub">공고를 저장하면 마감일을 여기서 챙겨 드려요</p>`}</div>`;
 
   const schedRows = list.slice(0, PC_ROWS).map(x => { const dd = CNHv2.ddayLabel(x.date, today); return trRow(x.id, href =>
     `<td><span class="dd ${ddClass(dd)}">${dd}</span></td><td>${kindOf(x)}</td>${titleCell(x.title, href)}<td title="${esc(x.org)}">${esc(x.org)}</td><td class="num">${CNHv2.dateLabel(x.date)} (${CNHv2.weekdayOf(x.date)})</td>`); }).join('');
@@ -172,7 +178,7 @@ function pcHomeHtml(){
     ? `<div class="acct-name">${esc(meta.full_name || meta.name || '내 계정')}님</div><p class="acct-hint">저장 목록이 PC와 휴대폰에서 같이 보여요</p>`
     : `<h2>내 저장함</h2><p class="acct-hint">${SB ? '로그인하면 PC와 휴대폰에서 같은 목록을 봐요' : '저장한 항목은 이 브라우저에 보관돼요'}</p>`}</div>
     <div class="acct-stats"><a href="#my"><span>저장한 공고</span><b>${saved.size}</b></a><a href="#my"><span>진행 중인 도전</span><b>${CNHTracker.visible(tracked).length}</b></a></div>
-    ${!authUser && SB ? '<button type="button" class="btn-full" data-auth="login">Google 계정으로 로그인</button>' : ''}</section>`;
+    ${!authUser && SB ? '<button type="button" class="btn-full" data-auth="login">구글 로그인</button>' : ''}</section>`;
 
   // 사이드 2: 이번 달 달력, 저장한 일정이 있는 날에 점
   const marks = new Map();
@@ -185,7 +191,8 @@ function pcHomeHtml(){
   const calList = sel ? `<h3>${monthDay(sel)} (${CNHv2.weekdayOf(sel)})</h3>${dayItems || '<p>이 날은 일정이 없어요</p>'}`
     : `<p>${sched.length ? '점이 찍힌 날을 누르면 일정을 볼 수 있어요' : '공고를 저장하면 마감일에 점이 찍혀요'}</p>`;
   const arrow = (dir, label, path) => `<button type="button" data-cal="${dir}" aria-label="${label}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="${path}"/></svg></button>`;
-  const cal = `<section class="card cal"><div class="cal-h"><h2>${ym.slice(0, 4)}년 ${+ym.slice(5)}월</h2><div>${arrow(-1, '이전 달', 'm15 18-6-6 6-6')}${arrow(1, '다음 달', 'm9 18 6-6-6-6')}</div></div>
+  // 저장한 일정이 없으면 빈 달력은 그리지 않아요 (점 찍힐 게 없어 자리만 차지)
+  const cal = !sched.length ? '' : `<section class="card cal"><div class="cal-h"><h2>${ym.slice(0, 4)}년 ${+ym.slice(5)}월</h2><div>${arrow(-1, '이전 달', 'm15 18-6-6 6-6')}${arrow(1, '다음 달', 'm9 18 6-6-6-6')}</div></div>
     <table class="cal-t"><thead><tr>${[...'일월화수목금토'].map(w => `<th>${w}</th>`).join('')}</tr></thead><tbody>${weeks}</tbody></table><div class="cal-list">${calList}</div></section>`;
 
   // 사이드 3: 오늘의 토목 뉴스 (새 소식과 겹치는 기사는 빼요)
