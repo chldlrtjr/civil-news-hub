@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-02 20:05:24",
-  "last_updated_display": "12월 02일 20:05",
-  "total_count": 33,
-  "featured_count": 33,
+  "last_updated": "2026-12-03 22:41:39",
+  "last_updated_display": "12월 03일 22:41",
+  "total_count": 32,
+  "featured_count": 32,
   "categories": [
     "ALL",
     "토목",
@@ -10,41 +10,6 @@
     "컴퓨터공학"
   ],
   "contests": [
-    {
-      "id": "devevent-87f173c810",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "HSK Chain Horizon Hackathon · Seoul",
-      "organizer": "해시키 체인(HashKey Chain) · Pentabase",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.20 ~ 12.03 마감",
-      "start_date": "2026-11-20",
-      "deadline_date": "2026-12-03",
-      "deadline_time": "13:00",
-      "fields": [
-        "온라인",
-        "오프라인(서울 서초구)",
-        "대회",
-        "블록체인",
-        "AI"
-      ],
-      "description": "해시키 체인(HashKey Chain) · Pentabase 주최 · 온라인, 오프라인(서울 서초구), 무료, 대회, 블록체인, AI",
-      "link": "https://dorahacks.io/hackathon/hskchainseoul/detail",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "D-1",
-        "days": 1,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "devevent-c89c941e1b",
       "source": "devevent",
@@ -72,8 +37,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -105,8 +70,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -138,8 +103,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -171,8 +136,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -201,9 +166,9 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -234,9 +199,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -267,9 +232,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -301,8 +266,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -334,8 +299,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -367,8 +332,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -383,7 +348,7 @@
       "category": "토목",
       "badge_color": "emerald",
       "prize": "",
-      "target": "제한없음",
+      "target": "",
       "status": "접수중",
       "status_color": "emerald",
       "period": "2026.11.23 ~ 12.10 마감",
@@ -399,12 +364,9 @@
       "link": "https://bigtori.kalis.or.kr/contest/ai-idea-contest",
       "image": "",
       "is_active": true,
-      "prize_total": "1천만원이하",
-      "prize_first": "20만원",
-      "homepage": "https://bigtori.kalis.or.kr/contest/ai-idea-contest",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -436,8 +398,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -471,8 +433,8 @@
       "homepage": "https://upa.or.kr/portal/board/post/view.do?bcIdx=676&mid=0601000000&idx=16863",
       "track": "civil",
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -504,8 +466,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -537,8 +499,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -571,8 +533,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -605,8 +567,8 @@
       "homepage": "https://dbedu.sen.go.kr/CMS/school/school02/school0202/1360510_2820.html",
       "track": "it",
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -634,8 +596,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -669,8 +631,8 @@
       "homepage": "https://smartcity-ai.kr/",
       "track": "civil",
       "dday_info": {
-        "text": "D-12",
-        "days": 12,
+        "text": "D-11",
+        "days": 11,
         "is_urgent": false,
         "is_closed": false
       }
@@ -702,8 +664,43 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-12",
-        "days": 12,
+        "text": "D-11",
+        "days": 11,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112665",
+      "source": "wevity_it",
+      "source_name": "위비티",
+      "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
+      "organizer": "국립한국교통대학교 앵커사업단",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "일반인, 대학생",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.03 ~ 12.14 마감",
+      "deadline_date": "2026-12-14",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "국립한국교통대학교 앵커사업단 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112665",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-03",
+      "prize_total": "1천만원이하",
+      "prize_first": "200만원",
+      "homepage": "https://newkidsinvest.kr/program/flip48-chungju-2026",
+      "track": "it",
+      "dday_info": {
+        "text": "D-11",
+        "days": 11,
         "is_urgent": false,
         "is_closed": false
       }
@@ -735,8 +732,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-18",
-        "days": 18,
+        "text": "D-17",
+        "days": 17,
         "is_urgent": false,
         "is_closed": false
       }
@@ -770,8 +767,8 @@
       "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
       "track": "it",
       "dday_info": {
-        "text": "D-18",
-        "days": 18,
+        "text": "D-17",
+        "days": 17,
         "is_urgent": false,
         "is_closed": false
       }
@@ -804,8 +801,8 @@
       "homepage": "https://game.saaskr.com/awards",
       "track": "it",
       "dday_info": {
-        "text": "D-18",
-        "days": 18,
+        "text": "D-17",
+        "days": 17,
         "is_urgent": false,
         "is_closed": false
       }
@@ -838,37 +835,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-19",
-        "days": 19,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "campus-219799",
-      "source": "campus",
-      "source_name": "교내공지",
-      "title": "2026 JBNU 학생설계전공 공모전 기간연장(마이크로디그리 분야) 안내(~12.22)",
-      "organizer": "교무처 교무과",
-      "category": "전북대",
-      "badge_color": "teal",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.13 ~ 12.22 (17:00 마감)",
-      "deadline_date": "2026-12-22",
-      "deadline_time": "17:00",
-      "result_date": "2027-01-05",
-      "result_label": "",
-      "description": "2026 JBNU 학생설계전공 공모전 기간연장 ( 마이크로디그리 분야 ) 안내 (~12.22) 내가 설계하는 나만의 전문 분야 , 새로운 가능성을 펼쳐보세요 ! 학생설계전공 · 학생설계마이크로디그리 신규 아이디어와 우수 사례를 발굴하기 위한 공모전을 진행하고 있습니다 . 현재 학생설계전공 분야는 접수가 마감되었으며 , 학생설계마이크로디그리 분야에 한해 접수…",
-      "link": "https://www.jbnu.ac.kr/web/Board/219799/detailView.do",
-      "image": "https://www.jbnu.ac.kr/common/file.do?file=hlV94A2RbmAIO5hwEa3/p0KwnhdC0Xca3PT2QKiElpejJsWd+h4pWjxMTBxsXUQM",
-      "is_active": true,
-      "track": "campus",
-      "dday_info": {
-        "text": "D-20",
-        "days": 20,
+        "text": "D-18",
+        "days": 18,
         "is_urgent": false,
         "is_closed": false
       }
@@ -896,8 +864,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-25",
-        "days": 25,
+        "text": "D-24",
+        "days": 24,
         "is_urgent": false,
         "is_closed": false
       }
@@ -926,8 +894,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -958,8 +926,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -991,8 +959,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-33",
-        "days": 33,
+        "text": "D-32",
+        "days": 32,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1021,8 +989,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-35",
-        "days": 35,
+        "text": "D-34",
+        "days": 34,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1055,8 +1023,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-39",
-        "days": 39,
+        "text": "D-38",
+        "days": 38,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1112,8 +1080,8 @@
       "is_active": true,
       "track": "civil",
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       },
