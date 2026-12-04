@@ -1,11 +1,9 @@
 {
-  "last_updated": "2026-12-05 03:13",
-  "last_updated_display": "2026년 12월 05일 03:13",
+  "last_updated": "2026-12-05 06:01",
+  "last_updated_display": "2026년 12월 05일 06:01",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 31,
-  "failed_sources": [
-    "고용24 공채속보"
-  ],
+  "total_count": 33,
+  "failed_sources": [],
   "categories": [
     {
       "id": "all",
@@ -610,6 +608,66 @@
       "steps": [
         "1차 서류전형",
         "2차 면접전형"
+      ]
+    },
+    {
+      "id": "w24-187804",
+      "source": "고용24 공채속보",
+      "company": "요진건설산업",
+      "company_type": "중견기업",
+      "category_id": "builder",
+      "category_name": "건설·민간기업",
+      "title": "각 부문 경력/신입사원 채용",
+      "fields": [
+        "[경력] 본사견적 外"
+      ],
+      "career": "신입·경력",
+      "is_intern": false,
+      "intern_type": "",
+      "location": "서울,지역무관",
+      "period": "2026.12.02 ~ 2026.12.11",
+      "deadline_date": "2026-12-11",
+      "tags": [
+        "정규직",
+        "중견기업"
+      ],
+      "link": "https://www.yojin.co.kr/recruit/board/view/84#",
+      "summary": "[경력] - 본사견적 / 전산(AI) / 건축공무 / 건축시공 / 품질(건축) / 기계 / 전기 [신입] - 건축 / 기계 / 토목 / 전기 / 안전 ※ 모집분야별 상세 내용은 채용 홈페이지 참조하시기 바랍니다.",
+      "steps": [
+        "서류전형",
+        "1차 면접",
+        "2차 면접",
+        "신체검사",
+        "채용"
+      ]
+    },
+    {
+      "id": "w24-187761",
+      "source": "고용24 공채속보",
+      "company": "선진엔지니어링종합건축사사무소",
+      "company_type": "중견기업",
+      "category_id": "engineering",
+      "category_name": "설계·엔지니어링",
+      "title": "[신입] 2027년 신입사원 공개채용",
+      "fields": [
+        "[토목] 상하수도 外"
+      ],
+      "career": "신입",
+      "is_intern": false,
+      "intern_type": "",
+      "location": "경기",
+      "period": "2026.12.01 ~ 2026.12.13",
+      "deadline_date": "2026-12-13",
+      "tags": [
+        "정규직",
+        "중견기업"
+      ],
+      "link": "https://www.sunjin.co.kr/careers/recruit/post/2027%eb%85%84-%ec%8b%a0%ec%9e%85%ec%82%ac%ec%9b%90-%ea%b3%b5%ea%b0%9c%ec%b1%84%ec%9a%a9/",
+      "summary": "[토목] - 상하수도 / 수자원 / 단지설계 / 구조 / 안전진단 [환경] - 환경영향평가 [신재생에너지] - 전기 [도시] - 도시계획 [건설사업관리(토목)] - PQ 작성 및 관련 업무 / 현장관리 [건축] - 건축설계(일반·주거) / 건축디자인 ※ 모집분야별 상세 내용은 채용 홈페이지 참조하시기 바랍니다.",
+      "steps": [
+        "서류전형",
+        "면접전형",
+        "최종 입사"
       ]
     },
     {
