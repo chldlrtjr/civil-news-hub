@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-03 22:41:39",
-  "last_updated_display": "12월 03일 22:41",
-  "total_count": 32,
-  "featured_count": 32,
+  "last_updated": "2026-12-04 17:43:06",
+  "last_updated_display": "12월 04일 17:43",
+  "total_count": 29,
+  "featured_count": 29,
   "categories": [
     "ALL",
     "토목",
@@ -10,72 +10,6 @@
     "컴퓨터공학"
   ],
   "contests": [
-    {
-      "id": "devevent-c89c941e1b",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "eat.pl 잇플 수익화 챌린지 (K-SKILL × EAT.PL)",
-      "organizer": "BC카드",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.09 ~ 12.03 마감",
-      "start_date": "2026-11-09",
-      "deadline_date": "2026-12-03",
-      "deadline_time": "23:59",
-      "fields": [
-        "온라인",
-        "대회",
-        "AI"
-      ],
-      "description": "BC카드 주최 · 온라인, 무료, 대회, AI",
-      "link": "https://edu.bccard.ai/contest",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "devevent-9ce5b8b163",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "2027 MOBIS Robotics Challenge",
-      "organizer": "현대모비스",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.09 ~ 12.04 마감",
-      "start_date": "2026-11-09",
-      "deadline_date": "2026-12-04",
-      "deadline_time": "17:00",
-      "fields": [
-        "오프라인(서울 관악구)",
-        "대회",
-        "기술일반"
-      ],
-      "description": "현대모비스 주최 · 오프라인(서울 관악구), 무료, 대회, 기술일반",
-      "link": "https://mobis-robotics-challenge.com/",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "D-1",
-        "days": 1,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "devevent-4b36d59629",
       "source": "devevent",
@@ -103,8 +37,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -136,8 +70,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -166,8 +100,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -199,8 +133,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -232,8 +166,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -266,9 +200,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -299,9 +233,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -332,8 +266,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -365,8 +299,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -398,43 +332,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112567",
-      "source": "wevity",
-      "source_name": "위비티",
-      "title": "[울산항만공사] 울산항 해상 벙커링 솔루션 아이디어 공모전",
-      "organizer": "울산항만공사",
-      "category": "토목",
-      "badge_color": "emerald",
-      "prize": "",
-      "target": "제한없음",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.23 ~ 12.11 마감",
-      "deadline_date": "2026-12-11",
-      "deadline_time": "23:59",
-      "fields": [
-        "기획/아이디어"
-      ],
-      "description": "울산항만공사 주최 · 분야: 기획/아이디어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112567",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-23",
-      "prize_total": "1천만원이하",
-      "prize_first": "500만원",
-      "homepage": "https://upa.or.kr/portal/board/post/view.do?bcIdx=676&mid=0601000000&idx=16863",
-      "track": "civil",
-      "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -466,8 +365,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -499,8 +398,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -533,42 +432,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112438",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "2026년 서울교육 AI 활용 공모전",
-      "organizer": "서울특별시동부교육지원청",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "기타",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.16 ~ 12.11 마감",
-      "deadline_date": "2026-12-11",
-      "deadline_time": "23:59",
-      "fields": [
-        "웹/모바일/IT"
-      ],
-      "description": "서울특별시동부교육지원청 주최 · 분야: 웹/모바일/IT",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112438",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-16",
-      "prize_total": "다양한 혜택",
-      "homepage": "https://dbedu.sen.go.kr/CMS/school/school02/school0202/1360510_2820.html",
-      "track": "it",
-      "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -596,8 +461,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-10",
-        "days": 10,
+        "text": "D-9",
+        "days": 9,
         "is_urgent": false,
         "is_closed": false
       }
@@ -631,8 +496,8 @@
       "homepage": "https://smartcity-ai.kr/",
       "track": "civil",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -664,8 +529,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -699,8 +564,37 @@
       "homepage": "https://newkidsinvest.kr/program/flip48-chungju-2026",
       "track": "it",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-220689",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "[빅데이터 혁신융합대학] COSS사업 참여학생 수기 공모전",
+      "organizer": "빅데이터 혁신융합대학",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.04 ~ 12.17 (23:59 마감)",
+      "deadline_date": "2026-12-17",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "한국연구재단과 첨단분야 혁신융합대학(COSS) 협의회는 1주기 사업을 마무리하고 2주기 사업을 준비하는 시점에서 COSS사업에 참여한 학생들의 생생한 경험과 성과를 공유하고 사업의 교육적 가치와 우수 성과를 확산하기 위하여 'COSS사업 참여학생 수기 공모전'을 추진하고 있습니다. COSS사업에 참여하신 학생분들의 많은 참여 부탁드립니다 :) 가. 공모전 …",
+      "link": "https://www.jbnu.ac.kr/web/Board/220689/detailView.do",
+      "image": "",
+      "is_active": true,
+      "track": "campus",
+      "dday_info": {
+        "text": "D-13",
+        "days": 13,
         "is_urgent": false,
         "is_closed": false
       }
@@ -732,8 +626,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       }
@@ -767,8 +661,8 @@
       "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
       "track": "it",
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       }
@@ -801,8 +695,8 @@
       "homepage": "https://game.saaskr.com/awards",
       "track": "it",
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       }
@@ -835,8 +729,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-18",
-        "days": 18,
+        "text": "D-17",
+        "days": 17,
         "is_urgent": false,
         "is_closed": false
       }
@@ -864,8 +758,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-24",
-        "days": 24,
+        "text": "D-23",
+        "days": 23,
         "is_urgent": false,
         "is_closed": false
       }
@@ -894,8 +788,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-28",
-        "days": 28,
+        "text": "D-27",
+        "days": 27,
         "is_urgent": false,
         "is_closed": false
       }
@@ -926,8 +820,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-28",
-        "days": 28,
+        "text": "D-27",
+        "days": 27,
         "is_urgent": false,
         "is_closed": false
       }
@@ -959,8 +853,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-32",
-        "days": 32,
+        "text": "D-31",
+        "days": 31,
         "is_urgent": false,
         "is_closed": false
       }
@@ -989,8 +883,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-34",
-        "days": 34,
+        "text": "D-33",
+        "days": 33,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1023,8 +917,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-38",
-        "days": 38,
+        "text": "D-37",
+        "days": 37,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1080,8 +974,8 @@
       "is_active": true,
       "track": "civil",
       "dday_info": {
-        "text": "D-28",
-        "days": 28,
+        "text": "D-27",
+        "days": 27,
         "is_urgent": false,
         "is_closed": false
       },
