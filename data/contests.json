@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-05 23:01:12",
-  "last_updated_display": "12월 05일 23:01",
-  "total_count": 29,
-  "featured_count": 29,
+  "last_updated": "2026-12-06 00:01:30",
+  "last_updated_display": "12월 06일 00:01",
+  "total_count": 27,
+  "featured_count": 27,
   "categories": [
     "ALL",
     "토목",
@@ -10,72 +10,6 @@
     "컴퓨터공학"
   ],
   "contests": [
-    {
-      "id": "devevent-4b36d59629",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "Hack the Audience 2026: Creator-to-CEO Hackathon",
-      "organizer": "Extriver Partners",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.09 ~ 12.05 마감",
-      "start_date": "2026-11-09",
-      "deadline_date": "2026-12-05",
-      "deadline_time": "23:59",
-      "fields": [
-        "온라인",
-        "대회",
-        "기술일반"
-      ],
-      "description": "Extriver Partners 주최 · 온라인, 무료, 대회, 기술일반",
-      "link": "https://extriver.com/event1",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "devevent-8ab11615df",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "YAPP × goorm 해커톤 2026 (얍커톤)",
-      "organizer": "YAPP · goorm",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.28 ~ 12.05 마감",
-      "start_date": "2026-11-28",
-      "deadline_date": "2026-12-05",
-      "deadline_time": "23:59",
-      "fields": [
-        "오프라인(서울 성동구)",
-        "대회",
-        "AI"
-      ],
-      "description": "YAPP · goorm 주최 · 오프라인(서울 성동구), 무료, 대회, AI",
-      "link": "https://www.yapp.co.kr/hackathon",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "campus-220263",
       "source": "campus",
@@ -100,8 +34,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -133,8 +67,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -166,8 +100,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -200,8 +134,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -233,8 +167,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -266,9 +200,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -299,8 +233,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -332,8 +266,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -365,8 +299,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -398,8 +332,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -432,8 +366,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -461,8 +395,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -496,8 +430,8 @@
       "homepage": "https://smartcity-ai.kr/",
       "track": "civil",
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -529,8 +463,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -564,8 +498,8 @@
       "homepage": "https://newkidsinvest.kr/program/flip48-chungju-2026",
       "track": "it",
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -593,8 +527,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-12",
-        "days": 12,
+        "text": "D-11",
+        "days": 11,
         "is_urgent": false,
         "is_closed": false
       }
@@ -626,8 +560,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -661,8 +595,8 @@
       "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
       "track": "it",
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -695,8 +629,8 @@
       "homepage": "https://game.saaskr.com/awards",
       "track": "it",
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -729,8 +663,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-16",
-        "days": 16,
+        "text": "D-15",
+        "days": 15,
         "is_urgent": false,
         "is_closed": false
       }
@@ -758,8 +692,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-22",
-        "days": 22,
+        "text": "D-21",
+        "days": 21,
         "is_urgent": false,
         "is_closed": false
       }
@@ -788,8 +722,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-26",
-        "days": 26,
+        "text": "D-25",
+        "days": 25,
         "is_urgent": false,
         "is_closed": false
       }
@@ -820,8 +754,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-26",
-        "days": 26,
+        "text": "D-25",
+        "days": 25,
         "is_urgent": false,
         "is_closed": false
       }
@@ -853,8 +787,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-30",
-        "days": 30,
+        "text": "D-29",
+        "days": 29,
         "is_urgent": false,
         "is_closed": false
       }
@@ -883,8 +817,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-32",
-        "days": 32,
+        "text": "D-31",
+        "days": 31,
         "is_urgent": false,
         "is_closed": false
       }
@@ -917,8 +851,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-36",
-        "days": 36,
+        "text": "D-35",
+        "days": 35,
         "is_urgent": false,
         "is_closed": false
       }
@@ -974,8 +908,8 @@
       "is_active": true,
       "track": "civil",
       "dday_info": {
-        "text": "D-26",
-        "days": 26,
+        "text": "D-25",
+        "days": 25,
         "is_urgent": false,
         "is_closed": false
       },
