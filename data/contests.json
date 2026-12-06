@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-06 23:01:21",
-  "last_updated_display": "12월 06일 23:01",
-  "total_count": 27,
-  "featured_count": 27,
+  "last_updated": "2026-12-07 00:01:20",
+  "last_updated_display": "12월 07일 00:01",
+  "total_count": 23,
+  "featured_count": 23,
   "categories": [
     "ALL",
     "토목",
@@ -10,102 +10,6 @@
     "컴퓨터공학"
   ],
   "contests": [
-    {
-      "id": "campus-220263",
-      "source": "campus",
-      "source_name": "학생공지",
-      "title": "AI 바이브 코딩 챌린지 공모전",
-      "organizer": "교육혁신본부 교육혁신부",
-      "category": "전북대",
-      "badge_color": "teal",
-      "prize": "총상금 200만원 · 총 14명 시상 (최우수상 1명·30만원, 우수상 2명·각 20만원, 장려상 4명·각 15만원, 입상 7명·각 10만원)",
-      "target": "AI 코딩 도구 특강 참여자, 전북대 · 국립군산대 · 전주교대 · 제주대 학부 재학생 (초과학기 · 휴학생 · 대학원생 제외 / 핵심역량 사전·사후 평가 필수)",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.25 ~ 12.06 (23:59 마감)",
-      "deadline_date": "2026-12-06",
-      "deadline_time": "23:59",
-      "result_date": "2026-12-17",
-      "result_label": "",
-      "description": "2026학년도 AI 활용 역량강화 프로그램 국립대학육성사업 AI 바이브코딩 챌린지 공모전 코딩 없이 만드는 나만의 웹서비스 내 아이디어가 누군가에게 필요한 서비스로! 당신의 아이디어를, 누군가에게 필요한 서비스로! IDEA PROMPT WEB SERVICE 총상금 200만원 · 총 14명 시상 접수 마감 2026. 12. 6.(일) 참여 대상 AI 코딩 도…",
-      "link": "https://www.jbnu.ac.kr/web/Board/220263/detailView.do",
-      "image": "https://www.jbnu.ac.kr/common/file.do?file=LjybrtnzwZI9mZOY9ljD9C5JpVGUzAApYy07A2zTPDzx+LipFuq++bOa0DoBzS/0",
-      "is_active": true,
-      "deadline_source": "poster",
-      "track": "campus",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "devevent-36564709b1",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "civil",
-      "title": "2026 제5회 대국민 K-water AI 경진대회",
-      "organizer": "한국수자원공사(K-water연구원) · 운영 상상력집단",
-      "category": "토목",
-      "badge_color": "emerald",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.20 ~ 12.06 마감",
-      "start_date": "2026-11-20",
-      "deadline_date": "2026-12-06",
-      "deadline_time": "23:59",
-      "fields": [
-        "온라인",
-        "대회",
-        "AI"
-      ],
-      "description": "한국수자원공사(K-water연구원) · 운영 상상력집단 주최 · 온라인, 무료, 대회, AI",
-      "link": "https://hackathon.imaginationgroup.co.kr/kwater/",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "devevent-e017adf2ed",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 (한전KPS)",
-      "organizer": "한전KPS",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.23 ~ 12.06 마감",
-      "start_date": "2026-11-23",
-      "deadline_date": "2026-12-06",
-      "deadline_time": "23:59",
-      "fields": [
-        "온라인",
-        "대회",
-        "AI"
-      ],
-      "description": "한전KPS 주최 · 온라인, 무료, 대회, AI",
-      "link": "https://form.naver.com/response/C0grjmTXx4W",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "devevent-034f92022e",
       "source": "devevent",
@@ -134,8 +38,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -167,8 +71,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -200,8 +104,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -233,9 +137,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -266,9 +170,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -299,8 +203,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -332,8 +236,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -366,8 +270,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -395,43 +299,41 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
     },
     {
-      "id": "wevity-112299",
-      "source": "wevity",
-      "source_name": "위비티",
-      "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
-      "organizer": "국토교통부",
+      "id": "devevent-341811bd3c",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "civil",
+      "title": "2026 국가시범도시 AI 아이디어·기술 공모전",
+      "organizer": "국토교통부 · 스마트도시협회",
       "category": "토목",
       "badge_color": "emerald",
       "prize": "",
-      "target": "제한없음",
+      "target": "",
       "status": "접수중",
       "status_color": "emerald",
       "period": "2026.11.16 ~ 12.14 마감",
+      "start_date": "2026-11-16",
       "deadline_date": "2026-12-14",
-      "deadline_time": "23:59",
+      "deadline_time": "18:00",
       "fields": [
-        "과학/공학"
+        "온라인",
+        "대회",
+        "AI"
       ],
-      "description": "국토교통부 주최 · 분야: 과학/공학",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&ix=112299",
+      "description": "국토교통부 · 스마트도시협회 주최 · 온라인, 무료, 대회, AI",
+      "link": "https://smartcity-ai.kr/",
       "image": "",
       "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-16",
-      "prize_total": "1천만원이하",
-      "prize_first": "300만원",
-      "homepage": "https://smartcity-ai.kr/",
-      "track": "civil",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -463,43 +365,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112665",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
-      "organizer": "국립한국교통대학교 앵커사업단",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "일반인, 대학생",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.03 ~ 12.14 마감",
-      "deadline_date": "2026-12-14",
-      "deadline_time": "23:59",
-      "fields": [
-        "기획/아이디어"
-      ],
-      "description": "국립한국교통대학교 앵커사업단 주최 · 분야: 기획/아이디어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112665",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-03",
-      "prize_total": "1천만원이하",
-      "prize_first": "200만원",
-      "homepage": "https://newkidsinvest.kr/program/flip48-chungju-2026",
-      "track": "it",
-      "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -527,8 +394,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -560,8 +427,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-14",
-        "days": 14,
+        "text": "D-13",
+        "days": 13,
         "is_urgent": false,
         "is_closed": false
       }
@@ -595,8 +462,8 @@
       "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
       "track": "it",
       "dday_info": {
-        "text": "D-14",
-        "days": 14,
+        "text": "D-13",
+        "days": 13,
         "is_urgent": false,
         "is_closed": false
       }
@@ -629,8 +496,8 @@
       "homepage": "https://game.saaskr.com/awards",
       "track": "it",
       "dday_info": {
-        "text": "D-14",
-        "days": 14,
+        "text": "D-13",
+        "days": 13,
         "is_urgent": false,
         "is_closed": false
       }
@@ -663,8 +530,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -692,8 +559,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-21",
-        "days": 21,
+        "text": "D-20",
+        "days": 20,
         "is_urgent": false,
         "is_closed": false
       }
@@ -722,8 +589,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-25",
-        "days": 25,
+        "text": "D-24",
+        "days": 24,
         "is_urgent": false,
         "is_closed": false
       }
@@ -754,8 +621,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-25",
-        "days": 25,
+        "text": "D-24",
+        "days": 24,
         "is_urgent": false,
         "is_closed": false
       }
@@ -787,8 +654,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -817,8 +684,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-31",
-        "days": 31,
+        "text": "D-30",
+        "days": 30,
         "is_urgent": false,
         "is_closed": false
       }
@@ -851,8 +718,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-35",
-        "days": 35,
+        "text": "D-34",
+        "days": 34,
         "is_urgent": false,
         "is_closed": false
       }
@@ -908,8 +775,8 @@
       "is_active": true,
       "track": "civil",
       "dday_info": {
-        "text": "D-25",
-        "days": 25,
+        "text": "D-24",
+        "days": 24,
         "is_urgent": false,
         "is_closed": false
       },
