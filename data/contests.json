@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-07 21:01:13",
-  "last_updated_display": "12월 07일 21:01",
-  "total_count": 25,
-  "featured_count": 25,
+  "last_updated": "2026-12-07 22:01:15",
+  "last_updated_display": "12월 07일 22:01",
+  "total_count": 27,
+  "featured_count": 27,
   "categories": [
     "ALL",
     "토목",
@@ -306,6 +306,39 @@
       }
     },
     {
+      "id": "devevent-b7997dfeac",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "Starlight Arena: AI 에이전트 레드팀 대회 (총상금 $50,000)",
+      "organizer": "Parsewave",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.24 ~ 12.13 마감",
+      "start_date": "2026-11-24",
+      "deadline_date": "2026-12-13",
+      "deadline_time": "23:59",
+      "fields": [
+        "온라인",
+        "대회",
+        "AI"
+      ],
+      "description": "Parsewave 주최 · 온라인, 무료, 대회, AI",
+      "link": "https://compete.parsewave.ai/starlight-arena/?ref=dev-event",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-6",
+        "days": 6,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-a045477c01",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -400,6 +433,41 @@
       "dday_info": {
         "text": "D-7",
         "days": 7,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112711",
+      "source": "wevity_it",
+      "source_name": "위비티",
+      "title": "해양안전 마일리지앱 서비스기획 공모전",
+      "organizer": "해양수산부",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "대학생, 기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.01 ~ 12.15 마감",
+      "deadline_date": "2026-12-15",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "해양수산부 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112711",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-01",
+      "prize_total": "1천만원이하",
+      "prize_first": "200만원",
+      "homepage": "https://docs.google.com/forms/d/e/1FAIpQLSdH0WiNblrJTTlQ6GK6glqW05YFxTqYnTFaM-sfSsZLmRnSrw/viewform",
+      "track": "it",
+      "dday_info": {
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
