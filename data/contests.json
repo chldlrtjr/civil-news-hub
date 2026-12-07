@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-07 23:01:08",
-  "last_updated_display": "12월 07일 23:01",
-  "total_count": 28,
-  "featured_count": 28,
+  "last_updated": "2026-12-08 00:01:36",
+  "last_updated_display": "12월 08일 00:01",
+  "total_count": 25,
+  "featured_count": 25,
   "categories": [
     "ALL",
     "토목",
@@ -10,73 +10,6 @@
     "컴퓨터공학"
   ],
   "contests": [
-    {
-      "id": "devevent-034f92022e",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "2026 서울 야간경제 활성화 해커톤 (Dopamine Seoul 24)",
-      "organizer": "서울특별시 · 서울창업허브 · 서울경제진흥원(SBA)",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.18 ~ 12.07 마감",
-      "start_date": "2026-11-18",
-      "deadline_date": "2026-12-07",
-      "deadline_time": "23:59",
-      "fields": [
-        "온라인",
-        "오프라인(서울 성동구)",
-        "대회",
-        "기술일반"
-      ],
-      "description": "서울특별시 · 서울창업허브 · 서울경제진흥원(SBA) 주최 · 온라인, 오프라인(서울 성동구), 무료, 대회, 기술일반",
-      "link": "https://aifactory.space/ko/competitions/9320",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "devevent-8c02fe8f64",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "2026 강원 AI 창업아이디어 경진대회",
-      "organizer": "상지대학교 앵커사업단 · 상상력집단",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.23 ~ 12.07 마감",
-      "start_date": "2026-11-23",
-      "deadline_date": "2026-12-07",
-      "deadline_time": "23:59",
-      "fields": [
-        "오프라인(강원 원주)",
-        "대회",
-        "AI"
-      ],
-      "description": "상지대학교 앵커사업단 · 상상력집단 주최 · 오프라인(강원 원주), 무료, 대회, AI",
-      "link": "https://sangji-ai-startup-2026.workspace-700806.chatgpt.site/",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "devevent-efb183c4a0",
       "source": "devevent",
@@ -104,8 +37,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -137,8 +70,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -170,8 +103,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -203,9 +136,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -236,9 +169,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -270,9 +203,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -299,8 +232,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -332,8 +265,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -365,8 +298,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -398,8 +331,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -431,43 +364,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112711",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "해양안전 마일리지앱 서비스기획 공모전",
-      "organizer": "해양수산부",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "대학생, 기타",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.01 ~ 12.15 마감",
-      "deadline_date": "2026-12-15",
-      "deadline_time": "23:59",
-      "fields": [
-        "기획/아이디어"
-      ],
-      "description": "해양수산부 주최 · 분야: 기획/아이디어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112711",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-01",
-      "prize_total": "1천만원이하",
-      "prize_first": "200만원",
-      "homepage": "https://docs.google.com/forms/d/e/1FAIpQLSdH0WiNblrJTTlQ6GK6glqW05YFxTqYnTFaM-sfSsZLmRnSrw/viewform",
-      "track": "it",
-      "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -495,8 +393,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-10",
-        "days": 10,
+        "text": "D-9",
+        "days": 9,
         "is_urgent": false,
         "is_closed": false
       }
@@ -528,8 +426,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-12",
-        "days": 12,
+        "text": "D-11",
+        "days": 11,
         "is_urgent": false,
         "is_closed": false
       }
@@ -561,8 +459,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -596,8 +494,8 @@
       "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
       "track": "it",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -630,8 +528,8 @@
       "homepage": "https://game.saaskr.com/awards",
       "track": "it",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -664,8 +562,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-14",
-        "days": 14,
+        "text": "D-13",
+        "days": 13,
         "is_urgent": false,
         "is_closed": false
       }
@@ -697,8 +595,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-14",
-        "days": 14,
+        "text": "D-13",
+        "days": 13,
         "is_urgent": false,
         "is_closed": false
       }
@@ -726,8 +624,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-20",
-        "days": 20,
+        "text": "D-19",
+        "days": 19,
         "is_urgent": false,
         "is_closed": false
       }
@@ -756,8 +654,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-24",
-        "days": 24,
+        "text": "D-23",
+        "days": 23,
         "is_urgent": false,
         "is_closed": false
       }
@@ -788,8 +686,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-24",
-        "days": 24,
+        "text": "D-23",
+        "days": 23,
         "is_urgent": false,
         "is_closed": false
       }
@@ -821,8 +719,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-28",
-        "days": 28,
+        "text": "D-27",
+        "days": 27,
         "is_urgent": false,
         "is_closed": false
       }
@@ -851,8 +749,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-30",
-        "days": 30,
+        "text": "D-29",
+        "days": 29,
         "is_urgent": false,
         "is_closed": false
       }
@@ -885,8 +783,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-34",
-        "days": 34,
+        "text": "D-33",
+        "days": 33,
         "is_urgent": false,
         "is_closed": false
       }
@@ -942,8 +840,8 @@
       "is_active": true,
       "track": "civil",
       "dday_info": {
-        "text": "D-24",
-        "days": 24,
+        "text": "D-23",
+        "days": 23,
         "is_urgent": false,
         "is_closed": false
       },
