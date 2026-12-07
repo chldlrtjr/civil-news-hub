@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-07 09:01:28",
-  "last_updated_display": "12월 07일 09:01",
-  "total_count": 23,
-  "featured_count": 23,
+  "last_updated": "2026-12-07 10:01:06",
+  "last_updated_display": "12월 07일 10:01",
+  "total_count": 25,
+  "featured_count": 25,
   "categories": [
     "ALL",
     "토목",
@@ -277,7 +277,7 @@
       }
     },
     {
-      "id": "campus-220470",
+      "id": "campus-220748",
       "source": "campus",
       "source_name": "교내공지",
       "title": "[현장실습지원센터] 2026 산학협력현장실습 우수수기 공모전 개최 안내",
@@ -288,16 +288,49 @@
       "target": "",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.11.30 ~ 12.13 (23:59 마감)",
+      "period": "2026.12.07 ~ 12.13 (23:59 마감)",
       "deadline_date": "2026-12-13",
       "deadline_time": "23:59",
       "result_date": "",
       "result_label": "",
       "description": "﻿ ■ 개요 - 접수기간: 2026.12. 7.(월) 00:00 ~ 12.13.(일) 23:59 - 응모대상: 2025학년도 2학기·동기, 2026학년도 1학기·하기 산학협력현장실습을 이수한 학생 중 재학생 - 응모방법: 현장실습지원센터 홈페이지 내 [우수수기 신청] 메뉴를 통한 온라인 접수 ■ 모집분야 - 수기문: 붙임 파일 의 서식으로 작성한 산학협력현…",
-      "link": "https://www.jbnu.ac.kr/web/Board/220470/detailView.do",
+      "link": "https://www.jbnu.ac.kr/web/Board/220748/detailView.do",
       "image": "",
       "is_active": true,
       "track": "campus",
+      "dday_info": {
+        "text": "D-6",
+        "days": 6,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "devevent-a045477c01",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "NEXT GEUMSAN 중부대학교 AI 해커톤 창업 디자인 경진대회",
+      "organizer": "중부대학교 도농복합경제지원센터 (운영: 팀모노리스)",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.17 ~ 12.13 마감",
+      "start_date": "2026-11-17",
+      "deadline_date": "2026-12-13",
+      "deadline_time": "23:59",
+      "fields": [
+        "오프라인(대전)",
+        "대회",
+        "AI"
+      ],
+      "description": "중부대학교 도농복합경제지원센터 (운영: 팀모노리스) 주최 · 오프라인(대전), 무료, 대회, AI",
+      "link": "https://docs.google.com/forms/d/e/1FAIpQLSculdM5dSvWcp9zjHInYFtysTGQHDpr-p9CJgKm1xqXNd7CRw/viewform",
+      "image": "",
+      "is_active": true,
       "dday_info": {
         "text": "D-6",
         "days": 6,
@@ -396,6 +429,39 @@
       "dday_info": {
         "text": "D-10",
         "days": 10,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "devevent-d59ce74579",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "생성형 AI 레드팀 챌린지 (2026 인공지능 안전주간)",
+      "organizer": "과학기술정보통신부 · 인공지능안전연구소 · 셀렉트스타",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.02 ~ 12.19 마감",
+      "start_date": "2026-12-02",
+      "deadline_date": "2026-12-19",
+      "deadline_time": "23:59",
+      "fields": [
+        "오프라인(서울 강남구)",
+        "대회",
+        "AI"
+      ],
+      "description": "과학기술정보통신부 · 인공지능안전연구소 · 셀렉트스타 주최 · 오프라인(서울 강남구), 무료, 대회, AI",
+      "link": "https://selectstar.ai/redteamchallenge/",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
