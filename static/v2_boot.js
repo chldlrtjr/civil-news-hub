@@ -7,3 +7,7 @@ if ('serviceWorker' in navigator && (location.hostname === 'localhost' || locati
 if ('caches' in window) caches.keys().then(keys => keys.forEach(k => { if (k.includes('civil-news-hub') && !k.includes('v1.1.91')) caches.delete(k); }));
 // 예전 데이터 캐시: 번들이 곧 최신 데이터라 더는 쓰지 않아요
 ['cnh-live-cache-v1', 'cnh-live-cache-v2'].forEach(k => { try { localStorage.removeItem(k); } catch(e){} });
+// 방문 통계(Vercel Web Analytics): 처리방침 개정 시행일(7일 전 공고 약속)부터만 켜요
+if (Date.now() >= Date.parse('2026-12-14T00:00:00+09:00')) {
+  const va = document.createElement('script'); va.defer = true; va.src = '/_vercel/insights/script.js'; document.head.appendChild(va);
+}
