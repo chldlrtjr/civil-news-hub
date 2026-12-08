@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08 23:01:15",
-  "last_updated_display": "12월 08일 23:01",
+  "last_updated": "2026-12-09 00:01:24",
+  "last_updated_display": "12월 09일 00:01",
   "total_count": 25,
   "featured_count": 25,
   "categories": [
@@ -37,8 +37,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -70,8 +70,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -103,8 +103,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -136,8 +136,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -169,8 +169,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -203,8 +203,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -232,8 +232,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -265,8 +265,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -298,8 +298,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -331,8 +331,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -364,8 +364,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -393,8 +393,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -426,8 +426,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -459,8 +459,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-12",
-        "days": 12,
+        "text": "D-11",
+        "days": 11,
         "is_urgent": false,
         "is_closed": false
       }
@@ -494,8 +494,8 @@
       "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
       "track": "it",
       "dday_info": {
-        "text": "D-12",
-        "days": 12,
+        "text": "D-11",
+        "days": 11,
         "is_urgent": false,
         "is_closed": false
       }
@@ -528,8 +528,8 @@
       "homepage": "https://game.saaskr.com/awards",
       "track": "it",
       "dday_info": {
-        "text": "D-12",
-        "days": 12,
+        "text": "D-11",
+        "days": 11,
         "is_urgent": false,
         "is_closed": false
       }
@@ -562,8 +562,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -595,8 +595,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -624,8 +624,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-19",
-        "days": 19,
+        "text": "D-18",
+        "days": 18,
         "is_urgent": false,
         "is_closed": false
       }
@@ -654,8 +654,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-23",
-        "days": 23,
+        "text": "D-22",
+        "days": 22,
         "is_urgent": false,
         "is_closed": false
       }
@@ -686,8 +686,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-23",
-        "days": 23,
+        "text": "D-22",
+        "days": 22,
         "is_urgent": false,
         "is_closed": false
       }
@@ -719,8 +719,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-27",
-        "days": 27,
+        "text": "D-26",
+        "days": 26,
         "is_urgent": false,
         "is_closed": false
       }
@@ -749,8 +749,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -783,8 +783,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-33",
-        "days": 33,
+        "text": "D-32",
+        "days": 32,
         "is_urgent": false,
         "is_closed": false
       }
@@ -840,8 +840,8 @@
       "is_active": true,
       "track": "civil",
       "dday_info": {
-        "text": "D-23",
-        "days": 23,
+        "text": "D-22",
+        "days": 22,
         "is_urgent": false,
         "is_closed": false
       },
