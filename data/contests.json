@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-09 13:01:28",
-  "last_updated_display": "12월 09일 13:01",
-  "total_count": 25,
-  "featured_count": 25,
+  "last_updated": "2026-12-09 14:01:15",
+  "last_updated_display": "12월 09일 14:01",
+  "total_count": 26,
+  "featured_count": 26,
   "categories": [
     "ALL",
     "토목",
@@ -395,6 +395,39 @@
       "dday_info": {
         "text": "D-8",
         "days": 8,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "devevent-f3e9f0ddb6",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "Children in STEM · Online Hackathon",
+      "organizer": "Teen Build (Craftora)",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.05 ~ 12.19 마감",
+      "start_date": "2026-12-05",
+      "deadline_date": "2026-12-19",
+      "deadline_time": "09:30",
+      "fields": [
+        "온라인",
+        "대회",
+        "기술일반"
+      ],
+      "description": "Teen Build (Craftora) 주최 · 온라인, 무료, 대회, 기술일반",
+      "link": "https://www.craftora.tech/hackathons/children-in-stem/",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
