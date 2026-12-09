@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10 02:01:42",
-  "last_updated_display": "12월 10일 02:01",
-  "total_count": 22,
-  "featured_count": 22,
+  "last_updated": "2026-12-10 03:00:57",
+  "last_updated_display": "12월 10일 03:00",
+  "total_count": 26,
+  "featured_count": 26,
   "categories": [
     "ALL",
     "토목",
@@ -177,6 +177,35 @@
       }
     },
     {
+      "id": "campus-220748",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "[현장실습지원센터] 2026 산학협력현장실습 우수수기 공모전 개최 안내",
+      "organizer": "현장실습지원센터",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.07 ~ 12.13 (23:59 마감)",
+      "deadline_date": "2026-12-13",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "﻿ ■ 개요 - 접수기간: 2026.12. 7.(월) 00:00 ~ 12.13.(일) 23:59 - 응모대상: 2025학년도 2학기·동기, 2026학년도 1학기·하기 산학협력현장실습을 이수한 학생 중 재학생 - 응모방법: 현장실습지원센터 홈페이지 내 [우수수기 신청] 메뉴를 통한 온라인 접수 ■ 모집분야 - 수기문: 붙임 파일 의 서식으로 작성한 산학협력현…",
+      "link": "https://www.jbnu.ac.kr/web/Board/220748/detailView.do",
+      "image": "",
+      "is_active": true,
+      "track": "campus",
+      "dday_info": {
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-b7997dfeac",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -304,6 +333,35 @@
       "dday_info": {
         "text": "D-4",
         "days": 4,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-220689",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "[빅데이터 혁신융합대학] COSS사업 참여학생 수기 공모전",
+      "organizer": "빅데이터 혁신융합대학",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.04 ~ 12.17 (23:59 마감)",
+      "deadline_date": "2026-12-17",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "한국연구재단과 첨단분야 혁신융합대학(COSS) 협의회는 1주기 사업을 마무리하고 2주기 사업을 준비하는 시점에서 COSS사업에 참여한 학생들의 생생한 경험과 성과를 공유하고 사업의 교육적 가치와 우수 성과를 확산하기 위하여 'COSS사업 참여학생 수기 공모전'을 추진하고 있습니다. COSS사업에 참여하신 학생분들의 많은 참여 부탁드립니다 :) 가. 공모전 …",
+      "link": "https://www.jbnu.ac.kr/web/Board/220689/detailView.do",
+      "image": "",
+      "is_active": true,
+      "track": "campus",
+      "dday_info": {
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -573,6 +631,36 @@
       }
     },
     {
+      "id": "campus-220380",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "2026학년도 J-ABLE 활용 학습 수기 공모전 운영 안내",
+      "organizer": "교육혁신본부 교육혁신부",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "최우수상 1명(30만원), 우수상 3명(20만원), 장려상 6명(15만원), 입상 10명(10만원)",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.27 ~ 12.31 (23:59 마감)",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "result_date": "2027-01-15",
+      "result_label": "",
+      "description": "전북대학교 글로컬대학 30 교육혁신본부 2026학년도 J-ABLE 활용 학습 수기 공모전 * JBNU AI Based Learning & Evaluation 지금부터 J-ABLE로 공부해요! 공모 내용 J-ABLE 프로그램 참여 계기 및 참여 과정 AI 맞춤형 보완 학습을 활용한 학습 과정 및 방법 프로그램 참여 전·후 학습 태도 및 성취도 변화 등 참여 …",
+      "link": "https://www.jbnu.ac.kr/web/Board/220380/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=5VWGtgZFlrU8GU01RXC+Y8Ps8Ynycjtvg/STGzsnrDabogArox7F3zTHPRWuKQj7",
+      "is_active": true,
+      "deadline_source": "poster",
+      "track": "campus",
+      "dday_info": {
+        "text": "D-21",
+        "days": 21,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-4e28da74e8",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -669,6 +757,36 @@
       "dday_info": {
         "text": "D-25",
         "days": 25,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-219961",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "2026학년도 AI Agent 활용 문제해결 경진대회 운영 안내",
+      "organizer": "교육혁신본부 교육혁신부",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "총 상금 510만원! 최우수상 60만원, 우수상 40만원, 장 려 상 30만원, 입 상 15만원",
+      "target": "학부 재학생(팀별 2인 이상)",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.17 ~ 01.06 (23:59 마감)",
+      "deadline_date": "2027-01-06",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "교육혁신본부 전북대학교 글컬대학 30 AI Agent 활용 문제해결 경진대회 AI Agent를 처음 접해보는 학생도 참여 가능! 일상의 문제를 AI Agent로 해결하라! AI Agent를 활용한 나만의 창의적인 문제해결 아이디어를 펼쳐보세요! AI Agent 특강 11. 25.(수) 14:00-16:00 AI 이해 및 프롬프트 엔지니어링 11. 30.(월…",
+      "link": "https://www.jbnu.ac.kr/web/Board/219961/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=eNEzIkfZi/JrSOIPfxBjmUtTLO4P6oW8h3H4e/ViXgXUJ+/5j/Y8gExVae5WJIBC",
+      "is_active": true,
+      "deadline_source": "poster",
+      "track": "campus",
+      "dday_info": {
+        "text": "D-27",
+        "days": 27,
         "is_urgent": false,
         "is_closed": false
       }
