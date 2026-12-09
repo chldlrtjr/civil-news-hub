@@ -25,7 +25,8 @@ HEADERS = {
 }
 KST = timezone(timedelta(hours=9))
 
-# (cidx, 분야명, 최대 페이지) — 접수중(mode=ing) 목록만 본다. 접수예정 목록의 D-day는 접수 시작일 기준이라 마감일로 쓸 수 없음
+# (cidx, 분야명, 최대 페이지) — 분야 전체 목록에서 접수중·마감임박만 쓴다 (열린 공모전이 앞쪽에 모임).
+# mode=ing(접수중만) 목록은 마감 7일 이내 '마감임박'을 빼서 쓰지 않음. 접수예정의 D-day는 접수 시작일 기준이라 마감일로 쓸 수 없음
 # 어느 분야든 is_civil()을 통과한 토목 관련 공모전만 남긴다
 CATEGORIES = [
     (24, "건축/건설/인테리어", 3),
@@ -110,7 +111,7 @@ def parse_list_page(html: str, today: datetime, cidx: int) -> list:
         if sub:
             fields = [f.strip() for f in sub.get_text(strip=True).replace("분야 :", "").split(",") if f.strip()]
 
-        if "접수중" not in status_text:
+        if status_text not in ("접수중", "마감임박"):
             continue
         days = parse_dday(day_text)
         if days is None or not title:
@@ -264,7 +265,7 @@ def fetch_wevity(categories, keep, label: str, source: str = "wevity") -> list:
         seen_in_category = set()
         kept_count = 0
         for page in range(1, max_pages + 1):
-            url = f"{BASE_URL}?c=find&s=1&gub=1&cidx={cidx}&mode=ing&gp={page}"
+            url = f"{BASE_URL}?c=find&s=1&gub=1&cidx={cidx}&gp={page}"
             html = _list_pages.get(url)
             if html is None:
                 try:
@@ -283,7 +284,7 @@ def fetch_wevity(categories, keep, label: str, source: str = "wevity") -> list:
             ok_pages += 1
             new = [c for c in items if c["id"] not in seen_in_category]
             if not new:
-                break  # 마지막 페이지를 넘기면 빈 목록이거나 같은 목록이 반복됨
+                break  # 열린 공모전이 없는 쪽(뒤쪽은 마감된 것뿐)이거나 같은 목록이 반복됨
             for c in new:
                 seen_in_category.add(c["id"])
                 if c["id"] in seen or not keep(c):

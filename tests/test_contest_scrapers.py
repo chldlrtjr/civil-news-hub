@@ -88,6 +88,10 @@ WEVITY_HTML = """
     <div class="organ">A</div><div class="day">D-day <span class="dday ing">접수중</span></div></li>
   <li><div class="tit"><a href="?c=find&amp;ix=333">마감된 공모전</a></div>
     <div class="organ">B</div><div class="day">마감 <span class="dday end">마감</span></div></li>
+  <li><div class="tit"><a href="?c=find&amp;ix=444">마감 일주일 전 공모전</a></div>
+    <div class="organ">C</div><div class="day">D-3 <span class="dday soon">마감임박</span></div></li>
+  <li><div class="tit"><a href="?c=find&amp;ix=555">접수 시작 전 공모전</a></div>
+    <div class="organ">D</div><div class="day">D-20 <span class="dday ready">접수예정</span></div></li>
 </ul>
 """
 
@@ -96,7 +100,7 @@ class WevityParseTest(unittest.TestCase):
     def test_parse_list_page(self):
         today = datetime(2026, 10, 28, 9, 0, tzinfo=KST)
         items = wevity.parse_list_page(WEVITY_HTML, today, 24)
-        self.assertEqual([c["id"] for c in items], ["wevity-111976", "wevity-222"])
+        self.assertEqual([c["id"] for c in items], ["wevity-111976", "wevity-222", "wevity-444"])
         first = items[0]
         self.assertEqual(first["title"], "2026 유휴공간 활성화 아이디어 공모전")
         self.assertEqual(first["organizer"], "문화정원")

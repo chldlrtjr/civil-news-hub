@@ -8,6 +8,7 @@ Civil News Hub - 토목 공모전 수집 파이프라인 (contest_scraper.py)
 - wevity : wevity_contest_scraper (위비티 건축/건설 분야 접수중 목록)
 - campus : jbnu_contest_scraper (전북대 교내·학생공지)
 - devevent / wevity_it : it_contest_scraper (컴퓨터공학 공모전·해커톤, track="it"으로 따로 표시)
+- contestkorea / contestkorea_it : contestkorea_contest_scraper (콘테스트코리아 아이디어·과학IT 분야, 같은 토목·IT 필터)
 규칙 준수 (GEMINI.md):
 1. contest_validator로 마감/과거/블랙리스트 항목 차단, 저장 직전 전수 재검증
 2. 접수 마감된 공모전은 목록에서 즉시 제외 (Rule 1-⑤)
@@ -25,6 +26,7 @@ from datetime import datetime, timezone, timedelta
 from bs4 import BeautifulSoup
 import contest_notice_parser
 import contest_validator
+import contestkorea_contest_scraper
 import it_contest_scraper
 import jbnu_contest_scraper
 import wevity_contest_scraper
@@ -49,6 +51,8 @@ SOURCES = [
     ("wevity", "위비티", wevity_contest_scraper.fetch_wevity_contests),
     ("devevent", "데브이벤트", it_contest_scraper.fetch_devevent_contests),
     ("wevity_it", "위비티 IT", it_contest_scraper.fetch_wevity_it_contests),
+    ("contestkorea", "콘테스트코리아", contestkorea_contest_scraper.fetch_civil_contests),
+    ("contestkorea_it", "콘테스트코리아 IT", contestkorea_contest_scraper.fetch_it_contests),
 ]
 
 
@@ -112,7 +116,7 @@ def normalize_title(title: str) -> str:
 def source_of(contest: dict) -> str:
     """이전 contests.json 항목의 수집원 키 (source 필드가 없던 예전 수동 항목은 manual)"""
     src = contest.get("source")
-    if src in ("campus", "wevity", "devevent", "wevity_it"):
+    if src in ("campus", "wevity", "devevent", "wevity_it", "contestkorea", "contestkorea_it"):
         return src
     return "manual"
 
@@ -237,11 +241,11 @@ def scrape_civil_contests():
             "성남시 창의도시계획", "물빛정원"
         ])
 
-        if (track == "it" or source in ("devevent", "wevity_it")) and not is_civil_domain:
+        if (track == "it" or source in ("devevent", "wevity_it", "contestkorea_it")) and not is_civil_domain:
             c["category"] = "컴퓨터공학"
             c["track"] = "it"
             c["badge_color"] = "blue"
-        elif is_civil_domain or source in ("manual", "wevity"):
+        elif is_civil_domain or source in ("manual", "wevity", "contestkorea"):
             c["category"] = "토목"
             c["track"] = "civil"
             c["badge_color"] = "emerald"
