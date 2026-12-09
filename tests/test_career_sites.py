@@ -108,6 +108,72 @@ if __name__ == "__main__":
     unittest.main()
 
 
+def kecc_row(sn, dept, title, period, kind="신입", state="마감"):
+    return f"""<tr><td>1</td><td data-txt="구분 : ">{dept}</td>
+    <td data-txt="제목 : "><a href="/sub/apply/view.php?idx={sn}">{title}</a></td>
+    <td data-txt="공고기간 : ">{period}</td><td data-txt="채용구분 : ">{kind}</td>
+    <td data-txt="상태 :" class="situation"><p class="deadline">{state}</p></td></tr>"""
+
+
+def kecc_page(*rows):
+    return "<table><tbody><tr><th>번호</th><th>구분</th><th>제목</th><th>공고기간</th><th>채용구분</th><th>상태</th></tr>" + "".join(rows) + "</tbody></table>"
+
+
+class KeccTest(unittest.TestCase):
+    def test_open_intern_posting(self):
+        jobs = career_sites.parse_kecc(kecc_page(kecc_row(95, "토목_인프라(도로, 공항, 철도), 토목_수자원, 조경_조경", "2027년 채용연계형 인턴사원 공개채용",
+                                                          "2026-11-20 ~ 2026-12-05", state="접수중")), TODAY)
+        j = jobs[0]
+        self.assertEqual((j["id"], j["career"], j["deadline_date"], j["period"]), ("kecc-95", "인턴", "2026-12-05", "2026.11.20 ~ 2026.12.05"))
+        self.assertEqual(j["fields"], ["토목_인프라(도로, 공항, 철도)", "토목_수자원"])
+        self.assertEqual(j["link"], "https://recruit.kecc.co.kr/sub/apply/view.php?idx=95")
+
+    def test_closed_or_expired_or_non_civil_dropped(self):
+        page = kecc_page(kecc_row(1, "토목_구조", "인턴", "2026-11-20 ~ 2026-12-05", state="마감"),
+                         kecc_row(2, "토목_구조", "인턴", "2026-11-01 ~ 2026-11-20", state="접수중"),
+                         kecc_row(3, "경영관리_재무(IR)", "재무 경력직", "2026-11-20 ~ 2026-12-05", kind="경력", state="접수중"))
+        self.assertEqual(career_sites.parse_kecc(page, TODAY), [])
+
+    def test_structure_change_raises(self):
+        with self.assertRaises(career_sites.ParseError):
+            career_sites.parse_kecc("<html></html>", TODAY)
+        with self.assertRaises(career_sites.ParseError):
+            career_sites.parse_kecc(kecc_page(kecc_row(1, "토목", "인턴", "상시")), TODAY)
+
+
+def saman_row(sn, title, state, end):
+    return f"""<tr data-static-board-row data-search="본문"><td class="td_subject"><a href="./{sn}.html">{title}</a></td>
+    <td class="td_date">{state}</td><td class="td_date">{end}</td></tr>"""
+
+
+def saman_page(*rows):
+    return '<table class="board-table recruit-board-table"><thead><tr><th>모집부문</th></tr></thead><tbody>' + "".join(rows) + "</tbody></table>"
+
+
+class SamanTest(unittest.TestCase):
+    def test_open_posting_without_summary(self):
+        j = career_sites.parse_saman(saman_page(saman_row(105, "2027년 (주)삼안 신입사원 공개채용", "진행중", "2026-12-01")), TODAY)[0]
+        self.assertEqual((j["id"], j["career"], j["period"], j["summary"]), ("saman-105", "신입", "~ 2026.12.01", ""))
+        self.assertEqual(j["link"], "https://www.samaneng.com/board/recruit2/105.html")
+
+    def test_stale_open_badge_and_blank_date_dropped(self):
+        page = saman_page(saman_row(105, "신입사원 공개채용", "진행중", "2026-11-20"),  # 실제로 마감 뒤에도 '진행중'이었음
+                          saman_row(100, "신입사원 공개채용", "마감", ""), saman_row(94, "경력사원 모집", "마감", "2019.07.18"))
+        self.assertEqual(career_sites.parse_saman(page, TODAY), [])
+
+    def test_structure_change_raises(self):
+        with self.assertRaises(career_sites.ParseError):
+            career_sites.parse_saman("<html></html>", TODAY)
+        with self.assertRaises(career_sites.ParseError):
+            career_sites.parse_saman(saman_page(saman_row(1, "신입", "진행중", "")), TODAY)
+
+    def test_collect_reads_utf8(self):
+        r = mock.Mock(status_code=200, text=saman_page())
+        with mock.patch.object(career_sites.safe_http, "fetch", return_value=r) as f:
+            self.assertEqual(career_sites.collect_saman(TODAY), [])
+        self.assertEqual((f.call_args.kwargs["hosts"], r.encoding), ({"www.samaneng.com"}, "utf-8"))
+
+
 class CategoryNameTest(unittest.TestCase):
     def test_same_as_job_scraper(self):
         import job_scraper
@@ -167,4 +233,4 @@ class RecruiterTest(unittest.TestCase):
 
     def test_sites_list_has_all_sources(self):
         self.assertEqual([n for n, _ in career_sites.SITES],
-                         ["유신 채용 페이지", "한국건설기술연구원 채용 페이지", "DL이앤씨 채용 페이지", "GS건설 채용 페이지", "도화엔지니어링 채용 페이지"])
+                         ["유신 채용 페이지", "한국건설기술연구원 채용 페이지", "한국종합기술 채용 페이지", "삼안 채용 페이지", "DL이앤씨 채용 페이지", "GS건설 채용 페이지", "도화엔지니어링 채용 페이지"])

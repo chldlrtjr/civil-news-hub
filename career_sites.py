@@ -19,17 +19,22 @@ import safe_http
 
 YOOSHIN = "유신 채용 페이지"
 KICT = "한국건설기술연구원 채용 페이지"
+KECC = "한국종합기술 채용 페이지"
+SAMAN = "삼안 채용 페이지"
 
 YOOSHIN_URL = "https://www.yooshin.com/career/opportunities"
 KICT_URL = "https://www.kict.re.kr/announcementRecruitWeb/getAnnouncementRecruitList.es?mid=a10513030000"
 KICT_VIEW = "https://www.kict.re.kr/announcementRecruitWeb/getAnnouncementRecruitView.es?mid=a10513030000&id={}"
+KECC_URL = "https://recruit.kecc.co.kr/sub/apply/job_posting.php"
+# 삼안 robots.txt: Content-Signal ai-train=no, AI 요약 금지 → 제목·마감일·링크만 쓰고 summary 는 비워 둠
+SAMAN_URL = "https://www.samaneng.com/board/recruit2/index.html"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; civil-news-hub/1.0)"}
 
 # 토목 관련 부문·직무이거나 학생이 지원할 수 있는 채용(연수직·인턴·신입 공채)
 # ('구조'만으로는 건축구조와 구분이 안 돼서 뺌: DL이앤씨 '건축구조모듈러팀')
 CIVIL_RE = re.compile(r"토목|인프라|도로|교량|토질|지반|터널|철도|항만|공항|수자원|댐|하천|상하수도|상수도|하수|단지|측량|교통"
                       r"|건설사업관리|CM|연수직|학생연구원|신진연구원|인턴|신입|공개채용|공채")
-DATE = r"(\d{4})[./](\d{2})[./](\d{2})"
+DATE = r"(\d{4})[./-](\d{2})[./-](\d{2})"
 # job_scraper.JOB_CATEGORIES 와 같은 이름 (서로 import 하지 않게 여기 적고 테스트로 맞는지 확인)
 CATEGORY_NAMES = {"public": "공기업·공공기관", "builder": "건설·민간기업", "engineering": "설계·엔지니어링"}
 
@@ -54,15 +59,17 @@ def _job(source, sn, company, category_id, title, start, end, link, career, fiel
         "title": title, "fields": list(fields), "career": career,
         "is_intern": career == "인턴", "intern_type": "",
         "location": "공고 원문 참조",
-        "period": f"{start.replace('-', '.')} ~ {end.replace('-', '.') if end else '채용 시 마감'}",
+        "period": f"{start.replace('-', '.')} ~ {end.replace('-', '.') if end else '채용 시 마감'}".strip(),
         "deadline_date": end, "tags": list(tags), "link": link, "summary": "", "steps": [],
     }
 
 
-def _get(url, host):
+def _get(url, host, encoding=None):
     r = safe_http.fetch(url, headers=HEADERS, hosts={host})
     if r.status_code != 200:
         raise ParseError(f"{url} 응답 {r.status_code}")
+    if encoding:  # 헤더에 charset 이 없어 requests 가 ISO-8859-1 로 읽는 사이트
+        r.encoding = encoding
     return r.text
 
 
@@ -125,6 +132,71 @@ def parse_kict(text, today):
     return jobs
 
 
+def parse_kecc(text, today):
+    """한국종합기술 채용공고 표: 구분(모집 부문 전체)·제목·공고기간(YYYY-MM-DD ~ YYYY-MM-DD)·채용구분·상태가 칸마다 글자로 있어요"""
+    start_at = text.find("<th>공고기간</th>")
+    if start_at < 0:
+        raise ParseError("한국종합기술 채용공고 표를 못 찾았어요")
+    rows = [r for r in re.findall(r"<tr>(.*?)</tr>", text[start_at:], re.S) if "data-txt" in r]
+    jobs, read = [], 0
+    for row in rows:
+        cells = dict((_text(k).rstrip(": "), v) for k, v in re.findall(r'<td data-txt="([^"]*)"[^>]*>(.*?)</td>', row, re.S))
+        link = re.search(r'href="/sub/apply/view\.php\?idx=(\d+)"', cells.get("제목", ""))
+        title = _text(cells.get("제목"))
+        m = re.search(DATE + r"\s*~\s*" + DATE, _text(cells.get("공고기간")))
+        if not (link and title and m):
+            continue
+        read += 1
+        start, end = "-".join(m.group(1, 2, 3)), "-".join(m.group(4, 5, 6))
+        dept, kind = _text(cells.get("구분")), _text(cells.get("채용구분"))
+        if "마감" in _text(cells.get("상태")) or end < today:
+            continue
+        if kind != "신입" and not CIVIL_RE.search(dept + " " + title):
+            continue
+        civil = list(dict.fromkeys(x.strip() for x in re.split(r",(?![^()]*\))", dept) if x.strip().startswith("토목")))
+        sn = link.group(1)
+        jobs.append(_job(KECC, f"kecc-{sn}", "한국종합기술", "engineering", title, start, end,
+                         f"https://recruit.kecc.co.kr/sub/apply/view.php?idx={sn}",
+                         "인턴" if "인턴" in title else (kind or "신입·경력"), fields=civil,
+                         tags=[kind] if kind else [], company_type="설계·엔지니어링"))
+    if rows and not read:
+        raise ParseError("한국종합기술 공고 줄은 있는데 공고기간을 하나도 못 읽었어요")
+    return jobs
+
+
+def parse_saman(text, today):
+    """삼안 채용 게시판: 제목·마감여부·마감일만 목록에 글자로 있어요 (시작일 없음, 옛 글은 마감일이 빈 칸)"""
+    box = re.search(r'<table class="[^"]*recruit-board-table[^"]*">(.*?)</table>', text, re.S)
+    if not box:
+        raise ParseError("삼안 채용 게시판 표를 못 찾았어요")
+    rows = re.findall(r"<tr\b[^>]*data-static-board-row[^>]*>(.*?)</tr>", box.group(1), re.S)
+    jobs, read = [], 0
+    for row in rows:
+        a = re.search(r'<a href="\./(\d+)\.html">(.*?)</a>', row, re.S)
+        cells = [_text(c) for c in re.findall(r'<td class="td_date">(.*?)</td>', row, re.S)]
+        m = re.search(DATE, cells[1]) if len(cells) == 2 else None
+        if not (a and m):
+            continue
+        read += 1
+        sn, title, end = a.group(1), _text(a.group(2)), "-".join(m.group(1, 2, 3))
+        if cells[0] != "진행중" or end < today or not CIVIL_RE.search(title):
+            continue
+        career = "신입·경력" if "신입" in title and "경력" in title else ("경력" if "경력" in title else "신입")
+        jobs.append(_job(SAMAN, f"saman-{sn}", "삼안", "engineering", title, "", end,
+                         f"https://www.samaneng.com/board/recruit2/{sn}.html", career, company_type="설계·엔지니어링"))
+    if rows and not read:
+        raise ParseError("삼안 공고 줄은 있는데 마감일을 하나도 못 읽었어요")
+    return jobs
+
+
+def collect_kecc(today):
+    return parse_kecc(_get(KECC_URL, "recruit.kecc.co.kr"), today)
+
+
+def collect_saman(today):
+    return parse_saman(_get(SAMAN_URL, "www.samaneng.com", encoding="utf-8"), today)
+
+
 def collect_yooshin(today):
     return parse_yooshin(_get(YOOSHIN_URL, "www.yooshin.com"), today)
 
@@ -182,5 +254,5 @@ def collect_recruiter(site, today):
 
 
 # job_scraper 가 출처 이름으로 결과·실패를 관리해요 (이름 = 공고의 source 값)
-SITES = [(YOOSHIN, collect_yooshin), (KICT, collect_kict)] + [
+SITES = [(YOOSHIN, collect_yooshin), (KICT, collect_kict), (KECC, collect_kecc), (SAMAN, collect_saman)] + [
     (f"{site[0]} 채용 페이지", lambda today, site=site: collect_recruiter(site, today)) for site in RECRUITER_SITES]
