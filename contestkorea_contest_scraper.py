@@ -108,7 +108,12 @@ _pages = {}
 def _get(code, page):
     url = LIST_URL.format(code=code, page=page)
     if url not in _pages:
-        r = safe_http.fetch(url, headers=HEADERS, hosts={HOST})
+        try:
+            r = safe_http.fetch(url, headers=HEADERS, hosts={HOST})
+        except OSError:  # socket.gaierror(safe_http 의 사전 주소 확인)와 requests.ConnectionError 둘 다
+            # jcloud DNS 가 가끔 한 번씩 빈 응답을 줌 (2026-12-10 06:00 'No address associated with hostname') → 한 번만 다시
+            time.sleep(3)
+            r = safe_http.fetch(url, headers=HEADERS, hosts={HOST})
         if r.status_code != 200:
             raise ContestKoreaFetchError(f"{url} 응답 {r.status_code}")
         r.encoding = "utf-8"

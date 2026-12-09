@@ -117,7 +117,8 @@ def parse_list_page(html: str, today: datetime, cidx: int) -> list:
         if days is None or not title:
             continue
 
-        deadline = (today + timedelta(days=days)).date()
+        # 위비티 D-day 는 남은 시간을 올림해서 셈: 마감 12-14 인 공고가 12-10 아침에 'D-5' (상세 페이지 9건 모두 하루 차이, 2026-12-10)
+        deadline = (today + timedelta(days=max(days - 1, 0))).date()
         items.append({
             "id": f"wevity-{ix}",
             "source": "wevity",

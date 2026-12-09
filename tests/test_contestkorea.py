@@ -1,4 +1,5 @@
 import os
+import socket
 import sys
 import unittest
 from datetime import date
@@ -77,6 +78,14 @@ class FetchTest(unittest.TestCase):
         with mock.patch.object(ck.safe_http, "fetch", return_value=mock.Mock(status_code=503, text="")), \
                 mock.patch.dict(ck._pages, clear=True), self.assertRaises(ck.ContestKoreaFetchError):
             ck.fetch_civil_contests()
+
+    def test_dns_hiccup_retried_once(self):
+        ok = mock.Mock(status_code=200, text=page())
+        err = socket.gaierror(-5, "No address associated with hostname")
+        with mock.patch.object(ck.safe_http, "fetch", side_effect=[err, ok]) as f, mock.patch.object(ck.time, "sleep"), \
+                mock.patch.dict(ck._pages, clear=True):
+            self.assertEqual(ck._get("031410001", 1), page())
+        self.assertEqual(f.call_count, 2)
 
     def test_missing_list_is_not_cached(self):
         r = mock.Mock(status_code=200, text="<html>점검 중</html>")

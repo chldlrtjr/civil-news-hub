@@ -104,7 +104,7 @@ class WevityParseTest(unittest.TestCase):
         first = items[0]
         self.assertEqual(first["title"], "2026 유휴공간 활성화 아이디어 공모전")
         self.assertEqual(first["organizer"], "문화정원")
-        self.assertEqual(first["deadline_date"], "2026-11-09")
+        self.assertEqual(first["deadline_date"], "2026-11-08")  # D-12 는 올림한 값이라 실제 마감은 11일 뒤
         self.assertEqual(first["fields"], ["건축/건설/인테리어", "기획/아이디어"])
         self.assertEqual(items[1]["deadline_date"], "2026-10-28")
 
