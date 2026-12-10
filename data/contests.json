@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-10 16:01:44",
-  "last_updated_display": "12월 10일 16:01",
-  "total_count": 36,
-  "featured_count": 36,
+  "last_updated": "2026-12-10 17:01:53",
+  "last_updated_display": "12월 10일 17:01",
+  "total_count": 37,
+  "featured_count": 37,
   "categories": [
     "ALL",
     "토목",
@@ -747,6 +747,41 @@
       "link": "https://challenge.vibe-x.app/entrys",
       "image": "",
       "is_active": true,
+      "dday_info": {
+        "text": "D-10",
+        "days": 10,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112815",
+      "source": "wevity_it",
+      "source_name": "위비티",
+      "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집",
+      "organizer": "한국원자력협력재단",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "대학생",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.26 ~ 12.20 마감",
+      "deadline_date": "2026-12-20",
+      "deadline_time": "23:59",
+      "fields": [
+        "웹/모바일/IT"
+      ],
+      "description": "한국원자력협력재단 주최 · 분야: 웹/모바일/IT",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112815",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-11-26",
+      "prize_total": "1천만원이하",
+      "prize_first": "120만원",
+      "homepage": "https://www.konicof.or.kr/neti/html/sub05/0501.html?mode=V&no=41af0915179ff71c4d865dab55e8821f&GotoPage=1&category=",
+      "track": "it",
       "dday_info": {
         "text": "D-10",
         "days": 10,
