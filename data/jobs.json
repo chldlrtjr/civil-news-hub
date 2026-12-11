@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-11 23:01",
-  "last_updated_display": "2026년 12월 11일 23:01",
+  "last_updated": "2026-12-12 00:02",
+  "last_updated_display": "2026년 12월 12일 00:02",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 24,
+  "total_count": 22,
   "failed_sources": [],
   "categories": [
     {
@@ -23,70 +23,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "alio-307444",
-      "source": "잡알리오",
-      "company": "주택관리공단(주)",
-      "company_type": "공공기관",
-      "category_id": "public",
-      "category_name": "공기업·공공기관",
-      "title": "채용형 인턴 채용공고(주택관리공단 강원지사)",
-      "fields": [
-        "건설",
-        "기계",
-        "전기.전자",
-        "환경.에너지.안전"
-      ],
-      "career": "인턴",
-      "is_intern": true,
-      "intern_type": "채용형",
-      "civil_match": "건설 분야 · 공고문 확인",
-      "location": "강원",
-      "period": "2026.11.25 ~ 2026.12.11",
-      "deadline_date": "2026-12-11",
-      "tags": [
-        "채용형 인턴",
-        "건설 분야 · 공고문 확인",
-        "1명"
-      ],
-      "link": "https://job.alio.go.kr/recruitview.do?idx=307444",
-      "summary": "○ 응시자격 · 학력, 어학, 성별, 연령 : 제한없음 · 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자 * 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능 · 기타 : 공단 직원채용 결격사유에 해당되지 않는 자",
-      "steps": [
-        "1차 서류전형",
-        "2차 면접전형"
-      ]
-    },
-    {
-      "id": "w24-187804",
-      "source": "고용24 공채속보",
-      "company": "요진건설산업",
-      "company_type": "중견기업",
-      "category_id": "builder",
-      "category_name": "건설·민간기업",
-      "title": "각 부문 경력/신입사원 채용",
-      "fields": [
-        "[경력] 본사견적 外"
-      ],
-      "career": "신입·경력",
-      "is_intern": false,
-      "intern_type": "",
-      "location": "서울,지역무관",
-      "period": "2026.12.02 ~ 2026.12.11",
-      "deadline_date": "2026-12-11",
-      "tags": [
-        "정규직",
-        "중견기업"
-      ],
-      "link": "https://www.yojin.co.kr/recruit/board/view/84#",
-      "summary": "[경력] - 본사견적 / 전산(AI) / 건축공무 / 건축시공 / 품질(건축) / 기계 / 전기 [신입] - 건축 / 기계 / 토목 / 전기 / 안전 ※ 모집분야별 상세 내용은 채용 홈페이지 참조하시기 바랍니다.",
-      "steps": [
-        "서류전형",
-        "1차 면접",
-        "2차 면접",
-        "신체검사",
-        "채용"
-      ]
-    },
     {
       "id": "w24-188334",
       "source": "고용24 공채속보",
