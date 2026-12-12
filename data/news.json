@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-12 17:01:14",
-  "last_updated_display": "12월 12일 17:01",
-  "total_count": 287,
-  "raw_total_count": 562,
-  "duplicate_count": 275,
+  "last_updated": "2026-12-12 18:01:13",
+  "last_updated_display": "12월 12일 18:01",
+  "total_count": 283,
+  "raw_total_count": 564,
+  "duplicate_count": 281,
   "failed_sources": [],
   "trending_keywords": [
     "철도망",
@@ -11,7 +11,7 @@
     "국토부",
     "항만공사",
     "AI",
-    "지반침하",
+    "싱크홀",
     "신기술",
     "방파제"
   ],
@@ -44,31 +44,157 @@
   ],
   "articles": [
     {
-      "id": "53461f18dd37",
-      "title": "남해고속도로 부산 방향 함안2터널 인근서 3중 추돌…5㎞ 정체",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPb2ZpV05zQ2pvLUo5SUtVWHE4NUN1cnVObW5IOWNYT0FRc2NDdUhUbmpTd19DalhBbkJkcWN6NkE3VU9pZzBGZmpNbXZ2WEU4ZF9mZzBGTVZXbURMZlZ5OQ?oc=5",
-      "publisher": "아시아경제",
+      "id": "e0568e688166",
+      "title": "남해고속도로 함안2터널 인근서 화물차 추돌…2명 부상",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890005&plink=ORI&cooper=NAVER",
+      "publisher": "SBS",
       "category_id": "road_rail",
       "category_name": "도로·교량·철도",
       "badge_color": "emerald",
-      "snippet": "12일 오후 2시12분께 경남 함안군 칠원읍 남해고속도로 부산 방향 함안2터널 입구 인근에서 차량 3대가 잇따라 추돌.",
-      "iso_date": "2026-12-12T16:00:46+09:00",
-      "published_at": "2026-12-12 16:00",
-      "relative_date": "59분 전",
+      "snippet": "여파로 부산 방향 5km 구간에 차량 정체가 빚어졌다가 20분쯤 뒤 해소됐습니다. 경찰은 화물차 운전자의 전방주시 태만으로 사고가 난 것으로 보고 정확한 경위를 조사 중입니다. (사진=한국도로공사 CCTV 캡처, 연합뉴스)",
+      "iso_date": "2026-12-12T17:51:00+09:00",
+      "published_at": "2026-12-12 17:51",
+      "relative_date": "9분 전",
       "is_opinion": false,
       "related_articles": [
+        {
+          "id": "53461f18dd37",
+          "title": "남해고속도로 부산 방향 함안2터널 인근서 3중 추돌…5㎞ 정체",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBPb2ZpV05zQ2pvLUo5SUtVWHE4NUN1cnVObW5IOWNYT0FRc2NDdUhUbmpTd19DalhBbkJkcWN6NkE3VU9pZzBGZmpNbXZ2WEU4ZF9mZzBGTVZXbURMZlZ5OQ?oc=5",
+          "publisher": "아시아경제",
+          "relative_date": "1시간 전",
+          "published_at": "2026-12-12 16:00",
+          "iso_date": "2026-12-12T16:00:46+09:00",
+          "image": ""
+        },
         {
           "id": "b2763028b383",
           "title": "남해고속도 부산방향 함안2터널 근처에서 3중 추돌…차량 정체",
           "link": "https://www.yna.co.kr/view/AKR20261212037100052?input=1195m",
           "publisher": "연합뉴스",
-          "relative_date": "1시간 전",
+          "relative_date": "2시간 전",
           "published_at": "2026-12-12 15:51",
           "iso_date": "2026-12-12T15:51:00+09:00",
           "image": ""
         }
       ],
-      "latest_iso_date": "2026-12-12T16:00:46+09:00",
+      "latest_iso_date": "2026-12-12T17:51:00+09:00",
+      "image": ""
+    },
+    {
+      "id": "3bfc4c66abaa",
+      "title": "충남도의회, '중부권 동서횡단철도 조기 추진을 위한 연구모임' 제3차 회...",
+      "link": "https://www.newstnt.com/news/articleView.html?idxno=733752",
+      "publisher": "뉴스티앤티",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "충남도의회(의장 조철기)는 지난 11일 의회 회의실에서 '중부권 동서횡단철도 조기 추진을 위한 연구모임(대표 김영수, 이하 연구모임)'이 제3차 회의 및 연구용역 최종보고회를 개최하고, 제5차 국가철도망 구축계획안...",
+      "iso_date": "2026-12-12T17:30:00+09:00",
+      "published_at": "2026-12-12 17:30",
+      "relative_date": "30분 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "e65a3d3239ec",
+          "title": "충남도의회, ‘중부권 동서횡단철도’ 조기 착공 로드맵 확정",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aQ1JkX01Gdk03X3UySm9CYjJLY095ZmpiQmVtY3FNdzctRHV3WHo1MGxORFhoMjVGTzJmcFJYOVVBd0d0WFlGckV3MmVPWl9Rb1ZYMnJfRWNaalZLNTJPM1Vmam9iMjA2ajJr?oc=5",
+          "publisher": "충청메시지",
+          "relative_date": "17시간 전",
+          "published_at": "2026-12-12 00:56",
+          "iso_date": "2026-12-12T00:56:08+09:00",
+          "image": ""
+        },
+        {
+          "id": "b94fb672fdd9",
+          "title": "충남도의회, 중부권 동서횡단철도 조기 착공 ‘4대 전략’ 제시",
+          "link": "https://www.metroseoul.co.kr/article/20261211500388",
+          "publisher": "서울신문",
+          "relative_date": "19시간 전",
+          "published_at": "2026-12-11 22:14",
+          "iso_date": "2026-12-11T22:14:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "81008e630d85",
+          "title": "충남도의회, 동서횡단철도·문화관광·탄소중립 3대 연구모임 정책 해법 도출",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wNlVIdDIzUmJycUVCZ2J6dDVxUmpzRXcwNmY4U0g4YTMwMTB2bkZqckdub2VhTVp6TktwOGNTVnBqZDBtNmFHTk91a0pVT0RoR293LUVJdmRWVER0WkpZSWEtU0tjb3IwMEoxSnRrd3VXMXVC0gF0QVVfeXFMT3A2VUh0MjNSYnJxRUJnYnp0NXFSanNFdzA2ZjhTSDhhMzAxMHZuRmpyR25vZWFNWnpOS3A4Y1NWcGpkMG02YUdOT3VrSlVPRGhHb3ctRUl2ZFZURHRaSllJYS1TS2NvcjAwSjFKdGt3dVcxdUI?oc=5",
+          "publisher": "뉴스워커",
+          "relative_date": "어제",
+          "published_at": "2026-12-11 17:46",
+          "iso_date": "2026-12-11T17:46:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "fbe1f78793e9",
+          "title": "충남도의회, 중부권 동서횡단철도 조기 착공 위한 4대 실행전략 마련",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qdGo2NVUzeUpzWFdtNEFoenR6VFlwTTR6OWlWLUVSdjdKajFFOTNWdkdTOER2cm03Q3UtMjNwcFo5N2s1?oc=5",
+          "publisher": "뉴스파고",
+          "relative_date": "어제",
+          "published_at": "2026-12-11 16:09",
+          "iso_date": "2026-12-11T16:09:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "5933f5a4a6b3",
+          "title": "서산~괴산~울진 잇는 ‘중부권 동서횡단철도’, 국가철도망 계획안에 담겼다",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uODBLU0VSQnN6cFVPRWJhMnVhN0lLTEVYQ245UlBmTGV6MGZVX1dyZVFQdlM5Y0VuR2l1MDlKTmZpdmhaUjljWDhxN2RLdF9D?oc=5",
+          "publisher": "경남포스트",
+          "relative_date": "어제",
+          "published_at": "2026-12-11 08:51",
+          "iso_date": "2026-12-11T08:51:00+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-12T17:30:00+09:00",
+      "image": ""
+    },
+    {
+      "id": "0164a54f523c",
+      "title": "부산항만공사, 혹한기 대비 특별 안전점검 실시",
+      "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291924",
+      "publisher": "busanmbc.co.kr",
+      "category_id": "water_port",
+      "category_name": "수자원·하천·항만",
+      "badge_color": "cyan",
+      "snippet": "부산MBC)부산항만공사는 겨울철 혹한기를 대비해 부산항 주요 현장에 대한 안전점검을 실시하고 방한용품을 지원했다고 밝혔습니다. 항만공사는 항만 하역과 건설현장은 옥외 작업 비중이 높고 낮은 기온과 강풍에 장시간...",
+      "iso_date": "2026-12-12T17:10:00+09:00",
+      "published_at": "2026-12-12 17:10",
+      "relative_date": "50분 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "340149bd1122",
+      "title": "송언석 의원 “김천역 선상역사·대경선 연장 차질 없이 추진…철도 중심지 도약”",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjZ09QZXdvV2VuYU9pbl9SU2c1elpQS3ozRnkyZHlmMnB2bVhZSnBhZm9senlVZk9sOTBhY2M2N0VPQ240NVVHeEhvdmRtdmdHb1dJTGlTXzgyUQ?oc=5",
+      "publisher": "산청인터넷신문",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "송언석 국회의원이 12일 김천 국회의원 사무실에서 기자간담회를 열고 김천역 선상역사 건립과 대구권 광역철도(대경선) 김천 연장, 산업단지 기반 시설 확충 등 주요 지역 현안의 추진",
+      "iso_date": "2026-12-12T17:06:00+09:00",
+      "published_at": "2026-12-12 17:06",
+      "relative_date": "54분 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "c6d44cd7271b",
+      "title": "서울시 4급 과장 승진 35명 내정…과학기술직 54.3% 과반, ‘도시·인프라 실행력’ 방점",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBya1UxVHllOWF2YTd1SmJQeEh4ZEoxYThuNXR1RHc3RF9PM1IySTFnaTJxYnBJb0RzXzRpdmppS0ZLNWdNcmRSRkc4Vms3TWZ3Um5qZk1NTUZ2UmJSal9VV3FlVTVobGlsVnl2b0RHRHM5Z9IBckFVX3lxTFBya1UxVHllOWF2YTd1SmJQeEh4ZEoxYThuNXR1RHc3RF9PM1IySTFnaTJxYnBJb0RzXzRpdmppS0ZLNWdNcmRSRkc4Vms3TWZ3Um5qZk1NTUZ2UmJSal9VV3FlVTVobGlsVnl2b0RHRHM5Zw?oc=5",
+      "publisher": "메가경제",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "서울시 4급 과장 승진 35명 내정…과학기술직 54.3% 과반, ‘도시·인프라 실행력’ 방점. 토목 종합 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
+      "iso_date": "2026-12-12T15:04:37+09:00",
+      "published_at": "2026-12-12 15:04",
+      "relative_date": "2시간 전",
+      "is_opinion": false,
+      "related_articles": [],
       "image": ""
     },
     {
@@ -82,7 +208,7 @@
       "snippet": "항만공사 통합 논의가 이어지는 가운데 여수·광양항의 산업적 특수성과 지역의 독자적인 의사결정권을 보장해야 한다는 목소리가 나왔다.여수국가산업단지와 광양제철소를 배후에 둔 여수·광양항의 특성상 지역 산업의 변화에 신속하게 대응할 수 있는 항만 운영체계가 필요하다는 주장이다.전남광주통합특",
       "iso_date": "2026-12-12T14:55:00+09:00",
       "published_at": "2026-12-12 14:55",
-      "relative_date": "2시간 전",
+      "relative_date": "3시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -90,7 +216,7 @@
           "title": "[광양시 정책 브리핑]4대 항만공사 통합 반대 포럼서 여수광양항 자율성 확보 촉구",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOSkNOSXFhT0phaF8tSWR4QW9VUFhBNnBrY1JaNTVWSmdqUGd6Q0hnSHl0dkNNZFRtMXh2WVo3MnRNUmN6NHkzbmxfSVNVVTVxTUdQaVBBMG5ieFN4a1ZuRg?oc=5",
           "publisher": "NSP통신",
-          "relative_date": "18시간 전",
+          "relative_date": "19시간 전",
           "published_at": "2026-12-11 22:40",
           "iso_date": "2026-12-11T22:40:42+09:00",
           "image": ""
@@ -100,7 +226,7 @@
           "title": "광양시, 항만공사 통합 대응 논의",
           "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAweUFTYUY5aFphZl9mYlpPblE3cTBSeWFrWVhSSzVkRWF0Vm5KR0VTS29KYXZBUzRxRmxMb0llWFZqdlVLa3JYSmRBalNkTF9PSE5GMFdCX284NUQ0bW9JUXk3MGlsbG12bkFZ?oc=5",
           "publisher": "광양경제신문",
-          "relative_date": "19시간 전",
+          "relative_date": "20시간 전",
           "published_at": "2026-12-11 21:05",
           "iso_date": "2026-12-11T21:05:29+09:00",
           "image": ""
@@ -110,7 +236,7 @@
           "title": "전남광주통합특별시의회, ‘항만공사 통합, 여수광양항의 미래를 묻다’ 포럼 개최",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92M3NBOW9nMGhvQ0p1bWUtdGREd3hWOTRRNkJvWFlkYmJ0ajlzaU9sZUU2UG9PRXk2ZTZhSGU2Z2hPcWxwVWY5cVlaUUZHbGsy?oc=5",
           "publisher": "뉴스미터",
-          "relative_date": "20시간 전",
+          "relative_date": "21시간 전",
           "published_at": "2026-12-11 20:03",
           "iso_date": "2026-12-11T20:03:02+09:00",
           "image": ""
@@ -120,7 +246,7 @@
           "title": "광양시, 4대 항만공사 통합 대응 위한 지역사회 공론의 장 마련",
           "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBtcXlHVGFUVmVFaUItX3VSOHczSS1NcHhqaE5FaVZkZmZtdUlkRjJIbDV3bUpuTkU3MUVVLV9sbjE2OHhyTzd2emtSc0JudFV2cVF5TQ?oc=5",
           "publisher": "타임뉴스",
-          "relative_date": "21시간 전",
+          "relative_date": "22시간 전",
           "published_at": "2026-12-11 19:02",
           "iso_date": "2026-12-11T19:02:01+09:00",
           "image": ""
@@ -140,7 +266,7 @@
       "snippet": "이번 간담회는 제5차 국가철도망 구축계획안과 제5차 대도시권 광역교통시행계획안에 남양주시 관련 사업이 반영된 데 따른 것이다. 시는 수도권광역급행철도(GTX)-D·E·F와 서울지하철 6호선 남양주 연장, 8호선 청학리...",
       "iso_date": "2026-12-12T14:46:00+09:00",
       "published_at": "2026-12-12 14:46",
-      "relative_date": "2시간 전",
+      "relative_date": "3시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -148,19 +274,19 @@
           "title": "남양주시, 6호선 연장 등 광역교통망 계획안 반영 공유…다산 주민 의견...",
           "link": "https://www.kgnews.co.kr/news/article.html?no=923427",
           "publisher": "kgnews.co.kr",
-          "relative_date": "4시간 전",
+          "relative_date": "5시간 전",
           "published_at": "2026-12-12 12:10",
           "iso_date": "2026-12-12T12:10:00+09:00",
           "image": ""
         },
         {
-          "id": "29a609f05aba",
+          "id": "f4ce3a271f3d",
           "title": "남양주시, 6호선 연장 등 광역교통망 계획안 반영…다산 주민 의견 청취",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nNTVZVldaUWtBU3E1UksyczJ5eHY4XzZBampRdUl4RURoal8xZ0c4aTUzVFgwaGRUdWs5ZWpFSHktS195Mi1Cd2xrQXVXclJwVlhzYko0c1ZMdmkz?oc=5",
-          "publisher": "누리일보",
-          "relative_date": "22시간 전",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtOWcyNjFiZjdMbFVpY3BMaHFRcXRVR3VoNm9HOFpPTEZ5ajRPU2FUVWY2eFNjdjRJOFYzQUh3dmhEeE9jd0xnRlIxUjZ3aVp5ZmF3SGNrUXpKZTh3MkNQQQ?oc=5",
+          "publisher": "비전21뉴스",
+          "relative_date": "23시간 전",
           "published_at": "2026-12-11 18:50",
-          "iso_date": "2026-12-11T18:50:07+09:00",
+          "iso_date": "2026-12-11T18:50:06+09:00",
           "image": ""
         }
       ],
@@ -178,7 +304,7 @@
       "snippet": "신지수 계양구의원, CCTV 2900대에 서버 4대 운영…안전 인프라 확충과 복지시설 인력 공백 우려. 터널·지반·안전 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
       "iso_date": "2026-12-12T14:35:03+09:00",
       "published_at": "2026-12-12 14:35",
-      "relative_date": "2시간 전",
+      "relative_date": "3시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -194,7 +320,7 @@
       "snippet": "경기도 건설본부는 2030년 4월 준공 목표로 양근대교 확장을 위한 가교 설치 등 작업에 들어갔다고... 1997년 12월 개통한 양근대교는 중부내륙고속도로와 수도권 제2순환고속도로, 국지도 88호선 등이 연결돼 주말과...",
       "iso_date": "2026-12-12T14:30:00+09:00",
       "published_at": "2026-12-12 14:30",
-      "relative_date": "2시간 전",
+      "relative_date": "3시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -202,7 +328,7 @@
           "title": "양평 양근대교 4차로 확장공사 본격화…2030년 4월 준공",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MdlZ1LWE4R0ZMczA0elJkNjNKUlY1ZXFZc29SNWNoU2g0LV9BRGtBOXlNLUw1NGhYUGdBcExfR3VlRGpHU1huSjhpWWItTkpvSmc?oc=5",
           "publisher": "매일경제 마켓",
-          "relative_date": "9시간 전",
+          "relative_date": "10시간 전",
           "published_at": "2026-12-12 08:00",
           "iso_date": "2026-12-12T08:00:09+09:00",
           "image": ""
@@ -262,7 +388,7 @@
       "snippet": "연구진은 실제 규모의 도로 공사에서 성능을 장기간 관찰하는 추가 연구가 필요하다고 밝혔다. 텍사스대학교 연구진의 2025년 보고서는 경량 성토재의 적용 확산을 가로막는 요인으로 높은 비용, 시공 경험 부족, 장기...",
       "iso_date": "2026-12-12T14:18:00+09:00",
       "published_at": "2026-12-12 14:18",
-      "relative_date": "2시간 전",
+      "relative_date": "3시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -290,7 +416,7 @@
       "snippet": "중부·영동·광주원주고속도로와 국도 3·37호선이 연결돼 수도권 주요 지역에서 접근하기 쉽다. 장호원읍... 건설과 운영 과정에서 일자리가 창출되고 이천 쌀과 도자기, 온천 등 기존 관광자원과 연계하면 체류형...",
       "iso_date": "2026-12-12T14:11:00+09:00",
       "published_at": "2026-12-12 14:11",
-      "relative_date": "2시간 전",
+      "relative_date": "3시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -306,7 +432,7 @@
       "snippet": "경북 영천 출신인 김기대 국토교통부 부동산소비자보호기획단장이 도시의 현재와 앞날을 스무 개 키워드로... 김 단장은 국토부에서 도시정비기획과장과 도시경제과장, 대중교통과장, 항공정책과장, 도로정책과장...",
       "iso_date": "2026-12-12T14:04:00+09:00",
       "published_at": "2026-12-12 14:04",
-      "relative_date": "2시간 전",
+      "relative_date": "3시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -322,7 +448,7 @@
       "snippet": "충북도는 전담 조직을 꾸려 국가 철도망 계획 실현과 청주공항 활주로 조기 건설을 뒷받침할 예정입니다. 연합뉴스TV 천재상입니다. [영상취재 이용준] [생생 네트워크] #청주공항 #물류 #충청북도 #활주로 #철도망",
       "iso_date": "2026-12-12T13:29:00+09:00",
       "published_at": "2026-12-12 13:29",
-      "relative_date": "3시간 전",
+      "relative_date": "4시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -338,23 +464,23 @@
       "snippet": "국토교통부는 지난 11일 충북 청주 오스코에서 열린 '2026 대한민국 지방시대 엑스포'에서 지역개발사업... 지역개발사업은 성장촉진지역 70개 시·군이 도로와 관광·생활편의시설 등 지역에 필요한 사업을 직접 발굴해...",
       "iso_date": "2026-12-12T13:26:00+09:00",
       "published_at": "2026-12-12 13:26",
-      "relative_date": "3시간 전",
+      "relative_date": "4시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
     },
     {
-      "id": "624269a16775",
+      "id": "6f9953253f66",
       "title": "어마어마한 흙먼지 속에도 불법공사 강행하는 동양건설｜250605 취재",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4TVdPTWo2V1dLdHo1US0yMHROTlJWZTIwcURnekVuM2d4b01wbGdJXzF1b3pLSUl2N3N0YjFEVHlJbThYalpTQTVxbXlmOXc?oc=5",
-      "publisher": "https://www.didimkorea.net/",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvaFpUcWtYUTctZUJGUHlVaXVDOEF0VGJmLVNaakgtN0gxdWVkTkNLNkJCTHU0UGJPNFVjY3d4Tlk3b2NmWWprTHV5VS1FTTFIQkNF?oc=5",
+      "publisher": "패트론타임스",
       "category_id": "road_rail",
       "category_name": "도로·교량·철도",
       "badge_color": "emerald",
-      "snippet": "[에콜로지코리아=이거룩 기자]  어마어마한 흙먼지 속에서도 공사는 계속된다!동양건설산업 고속도로 건설현장 환경관리 실태​에콜로지코리아가 2025년 6월 5일 세계 환경의 날을 맞아 찾아간 곳은 한국도로공사가 발주하고 동양건설산업이 시공 중인 '고속국도 제400호선 수도권 제2외곽순환고속도로 김포~파주 간 제5공구' 건설현",
+      "snippet": "- 한국도로공사가 발주, 동양건설산업 시공, 고속국도 제400호선 수도권제2순환고속도로 김포~파주간 제5공구 건설현장",
       "iso_date": "2026-12-12T13:21:00+09:00",
       "published_at": "2026-12-12 13:21",
-      "relative_date": "3시간 전",
+      "relative_date": "4시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -370,7 +496,7 @@
       "snippet": "[광주] 광주도시관리공사(사장 최찬용)는 시민들에게 쾌적한 생활환경을 제공하고 안정적인 하수처리 기반을 구축하기 위해 추진한 광주시 노후하수관로...",
       "iso_date": "2026-12-12T13:08:24+09:00",
       "published_at": "2026-12-12 13:08",
-      "relative_date": "3시간 전",
+      "relative_date": "4시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -378,9 +504,19 @@
           "title": "광주도시관리공사, 노후 하수관로 2.85㎞ 정비 완료",
           "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mZXU3QzlCOFY3cF9VOHNmTUM0dUUtV0U0MTRVbkoyQ1V0Ny1NZzg3dElUMXpkcHZCaGFSS3NlbkZDTG5NZnhHUm9FNWo1ZDMyQnBPbnJ0eXJaVGF0dWQ3aTd4dUNmNHR4U0FZTHpOZmFIQm8?oc=5",
           "publisher": "동방일보",
-          "relative_date": "6시간 전",
+          "relative_date": "7시간 전",
           "published_at": "2026-12-12 10:53",
           "iso_date": "2026-12-12T10:53:16+09:00",
+          "image": ""
+        },
+        {
+          "id": "08e81d500588",
+          "title": "광주시, 싱크홀 예방 노후 하수관로 2.85km 정비 완료",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oeFFpUlVUZXFsUGxVTzJteTFFZ3BmcVh3MUtDRGRURXA3ZXRGbERqMC0xNnlfN2NyeUxfb0EyMUVPUFhkMFB1dGVOLVl5Ym5MMXl0UkNDeThNVnl4THBnSjVXMVZvcUN2WEHSAW5BVV95cUxQeUVuanpjTmJmOGduRFRDNl9oNkJiS0JKZVotRTNjbHpjU3ZRNDZ4LTVDT3NMclVoZUNxdUE0QmZmRHZwRHAxZ1ZEYnZ6N3h3Sk92OW05OGg1dVJQTkNwa01GT1I4OGtWbzFpdmNiQQ?oc=5",
+          "publisher": "미디어와이",
+          "relative_date": "17시간 전",
+          "published_at": "2026-12-12 00:03",
+          "iso_date": "2026-12-12T00:03:42+09:00",
           "image": ""
         },
         {
@@ -388,7 +524,7 @@
           "title": "광주도시관리공사, 노후 하수관로 2.85km 정비 완료",
           "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA5RWF5QXR0bU9ieEE3aFBuTFk0djlzQXNfWHRVaUtzMkw5MUgweFZDZUlkZE1BUElzV1RyOGxqQjJIajBVekZpaDhn?oc=5",
           "publisher": "경기평화신문",
-          "relative_date": "23시간 전",
+          "relative_date": "어제",
           "published_at": "2026-12-11 17:45",
           "iso_date": "2026-12-11T17:45:00+09:00",
           "image": ""
@@ -405,10 +541,10 @@
       "category_id": "tunnel_geo",
       "category_name": "터널·지반·안전",
       "badge_color": "amber",
-      "snippet": "국토부, 부산역 승강장 침하 원인 규명···보수·보강 추진. 터널·지반·안전 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
+      "snippet": "[이뉴스투데이 송지산 기자] 넉 달간 부산역 승강장을 뜯어본 조사위원회가 지반 안정화 판정과 함께 대대적 보강 처방을 내렸다. 국토교통부는 지난 2월 언론에 보도된 부산역 승강장 침하와 관련해 중앙지하사고조사위원회(사조위)의 조사 결과를 발표하고, 이 결과를 바탕으로 국민이 역사를 안",
       "iso_date": "2026-12-12T13:04:00+09:00",
       "published_at": "2026-12-12 13:04",
-      "relative_date": "3시간 전",
+      "relative_date": "4시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -562,6 +698,16 @@
           "image": ""
         },
         {
+          "id": "2eb830a1bc1e",
+          "title": "“부산역 승강장 침하, 연약지반 위 하중 증가가 원인”…보수·보강추진",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iQWpJV1o3eFdkTTNZdVZFMk5YcXNnTjlrbXUyOUktcnVKUlF6b0pxVXNydGZVU0pUTFFUbk5jdVplV0lWSlYwN3FjYm9PVHhUR3RqVFlR?oc=5",
+          "publisher": "헤럴드경제",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 11:00",
+          "iso_date": "2026-12-10T11:00:00+09:00",
+          "image": ""
+        },
+        {
           "id": "254c8b46905e",
           "title": "부산역 승강장 침하 원인은 ‘연약지반’…증축·빗물 유입 등 복합 작용",
           "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZXpDUklLSDY1STh0b1FLTE1NUVpvVjhxYWdZWDFNUkV0RkhMbVFYYkNwOVRpLUl2ZzRkLUxySnZ5R0FpQWlwWFNBOFI5TzJMT0JZR1ZocjdfYVloM3JlYlQ0bWZfMG9MWXJuTkN1TGc2bk5IZFFzZkJHV1ZxNWROX1g2UDQxbS1Sekc5SGtfUHNpYURCUlczMkpUeFBOc1V0cVNsc2ZOS0FBajA2emswaFJxS3pNTU5KdURGRmpfQWI3WXFfSDFLRzFvOW5iM0F3QXFnNkRJa3hVYjRiMUZETkM5LUFSXzBIVjVtcGJNTTFhUlYxazF3MGFwaEw0dnVFQlc1QmQ1UTU1MzFKLUl3bVVINWxNNVJueWM1REQteGd6d1U?oc=5",
@@ -576,16 +722,6 @@
           "title": "부산역 승강장 침하, 하중 증가·빗물 유입 영향…국토부 \"보강·계측 강화\"",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1raFRmMVFjOEUzYW1QUmhMQTZZaHVvSjNCdF9LeDQ0NWFabFNqNmpKX0RIUktLTE9qTm1uS1BNSDZzLVBucHZkcUxOSDZDZndWSy1ndENtYmtlZw?oc=5",
           "publisher": "파이낸셜뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-10 11:00",
-          "iso_date": "2026-12-10T11:00:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "2eb830a1bc1e",
-          "title": "“부산역 승강장 침하, 연약지반 위 하중 증가가 원인”…보수·보강추진",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iQWpJV1o3eFdkTTNZdVZFMk5YcXNnTjlrbXUyOUktcnVKUlF6b0pxVXNydGZVU0pUTFFUbk5jdVplV0lWSlYwN3FjYm9PVHhUR3RqVFlR?oc=5",
-          "publisher": "헤럴드경제",
           "relative_date": "2일 전",
           "published_at": "2026-12-10 11:00",
           "iso_date": "2026-12-10T11:00:00+09:00",
@@ -606,7 +742,7 @@
       "snippet": "경북혁신도시에 자리한 3개 공공기관이 인권경영 실천과 지역사회 인권존중 문화 확산을 위해 손을 맞잡았다.한국전력기술은 지난 9일 김천 본사에서 한국도로공사, 한국교통안전공단과 인권경영협의체 회의를 열고 인권존중 공동선언문을 채택했다(사진)고 밝혔다. 이번 협의체는 공공기관 간 인권경영 경험을 공유하고 지역사회로 인권존중",
       "iso_date": "2026-12-12T12:49:27+09:00",
       "published_at": "2026-12-12 12:49",
-      "relative_date": "4시간 전",
+      "relative_date": "5시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -738,6 +874,16 @@
           "published_at": "2026-12-09 21:21",
           "iso_date": "2026-12-09T21:21:40+09:00",
           "image": ""
+        },
+        {
+          "id": "1b13d462f85d",
+          "title": "TS·한국도로공사·한국전력기술, 인권경영협의체 출범",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MZVNla1RQSkdEY3NDSi1oZ29uV2ptM21iM2tPZ3lzbkEtYTZxOFNvZ0I4ajZDbkFpb0Y3RzVVUXlwWHlKLTBvajRycmJOeFNRTHZWRGZWR0d2Nmp5dWQzUkNiZ19JdWtEeTVvWQ?oc=5",
+          "publisher": "ER 이코노믹리뷰",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-09 20:30",
+          "iso_date": "2026-12-09T20:30:19+09:00",
+          "image": ""
         }
       ],
       "latest_iso_date": "2026-12-12T12:49:27+09:00",
@@ -754,7 +900,7 @@
       "snippet": "총사업비 16억 원 투입…46m 구간 2차로에서 3차로로 확장 남양주시는 진건읍 용정리 아파트 밀집지역 주민들의 교통 불편을 해소하기 위해 추진한 ‘진건읍 용정리(세아아파트) 진입도로 개설공사’를 준공했다고 11일...",
       "iso_date": "2026-12-12T12:26:00+09:00",
       "published_at": "2026-12-12 12:26",
-      "relative_date": "4시간 전",
+      "relative_date": "5시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -770,7 +916,7 @@
       "snippet": "침식된 비탈면의 불안정한 흙과 돌을 걷어내고 파도에 견디는 암석 보호 시설을 설치해, 도로가 더 깎여 나가는 것을 막는 공사입니다. 엘니뇨는 동태평양 바닷물 온도가 평소보다 높아져 캘리포니아에 더 잦고...",
       "iso_date": "2026-12-12T11:50:00+09:00",
       "published_at": "2026-12-12 11:50",
-      "relative_date": "5시간 전",
+      "relative_date": "6시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -786,7 +932,7 @@
       "snippet": "파주시는 지하철 3호선 파주연장을 비롯해 GTX-H, KTX 파주연장, 통일로선 사업이 제5차 국가철도망 구축계획에 반영되었다고 12월 4일 밝혔다.지난 4일 열",
       "iso_date": "2026-12-12T11:39:50+09:00",
       "published_at": "2026-12-12 11:39",
-      "relative_date": "5시간 전",
+      "relative_date": "6시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -802,7 +948,7 @@
       "snippet": "진안군은 전북도가 주관한 '2026년 지방하천 제방 정비 평가'에서 우수기관으로 선정됐다고 12일 밝혔다. 이번 선정은 진안군이 지방하천의 체계적인 유지 관리와 제방 정비를 통해 재해 예방과 하천 환경 개선에 힘써온...",
       "iso_date": "2026-12-12T11:26:00+09:00",
       "published_at": "2026-12-12 11:26",
-      "relative_date": "5시간 전",
+      "relative_date": "6시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -840,7 +986,7 @@
       "snippet": "[한국철도일보 박지현 기자] 국가철도공단이 충북선 고속화사업 충주 3공구의 도심 고가철도 건설과 관련해 제기된 주민 의견수렴 부족 논란에 대해 관련 법령에 따라 설명회를 사전 공고하고 주민공청회도 추가로 개최했다고 해명했다.국가철도공단은 충북선 충주 3공구 고가철도 노선안을 둘러싸고",
       "iso_date": "2026-12-12T11:23:03+09:00",
       "published_at": "2026-12-12 11:23",
-      "relative_date": "5시간 전",
+      "relative_date": "6시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -856,7 +1002,7 @@
       "snippet": "[민형배 / 전남광주통합특별시장 : 고흥 우주선 철도라고 이름 붙여진 정부의 5차 국가철도망 구축 계획에 이 철도 계획이 반영됐습니다. 벌교에서 고흥을 잇는 철도죠. 지역의 핵심 우주 산업 시설의 접근성과 산업...",
       "iso_date": "2026-12-12T11:20:00+09:00",
       "published_at": "2026-12-12 11:20",
-      "relative_date": "5시간 전",
+      "relative_date": "6시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -864,7 +1010,7 @@
           "title": "가덕도신공항·경주 잇는다...울산 교통망 확충",
           "link": "https://www.ytn.co.kr/_ln/0115_202612120837298255",
           "publisher": "YTN",
-          "relative_date": "8시간 전",
+          "relative_date": "9시간 전",
           "published_at": "2026-12-12 08:37",
           "iso_date": "2026-12-12T08:37:00+09:00",
           "image": ""
@@ -904,7 +1050,7 @@
       "snippet": "경북 김천시 조마면 일대에 대규모 미래형 농업·레저 복합단지가 들어선다.김천시 스마트팜 복합단지 추진단(대표 문도윤)은 지난 12월 4일 김천시 조마면 사업 현장에서 ‘23만 평 규모 스마트팜·파크골프 복합단지’ 착공식을 개최하고 본격적인 사업 추진을 알렸다.이날 착공식에는 경상북도의회 의원과 조마면 주민, 대한민국 파크",
       "iso_date": "2026-12-12T10:41:14+09:00",
       "published_at": "2026-12-12 10:41",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -920,7 +1066,7 @@
       "snippet": "용인특례시(시장 이상일)는 11일 철도 교통망 확충과 주요 철도사업을 위한 재정 기반을 마련하고자 철도기금 조례안을 입법예고했다. 철도기금은 용인시에서 추진하는",
       "iso_date": "2026-12-12T10:40:18+09:00",
       "published_at": "2026-12-12 10:40",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -928,7 +1074,7 @@
           "title": "용인특례시, 철도기금 1조원 조성 ‘시동’",
           "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uWWRnTjRDRDF6c1VxWDZlc2ZvelFrZlJwSjNKRmFRSUh2Wks4dEZtVzNqWjhFT2hfcWxQeTY3dWlFeDlmTlJWOUZKZ0tiZjdRaFlSN0tOa0NKU1YtaWdpV3ZPR0YwSXN1MU5ULUh3QUY?oc=5",
           "publisher": "인천일보",
-          "relative_date": "8시간 전",
+          "relative_date": "9시간 전",
           "published_at": "2026-12-12 08:57",
           "iso_date": "2026-12-12T08:57:00+09:00",
           "image": ""
@@ -938,7 +1084,7 @@
           "title": "용인특례시, 철도기금 조성 본격화…2030년까지 최대 1조 원 목표",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8xN19nSno3ajZzdlAzem01R3hxYzRzMFpHR041LWhFSXd1d1FCbnNiMW1hSEJDRUowN3pOdXFONjJuaEp1VDl4NEpxaHVLVXE3LTdyV0dXektVdXJkYXVzeDctZEd2MktWN3c?oc=5",
           "publisher": "www.skedaily.com",
-          "relative_date": "16시간 전",
+          "relative_date": "17시간 전",
           "published_at": "2026-12-12 00:39",
           "iso_date": "2026-12-12T00:39:25+09:00",
           "image": ""
@@ -948,7 +1094,7 @@
           "title": "이상일 용인시장, 최대 1조 철도기금 조성 시동…‘철도 중심도시’ 도약",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9za3diZkxYRzd5R1ZDWExwVjlUeXljdjBPODBRQUFRRXFiU1pOVktReHdZbnAyQThjdVNGZFRiVmZLemhSSG85MlBqU2V5MGdrSW5FQmg5clBEck5wNS04NHJwb0M0UjN5WGpoS0thdmk1cWVrLXpwcm1HUlM?oc=5",
           "publisher": "비욘드포스트",
-          "relative_date": "22시간 전",
+          "relative_date": "23시간 전",
           "published_at": "2026-12-11 18:16",
           "iso_date": "2026-12-11T18:16:54+09:00",
           "image": ""
@@ -968,7 +1114,7 @@
       "snippet": "동당-짜린 고속도로 완공에 약 7조 7,150억 동 추가 필요. 도로·교량·철도 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
       "iso_date": "2026-12-12T10:19:21+09:00",
       "published_at": "2026-12-12 10:19",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -984,7 +1130,7 @@
       "snippet": "흥국생명, 도로공사와 풀세트 혈투 끝에 3-2 신승. 도로·교량·철도 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
       "iso_date": "2026-12-12T10:10:35+09:00",
       "published_at": "2026-12-12 10:10",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -992,7 +1138,7 @@
           "title": "[AI상보] '두 자릿수 득점자만 4명' 흥국생명, 도로공사와 풀세트 혈투 끝 승리",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Rak5BWDY4MVJBTXdLOEo0RVZfTGhKVzBodXNQQ2FUbHVNSm5mamhFaExmVWxQSDVRLW1GYzlYLVFlb1ZjeUZHVFR3TVJtc1FYRl9SU1RlZnM0VnZw?oc=5",
           "publisher": "뉴스핌",
-          "relative_date": "19시간 전",
+          "relative_date": "20시간 전",
           "published_at": "2026-12-11 21:47",
           "iso_date": "2026-12-11T21:47:00+09:00",
           "image": ""
@@ -1002,7 +1148,7 @@
           "title": "'킨델란 21점' 흥국생명, 풀세트 끝 도로공사 3-2 제압",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04dmR4bktlOU11a05jckV4OTh0cGRnaG9mVDNhZ2ExVnUyd3ZQZHpOWmV4VTR0U0R0aDhFTFFtck82eXhIbG9SOVlieGI1N0htcEFDRTBsVFVBdjNDMkhVWtIBeEFVX3lxTE0xcjFsTkVCbTJDaHp0djdhTXdzV3VRcHU1LUk0TmRJVkFYdnhEN0FsNHBmMXFOSEpDd1FfNUpic2VXSTVUSlQxWl9IZHZhWTV3S3h4NkZkcXp4XzVibDhQU1dpaGxrZFBTN0tOdFV4RU9fbUdLcDI5UQ?oc=5",
           "publisher": "뉴시스",
-          "relative_date": "19시간 전",
+          "relative_date": "20시간 전",
           "published_at": "2026-12-11 21:40",
           "iso_date": "2026-12-11T21:40:14+09:00",
           "image": ""
@@ -1012,7 +1158,7 @@
           "title": "자스티스의 존재감… 흥국생명, 풀세트 끝에 도로공사 꺾고 1라운드 패배 설욕",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9nc1NHWUJuMUtTWER6WHJQTjZqQ2JCQXFUQk02Y1FZR0lSUUt6VGg3bWZCZHhSclNaRXhUQy0zQm5DRXcyaGhYOEllVGNsdXNoTUV6a0NjOVZzOFNiTDV2OFFB?oc=5",
           "publisher": "스포츠월드",
-          "relative_date": "19시간 전",
+          "relative_date": "20시간 전",
           "published_at": "2026-12-11 21:39",
           "iso_date": "2026-12-11T21:39:12+09:00",
           "image": ""
@@ -1022,7 +1168,7 @@
           "title": "흥국생명, 범실 싸움에서 이겼다! 도로공사에 풀세트 접전 끝에 승리 [MK현장]",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9DZUxnMVd4U2I0c0NwWDJ2T2dLZG9URUpZck02eGh5RGlzaHhlTFc3VmNlOTJkeGFrNTRhYVZlY1N0Tkx3aUM2ME1qXzZaRXQ0T2JZ?oc=5",
           "publisher": "매일경제",
-          "relative_date": "19시간 전",
+          "relative_date": "20시간 전",
           "published_at": "2026-12-11 21:36",
           "iso_date": "2026-12-11T21:36:17+09:00",
           "image": ""
@@ -1042,9 +1188,21 @@
       "snippet": "서울교통공사, 한국승강기안전공단, 승강기 컨설팅사 등 관계자들이 참석했다. 철도 승강기 유지관리 개선 TF는 철도역과 지하철역의 승강기 고장으로 인한 이용객 불편을 줄이기 위해 지난달 국토교통부 주도로 출범했다....",
       "iso_date": "2026-12-12T10:06:00+09:00",
       "published_at": "2026-12-12 10:06",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
-      "related_articles": [],
+      "related_articles": [
+        {
+          "id": "6e7485209c1c",
+          "title": "국토부 TF, 거창승강기밸리 찾아 철도 승강기 유지관리 개선 방안 모색",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4ZEpIOThMY3NER2RSeWhpQmk5anBNSjFBS19ZNjFJMGxYZ0Q1MDJmV044YWRVT2hrYmxSMlBHTFdJTUpwLTFvWEZlSDhacVJCREg3Uy1nUTBuZGZo?oc=5",
+          "publisher": "피디언뉴스",
+          "relative_date": "어제",
+          "published_at": "2026-12-11 17:53",
+          "iso_date": "2026-12-11T17:53:22+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-12T10:06:00+09:00",
       "image": ""
     },
     {
@@ -1058,7 +1216,7 @@
       "snippet": "앞서 4일 제5차 국가철도망 구축계획 공청회에서는 경기남부광역철도 신설과 수서?평택지제 고속철도 복복선화 등이 신규사업으로 반영됐다. 시는 경강선 연장의 신규사업 추가 반영과 신봉?동백선, 언남?동천선 연계...",
       "iso_date": "2026-12-12T09:55:00+09:00",
       "published_at": "2026-12-12 09:55",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1066,7 +1224,7 @@
           "title": "용인시, 철도사업 재원 확보 나서",
           "link": "http://www.breaknews.com/1259236",
           "publisher": "브레이크뉴스",
-          "relative_date": "9시간 전",
+          "relative_date": "10시간 전",
           "published_at": "2026-12-12 07:58",
           "iso_date": "2026-12-12T07:58:00+09:00",
           "image": ""
@@ -1086,7 +1244,7 @@
       "snippet": "[광양/남도방송] 정부가 부산·인천·울산·여수광양 등 4대 항만공사 통합을 논의하는 가운데 여수광양항의 운영 방향과 지역경제에 미칠 영향을 짚어보는 자리가 마련됐다.11일 광양시청 시민홀에서 ‘항만공사 통합, 여수광양항의 미래를 묻다’를 주제로 4대 항만공사 통합 반대 포럼이 열렸다.",
       "iso_date": "2026-12-12T09:52:40+09:00",
       "published_at": "2026-12-12 09:52",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1094,7 +1252,7 @@
           "title": "“항만별 특성부터 고려해야”… 여수광양항 통합 대응론",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGdHhMZ0UyQ0RFTzJYN0lucjRLUkpLQmRRV3JJR00yaE85d0VwbElxUFdHQUhfZ2M5WjE5NE84UzNueFZiZGFiYU5tQXJQZDRHUkgxaGNBODlfMjFwbWV3bm9MUTlFeURZdHc?oc=5",
           "publisher": "천지일보",
-          "relative_date": "21시간 전",
+          "relative_date": "22시간 전",
           "published_at": "2026-12-11 19:41",
           "iso_date": "2026-12-11T19:41:09+09:00",
           "image": ""
@@ -1124,7 +1282,7 @@
       "snippet": "인더스트리뉴스 하용성 기자 부산항만공사(BPA)가 인권경영시스템 8년 연속 인증을 획득한 데 이어 겨울철 항만 근로자 보호를 위한 특별 안전점검과 방한용품 지원에 나섰다. 인권존중 문화를 협력업체까지 확산하고...",
       "iso_date": "2026-12-12T09:42:00+09:00",
       "published_at": "2026-12-12 09:42",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1140,7 +1298,7 @@
       "snippet": "[광양(전남광주)=데일리한국 정상명 기자] 정부의 4대 항만공사 통합 추진에 맞서 여수광양항의 운영 자율성과 독자적 경쟁력을 지키기 위한 지역사회의 공동 대응이 본격화됐다.11일 광양시청 시민홀에서 전남광주통합특별시의회 주최, 뉴스포럼기자협회 주관으로 '항만공사 통합, 여수광양항의 미래를 묻다'를 주제로 한 포럼이 개최됐",
       "iso_date": "2026-12-12T09:23:56+09:00",
       "published_at": "2026-12-12 09:23",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1156,7 +1314,7 @@
       "snippet": "이들 노선이 계획대로 들어서면 김포는 서울 도심과 인천 검단, 고양을 철도로 잇는 길목에 서게 된다.... ㈜한강시네폴리스개발이 공급하고 대우건설이 시공하는 '한강 푸르지오 리버프론트'는 김포시 고촌읍 향산리...",
       "iso_date": "2026-12-12T09:20:00+09:00",
       "published_at": "2026-12-12 09:20",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1172,7 +1330,7 @@
       "snippet": "해상교량 건설의 안전성과 시공 효율성을 높였다는 평가이다. 국토교통부 익산지방국토관리청은 국도77호선... 등 스마트 건설기술 5종도 선보였다. 백승호 익산지방국토관리청장은 \"드론을 활용한 로프 연결은 해상...",
       "iso_date": "2026-12-12T09:16:00+09:00",
       "published_at": "2026-12-12 09:16",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1188,7 +1346,7 @@
       "snippet": "철도공사 우회도로 건설 과정서 주택 상수관로 파손공단 \"공사 전 공단 측에 미리 알려 안전성 검토했어야\" 국가철도공단이 주택 상수관로를 훼손해 놓고 주민이 복구 비용을 청구하자 절차가 없다고 거절해 논란이다.12일 충북 충주시 앙성면에 사는 A 씨에 따르면 지난 7월 …",
       "iso_date": "2026-12-12T09:00:00+09:00",
       "published_at": "2026-12-12 09:00",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1204,7 +1362,7 @@
       "snippet": "열차와 승강장 사이 간격이 넓어 휠체어 승하차가 어려울 때 서울교통공사 관할 지하철역에서 이동식 안전발판을 요청할 수 있다. 직원이 열차와 승강장 사이에 발판을 놓아 휠체어가 틈을 건너도록 돕는 설비다.  서울교통공사의 역별 보유 현황 자료에 따르면 발판은 열차와 승강장 사이 간격이 넓은 곳에서 교통약자의 승하차를 돕기",
       "iso_date": "2026-12-12T08:50:40+09:00",
       "published_at": "2026-12-12 08:50",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1220,7 +1378,7 @@
       "snippet": "낙동강하구의 생태적 가치가 교량 건설로 훼손될 수 있다는 우려가 커지는 가운데 부산환경운동연합이 부산시에 대저·엄궁·장낙대교 건설 계획을 전면 재검토할 것을 촉구하고 나섰다.부산환경운동연합에 따르면 지난 12월 10일 부산시의회에서 낙동강하구의 천연기념물 기능유지 여부를 검토하기 위한",
       "iso_date": "2026-12-12T08:30:33+09:00",
       "published_at": "2026-12-12 08:30",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1236,7 +1394,7 @@
       "snippet": "먼저 착공한 것은 진입로 공사였다. 이어 항만부두시설과 배후용지 조성 등 기반시설 구축 사업인 호안축조공사였다. 호안 4038m, LNG 호안 보강 1904m, 분리호안 419m 등이었다. 수도권 수출입 화물 증가와 중국...",
       "iso_date": "2026-12-12T08:30:00+09:00",
       "published_at": "2026-12-12 08:30",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1252,7 +1410,7 @@
       "snippet": "개선하는지 평가하는 제도로, 12년 이상 연속 인증을 유지한 기업에만 명예의 전당 자격이 주어진다. 2013년... 공항철도는 2007년부터 서울역 도심공항터미널 출국수속, 직통열차 시승, 철도안전교육, 인천공항 견학을...",
       "iso_date": "2026-12-12T08:24:00+09:00",
       "published_at": "2026-12-12 08:24",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1268,7 +1426,7 @@
       "snippet": "흥국생명이 접전 끝에 한국도로공사를 잡았다. 흥국생명은 11일 인천 삼산월드체육관에서 열린 2026-2027 V리그 여자부 도로공사와 경기에서 풀세트까지 가는 접전 끝에 세트 스코어 3-2(25-15 25-16 16-25 27-29 15-12) 승리를 챙겼다. 이번 승리로 흥국생명은 5승 6패로 5위에 자리했다. 2연패에",
       "iso_date": "2026-12-12T08:20:14+09:00",
       "published_at": "2026-12-12 08:20",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1276,7 +1434,7 @@
           "title": "킨델란 21점 정호영·표승주 24점 합작 흥국생명, 한국도로공사 추격 뿌리치고 승점2 얻어",
           "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQQ0l0ZkVrbjBrSWpXNUc5dXZzb01uWExGb05kd1BXWEZiRWpVOHpFcWJIOWNJYkJLdlRPZ1JRMUM0dWdRSk1Cd3JuZjNlcjlPcWxvX0wzWkdVUW5PQ18xbg?oc=5",
           "publisher": "마이데일리",
-          "relative_date": "18시간 전",
+          "relative_date": "19시간 전",
           "published_at": "2026-12-11 22:29",
           "iso_date": "2026-12-11T22:29:04+09:00",
           "image": ""
@@ -1286,7 +1444,7 @@
           "title": "'외국인 듀오 41점 폭격!' 흥국생명 대혈투 승자였다, '에이스 32득점 원맨쇼' 도로공사 첫 연패[인천 리뷰]",
           "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbkN5dU5MSkxIQ3UxWnpsVjM5dWNoenFNaFdLaklock8yc3FrV2FUbHZSVEZUY2ZjSVZXb0JURXNUWTRjeENyZFk4SWFfRllpcjJwNXB3ZzhaMFlUM0xwLTNydC0zQXdnNkJpa3FmMzkzajZCUXIyd2I2LVAzZkZPeQ?oc=5",
           "publisher": "스포츠조선",
-          "relative_date": "18시간 전",
+          "relative_date": "19시간 전",
           "published_at": "2026-12-11 22:02",
           "iso_date": "2026-12-11T22:02:00+09:00",
           "image": ""
@@ -1306,67 +1464,9 @@
       "snippet": "해외건설 1호 사업인 태국 파타니-나라티왓 고속도로를 비롯해 20세기 최대 건설공사로 꼽히는 사우디아라비아 주베일 산업항, IMF 외환위기 극복에 기여한 이란 사우스파 가스전 사업 등이 이름을 올렸다. 리비아...",
       "iso_date": "2026-12-12T08:10:00+09:00",
       "published_at": "2026-12-12 08:10",
-      "relative_date": "8시간 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "96c90955a7e8",
-      "title": "충남도의회, 중부권 동서횡단철도 국가철도망 반영 넘어 ‘조기 착공’...",
-      "link": "http://www.breaknews.com/1259310",
-      "publisher": "브레이크뉴스",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "충남 서산에서 경북 울진까지 한반도 허리를 가로지르는 ‘중부권 동서횡단철도’가 제5차 국가철도망 구축계획안 신규사업 반영이라는 첫 관문을 넘어서면서...",
-      "iso_date": "2026-12-12T07:56:00+09:00",
-      "published_at": "2026-12-12 07:56",
       "relative_date": "9시간 전",
       "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "e65a3d3239ec",
-          "title": "충남도의회, ‘중부권 동서횡단철도’ 조기 착공 로드맵 확정",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aQ1JkX01Gdk03X3UySm9CYjJLY095ZmpiQmVtY3FNdzctRHV3WHo1MGxORFhoMjVGTzJmcFJYOVVBd0d0WFlGckV3MmVPWl9Rb1ZYMnJfRWNaalZLNTJPM1Vmam9iMjA2ajJr?oc=5",
-          "publisher": "충청메시지",
-          "relative_date": "16시간 전",
-          "published_at": "2026-12-12 00:56",
-          "iso_date": "2026-12-12T00:56:08+09:00",
-          "image": ""
-        },
-        {
-          "id": "b94fb672fdd9",
-          "title": "충남도의회, 중부권 동서횡단철도 조기 착공 ‘4대 전략’ 제시",
-          "link": "https://www.metroseoul.co.kr/article/20261211500388",
-          "publisher": "서울신문",
-          "relative_date": "18시간 전",
-          "published_at": "2026-12-11 22:14",
-          "iso_date": "2026-12-11T22:14:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "fbe1f78793e9",
-          "title": "충남도의회, 중부권 동서횡단철도 조기 착공 위한 4대 실행전략 마련",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qdGo2NVUzeUpzWFdtNEFoenR6VFlwTTR6OWlWLUVSdjdKajFFOTNWdkdTOER2cm03Q3UtMjNwcFo5N2s1?oc=5",
-          "publisher": "뉴스파고",
-          "relative_date": "어제",
-          "published_at": "2026-12-11 16:09",
-          "iso_date": "2026-12-11T16:09:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "5933f5a4a6b3",
-          "title": "서산~괴산~울진 잇는 ‘중부권 동서횡단철도’, 국가철도망 계획안에 담겼다",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1uODBLU0VSQnN6cFVPRWJhMnVhN0lLTEVYQ245UlBmTGV6MGZVX1dyZVFQdlM5Y0VuR2l1MDlKTmZpdmhaUjljWDhxN2RLdF9D?oc=5",
-          "publisher": "경남포스트",
-          "relative_date": "어제",
-          "published_at": "2026-12-11 08:51",
-          "iso_date": "2026-12-11T08:51:00+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-12T07:56:00+09:00",
+      "related_articles": [],
       "image": ""
     },
     {
@@ -1380,23 +1480,7 @@
       "snippet": "일본 출신 아웃사이드 히터 자스티스 야우치가 20점을 올리며 흥국생명의 한국도로공사전 3-2 승리에 힘을 보탰다. 흥국생명은 승점 14로 5위에 올라 4위 현대건설을 승점 1 차이로 추격했다.",
       "iso_date": "2026-12-12T07:48:00+09:00",
       "published_at": "2026-12-12 07:48",
-      "relative_date": "9시간 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "6d1f766efda0",
-      "title": "산·하천 이름은 어떻게 지도에 실릴까…지명 심의부터 고시까지",
-      "link": "https://www.vegannews.co.kr/news/article.html?no=420625",
-      "publisher": "vegannews.co.kr",
-      "category_id": "water_port",
-      "category_name": "수자원·하천·항만",
-      "badge_color": "cyan",
-      "snippet": "국토지리정보원의 「자연·인공지명 정비 및 관리 등에 관한 규정」은 산·하천·호수 같은 자연지형물과 교량·터널·교차로 같은 인공시설물에 붙은 이름을 지명으로 규정한다. 지명 결정 때는 하나의 대상에 하나의...",
-      "iso_date": "2026-12-12T07:40:00+09:00",
-      "published_at": "2026-12-12 07:40",
-      "relative_date": "9시간 전",
+      "relative_date": "10시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1412,7 +1496,7 @@
       "snippet": "[영월/뉴스티앤티 강원본부] 김길수 영월군수와 군 관계자들은 지난 10일 국토교통부를 방문해 국가계획에 반영된 지역 도로사업의 신속한 추진과 주요 교통 현안 해결",
       "iso_date": "2026-12-12T07:32:30+09:00",
       "published_at": "2026-12-12 07:32",
-      "relative_date": "9시간 전",
+      "relative_date": "10시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1440,7 +1524,7 @@
           "title": "김길수 영월군수, 국토교통부 방문...도로 성과 감사·현안 해결 건의",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xYzdBUm9JNHZnS3JsUDZPOGRXSFdIZl83R3Zha2piTl9VMDk3NFNiX0E3ZTRCY2RndlNnN2xhSE5tS0g3bzBSU3RoM044SV9CdmE2dXJTZ04xYnREX0FpanRkYXFsUQ?oc=5",
           "publisher": "이로운넷",
-          "relative_date": "어제",
+          "relative_date": "2일 전",
           "published_at": "2026-12-10 17:42",
           "iso_date": "2026-12-10T17:42:09+09:00",
           "image": ""
@@ -1450,7 +1534,7 @@
           "title": "영월군, 국토부에 국도·국지도 사업 예산 지원 요청",
           "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VcE1PQVpuNlYzZEFYQkZuWFRMUklQUVpoSUFnRFZaUERtMjlJaG5jR3YwQmRfRmZFd3JqS3RWSG12UTREb2ZBb1FSMWxiUU8yckRKVjBR?oc=5",
           "publisher": "매일경제",
-          "relative_date": "어제",
+          "relative_date": "2일 전",
           "published_at": "2026-12-10 17:33",
           "iso_date": "2026-12-10T17:33:06+09:00",
           "image": ""
@@ -1470,7 +1554,7 @@
       "snippet": "울산항만공사가 환경·사회·투명경영(ESG) 실천 성과를 인정받아 공공기관 대상 평가에서 대상을 수상했다. 울산항만공사(사장 직무대행 정우용)는 한국공공ESG연구원이 주최한 '제4회..",
       "iso_date": "2026-12-12T07:30:17+09:00",
       "published_at": "2026-12-12 07:30",
-      "relative_date": "9시간 전",
+      "relative_date": "10시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1478,7 +1562,7 @@
           "title": "울산항만공사, 안전·상생 앞세워 ESG경영 대상",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE93MVJ6dERZTjVKN3d0UHk1WFhwYXllbGxtUWlYaTJ2cy1tQ2FqaW80U2lNVzByTGh6am83T0R3eHR2THc4dF9LTmZ4WEFMNUUycTIyTkJ1VUhUVW9Fa1BoNm1HX1VFdmVG?oc=5",
           "publisher": "더쎈뉴스",
-          "relative_date": "21시간 전",
+          "relative_date": "22시간 전",
           "published_at": "2026-12-11 19:40",
           "iso_date": "2026-12-11T19:40:42+09:00",
           "image": ""
@@ -1558,7 +1642,7 @@
           "title": "UPA ‘2026 항만보안 우수사례 경진대회’ 최우수상 수상",
           "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZF9PRk9CNHJ6V2xCSzE0VHphRk5Ca3E2emc3cnRLMW84dXptaWRCY2MzRDh3dmxyVnk4dm1sYzZoQmlTd3lfY0ZOZF82RXBWWWd2ZUNtcHRwRlU3OWJNeThuR1E5Y1pMUTNlcnlvNVgyNlVWSkRzUEd2ZG1rejdscHphTkstckRfMUw5QXRUTGRfV2lnR3RHb29QeGpoSjd6Z3R5aTBDSEVsTDBCX0pNZjBUeDljVGRHTWh3TzV5YjVab3JhZnpvcjRKYktkUUVTbE5vWm9uZw?oc=5",
           "publisher": "데일리안",
-          "relative_date": "어제",
+          "relative_date": "2일 전",
           "published_at": "2026-12-10 17:30",
           "iso_date": "2026-12-10T17:30:00+09:00",
           "image": ""
@@ -1588,22 +1672,6 @@
       "image": ""
     },
     {
-      "id": "7e003d4d577f",
-      "title": "[로컬의재발견] '부곡역 관사촌'에서 국내 유일 철도특구로…의왕의 83...",
-      "link": "https://www.yna.co.kr/view/AKR20261208170300061?input=1195m",
-      "publisher": "연합뉴스",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "이후 주택 건설과 도시 정비 사업 붐을 거치며 대부분 철거돼 지금은 마을 형태도 찾아보기 어렵게 됐다. 의왕시는 3개 동가량만 원형이 보존된 것으로 파악 중이다. 철도의 어제가 궁금하다면 한국철도박물관으로...",
-      "iso_date": "2026-12-12T07:11:00+09:00",
-      "published_at": "2026-12-12 07:11",
-      "relative_date": "9시간 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
       "id": "c4220aecdf72",
       "title": "100억 미만 소규모 공사도 ‘공사손해보험’ 의무화한다는데…",
       "link": "https://biz.heraldcorp.com/article/10966003?ref=naver",
@@ -1614,7 +1682,7 @@
       "snippet": "현행 지방계약법은 추정가격 100억원 이상이면서 교량·터널·철도 등 18개 특정 공종에 해당하는 대형 공사에 대해서만 공사손해보험 가입을 의무화하고 있다. 이에 따라 100억원 미만 공사와 100억원 이상 일반 공사는...",
       "iso_date": "2026-12-12T07:06:00+09:00",
       "published_at": "2026-12-12 07:06",
-      "relative_date": "9시간 전",
+      "relative_date": "10시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1652,7 +1720,7 @@
       "snippet": "[삼산=뉴스핌] 남정훈 기자 = 경기 전 강소휘의 부활을 기대했던 김영래 한국도로공사 감독이 다시 한번 아쉬움을 삼켰다. 김 감독은 부진이 이어지고 있는 강소휘에게 냉정한 조언을 건넸다.한국도로공사는 11일 인천 삼산월드체육관에서 열린 HK흥국금융 2026-2",
       "iso_date": "2026-12-12T05:00:00+09:00",
       "published_at": "2026-12-12 05:00",
-      "relative_date": "12시간 전",
+      "relative_date": "13시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1660,7 +1728,7 @@
           "title": "“서브도 강하지 않았는데 리시브가...” 패배에 실망감 드러낸 김영래 도로공사 감독 [MK현장]",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSMERIZk9TaE10RzZFQXhWalR2Q19XMHo1VzJWSEMxaUxQX2p4QnZhMnM3bFZfU19MMWdvd2RoWURYb19PcHJVTE5hWnV2WDg1ZFY0?oc=5",
           "publisher": "매일경제",
-          "relative_date": "18시간 전",
+          "relative_date": "19시간 전",
           "published_at": "2026-12-11 22:29",
           "iso_date": "2026-12-11T22:29:33+09:00",
           "image": ""
@@ -1670,7 +1738,7 @@
           "title": "도로공사 김영래 감독, 작전 타임",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlRJMS1qbFNZdHMyQ3padkZHV2NfYkY5elAwNlRnYzE4VlFTdEFTZWp2c2kwUklMMUsxekpYTTJVdW9rYzIyVWZkeks4dEMtN3htTFdsZzFRM1VKbklweU15SHo2TzlqRU9QLUloY0RCa3VYVEFYQjV5WWhoSTNOYThMdzhFUnJs?oc=5",
           "publisher": "조선일보",
-          "relative_date": "19시간 전",
+          "relative_date": "20시간 전",
           "published_at": "2026-12-11 21:15",
           "iso_date": "2026-12-11T21:15:00+09:00",
           "image": ""
@@ -1680,7 +1748,7 @@
           "title": "[핌in삼산] '오심 인정에도 사과' 도로공사 김영래 감독 \"목소리 컸어···자제했어야\"",
           "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hSHFMR2xlR2Z4SkpjV0NuR1ZaQ3JEODJfYUZfSnpQNzVNWlNtd3JUWWZ0dGUzZVR1cU9hUnVZUTZXX3NkNW5pUG1NSlQ2M3hoSkkzVmxnekNFVHRs?oc=5",
           "publisher": "뉴스핌",
-          "relative_date": "22시간 전",
+          "relative_date": "23시간 전",
           "published_at": "2026-12-11 18:30",
           "iso_date": "2026-12-11T18:30:00+09:00",
           "image": ""
@@ -1700,7 +1768,7 @@
       "snippet": "이날 볼로레를 법정에 세운 건 토고의 항만 운영권을 둘러싼 부패 의혹이었지만, 보지오가 현장에서 따져... 두 사람의 갈등은 2012년 말 볼로레가 로카르에게 철도 공사를 단독으로 추진하겠다고 통보하면서 시작됐다....",
       "iso_date": "2026-12-12T05:00:00+09:00",
       "published_at": "2026-12-12 05:00",
-      "relative_date": "12시간 전",
+      "relative_date": "13시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1718,17 +1786,17 @@
       "image": ""
     },
     {
-      "id": "a3d88ef2df75",
+      "id": "e02e376fbd2d",
       "title": "서울 지하철 재승차, 같은 역이어도 노선 확인해야",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hMXZmYVNKaVBYTG84YTB5OHVnRC1kTDYzZFBoY2pPOFdpUUs1RUNmalNiT0xITkdVdzlJUFI1MTBtdnVZZUllazQtVWhzcFZRMG9SXzlSR0lMcXdkbGFqQ0tGazBIUQ?oc=5",
-      "publisher": "비건뉴스",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=420481",
+      "publisher": "vegannews.co.kr",
       "category_id": "road_rail",
       "category_name": "도로·교량·철도",
       "badge_color": "emerald",
-      "snippet": "서울 지하철에서 개찰구를 나갔다가 다시 들어갈 때는 역명과 함께 노선도 확인해야 한다. 서울교통공사 여객운송약관은 선·후불 교통카드 이용자가 하차 후 15분 안에 같은 역에서 같은 카드로 재승차하면 기본운임을 면제하되, 환승역에서는 같은 노선일 때만 적용하도록 정하고 있다.  환승역은 하나의 역명 아래 여러 노선의 개찰구",
-      "iso_date": "2026-12-12T02:58:08+09:00",
+      "snippet": "서울교통공사 약관상 혜택은 같은 카드로 지하철을 이용하는 중 1회 적용된다. 15분 내 재승차가 모든 수도권 전철에 같은 방식으로 적용되는 것은 아니다. 국토교통부는 2026년 6월 20일부터 코레일이 운영하는 수도권 전철...",
+      "iso_date": "2026-12-12T02:58:00+09:00",
       "published_at": "2026-12-12 02:58",
-      "relative_date": "14시간 전",
+      "relative_date": "15시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1744,7 +1812,7 @@
       "snippet": "광명시는 국토교통부 대도시권광역교통위원회가 지난 8일 공개한 '제5차 대도시권 광역교통시행계획안(2026~2030년)'에 이들 5개 사업이 담겼다고 밝혔다. 광역교통시행계획은 5년간 대도시권의 광역철도·도로...",
       "iso_date": "2026-12-12T02:42:00+09:00",
       "published_at": "2026-12-12 02:42",
-      "relative_date": "14시간 전",
+      "relative_date": "15시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1752,7 +1820,7 @@
           "title": "경강선 연장 또 ‘추가 검토’…김윤선 용인특례시의원, 국가철도망 신규 사업 반영 촉구",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92LTRNS2MzdHl0X0JxU1czU2FyY29uVDh2U3B6Z2dvUnBDUXhGdEdRd1huNnRPZHpOeVBjaDQ4X1ZhdV85dkR1aF81cFExRE9CX2taT1k1akF1UlpNYUxKN3hHUlRLV1dBNTdMZ20ydw?oc=5",
           "publisher": "월드장애인사랑뉴스",
-          "relative_date": "22시간 전",
+          "relative_date": "23시간 전",
           "published_at": "2026-12-11 18:13",
           "iso_date": "2026-12-11T18:13:47+09:00",
           "image": ""
@@ -1812,7 +1880,7 @@
       "snippet": "[시사의창=송상교기자] 한국도로공사가 터널 화재 발생 시 신속한 초기 대응을 위한 지능형 안전관리 시스템 구축에 나선다. 한국도로공사(사장 유정훈)는 `자체 개발한 ‘스마트 원격진압설비’의 실규모 터널 성능검증을 충북 영동에 위치한 터널방재인증센터에서 완료하고, 이달 말 개통 예정인 서산아산고속도로 염치1터널(길이 506",
       "iso_date": "2026-12-12T01:40:50+09:00",
       "published_at": "2026-12-12 01:40",
-      "relative_date": "15시간 전",
+      "relative_date": "16시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1910,7 +1978,7 @@
       "snippet": "최근 제5차 국가철도망 구축계획안(2026~2035)에는 GTX-D·E·F와 서울 지하철 6호선 남양주(와부) 연장(약 15.1㎞) 등 광역철도 사업이 담겼다. 김 의원은 \"앞으로도 국토교통부와 지속적으로 소통하며, 주민 여러분이 체감할 수...",
       "iso_date": "2026-12-12T01:40:00+09:00",
       "published_at": "2026-12-12 01:40",
-      "relative_date": "15시간 전",
+      "relative_date": "16시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1926,7 +1994,7 @@
       "snippet": "[녹색경제신문 = 문홍주 기자]10월 민간 건설수주가 1년 전보다 117.2% 늘었다. 수주 증가를 이끈 서울 상도·압구정 정비사업은 인허가를 밟고 있고, 경기 안산 데이터센터는 수주가 잡힌 달에 토목 하도급 계약까지 이어졌다.한국건설산업연구원이 10일 발간한 ‘월간 건설시장동향’ 12월호에 따르면 10월 국내 건설수주는",
       "iso_date": "2026-12-12T00:51:59+09:00",
       "published_at": "2026-12-12 00:51",
-      "relative_date": "16시간 전",
+      "relative_date": "17시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1942,7 +2010,7 @@
       "snippet": "12월 4일, 국토교통부가 공청회에서 제5차 국가철도망 구축계획안을 공개했습니다. 그 안에 신내차량기지 이전과 6호선 연장, GTX-E 신내역 정차가 들어갔어요. 중랑구 설명으로는 지금 6호선·경춘선이 서는 신내역에 2034년 개통 목표인 면목선과 GTX-E까지 더해지",
       "iso_date": "2026-12-12T00:44:00+09:00",
       "published_at": "2026-12-12 00:44",
-      "relative_date": "16시간 전",
+      "relative_date": "17시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1958,7 +2026,7 @@
       "snippet": "지난 2016년 한국철도공사(코레일)는 ING생명과 함께 수도권 지하철 분당선에서 '오렌지하트 매너지키기 캠페인'을 실시했다. 전동차 좌석 앞 바닥에 하트 모양의 스티커를 부착해 승객들이 자연스럽게 두 발을 모으고...",
       "iso_date": "2026-12-11T23:30:00+09:00",
       "published_at": "2026-12-11 23:30",
-      "relative_date": "17시간 전",
+      "relative_date": "18시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1986,7 +2054,7 @@
       "snippet": "[데일리스포츠한국 현경학 기자] 프로배구 V리그 남자부 단독 선두 현대캐피탈이 '토종 에이스' 허수봉의 클러치 본능과 철벽 블로킹 높이를 앞세워 최하위 KB손해보",
       "iso_date": "2026-12-11T23:02:33+09:00",
       "published_at": "2026-12-11 23:02",
-      "relative_date": "17시간 전",
+      "relative_date": "18시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1994,7 +2062,7 @@
           "title": "선두 현대캐피탈, 꼴찌 KB손보 꺾고 3연승…흥국생명은 2위 도로공사에 진땀승",
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhQ25COEhIUXc0X3E2cjlUNzNRelZTWU4tbkZVV3ltVnZRTWlFdGkwYjRwc0lzZld2R25zWG9vMnJJYWhxQ1k4R0RaLTBlUzlhNC1UMG1VN1plSlRVVWhWQTJTQVRpNzV3TGJ3N28zR2VJUkxESXMzaC1maw?oc=5",
           "publisher": "서울신문",
-          "relative_date": "18시간 전",
+          "relative_date": "19시간 전",
           "published_at": "2026-12-11 22:11",
           "iso_date": "2026-12-11T22:11:12+09:00",
           "image": ""
@@ -2014,7 +2082,7 @@
       "snippet": "지하철에서 다리를 넓게 벌리고 앉은 남성 두 명 때문에 빈자리를 두고도 서서 가야 했다는 승객의 사연이 전해졌다.  지난 10일 JTBC ‘사건반장’에는 수도권 지하철 수인분당선 열차를 이용하다 불편을 겪었다는 제보자 A씨의 사연이 소개됐다.  (사진=JTBC '사건...",
       "iso_date": "2026-12-11T22:32:44+09:00",
       "published_at": "2026-12-11 22:32",
-      "relative_date": "18시간 전",
+      "relative_date": "19시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2030,7 +2098,7 @@
       "snippet": "아랍에미리트(UAE)와 오만을 잇는 238km 구간의 하페트 레일이 공정률 60%를 넘어섰으며, 교량과 토공, 기관차 작업이 진전되면서 화물 및 여객 서비스 개시를 향해 나아가고 있다.",
       "iso_date": "2026-12-11T22:32:27+09:00",
       "published_at": "2026-12-11 22:32",
-      "relative_date": "18시간 전",
+      "relative_date": "19시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2046,7 +2114,7 @@
       "snippet": "[삼산=뉴스핌] 흥국생명이 11일 인천삼산월드체육관에서 열린 HK흥국금융 2026-2027 V리그 여자부 2라운드 경기에서 한국도로공사를 3-2로 제압했다. 사진은 독자 이해를 돕기 위해 생성형 AI로 제작한 경기 기록 분석표 (명령어 : 11일 삼산 흥국생명-한국도로",
       "iso_date": "2026-12-11T22:24:00+09:00",
       "published_at": "2026-12-11 22:24",
-      "relative_date": "18시간 전",
+      "relative_date": "19시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -2074,7 +2142,7 @@
       "snippet": "[데일리스포츠한국 임진수 기자]=계절을 가리지 않는 집중호우와 장기간 가뭄 등 이상기후가 일상화하면서 댐의 역할도 달라지고 있다. 물을 저장하고 공급하는 시설을",
       "iso_date": "2026-12-11T22:07:55+09:00",
       "published_at": "2026-12-11 22:07",
-      "relative_date": "18시간 전",
+      "relative_date": "19시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2090,7 +2158,7 @@
       "snippet": "이 사업은 전면 재개발이 어려운 노후 저층주거지에 생활 기반시설(SOC)을 보완하고, 민간이 자율적으로... 이후 관련 행정절차를 거쳐 최종 계획을 확정하고, 국토교통부 공모와 사업 추진에 만전을 기할 예정이다. 오도창...",
       "iso_date": "2026-12-11T22:02:00+09:00",
       "published_at": "2026-12-11 22:02",
-      "relative_date": "18시간 전",
+      "relative_date": "19시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2106,7 +2174,7 @@
       "snippet": "한국도로공사가 여주휴게소 청년창업매장에 입점할 창업자를 선발하기 위해 공개오디션을 개최합니다.오디션은 오는 18일 오후 1시 30분부터 서울 성동구 성수동 스테이지 엑스 성수 차봇에서 진행됩니다.제과와 분식 등 휴게소에서 판매할 간식 메뉴를 대상으로 본선 진출팀의 제품과 사업 역량을",
       "iso_date": "2026-12-11T21:48:13+09:00",
       "published_at": "2026-12-11 21:48",
-      "relative_date": "19시간 전",
+      "relative_date": "20시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2122,7 +2190,7 @@
       "snippet": "철도역과 지하철역 승강기의 유지관리 개선 방안을 논의하기 위해 국토교통부와 철도 운영기관 관계자들이... 한국철도공사, 서울교통공사, 한국승강기안전공단, 승강기 컨설팅업체 관계자 등이 참석했다. 회의에서는...",
       "iso_date": "2026-12-11T20:56:00+09:00",
       "published_at": "2026-12-11 20:56",
-      "relative_date": "20시간 전",
+      "relative_date": "21시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2138,7 +2206,7 @@
       "snippet": "3명이 다쳐 병원으로 이송됐으며, 사고 수습 여파로 1개 차로가 40여 분간 통제됐습니다. 경찰은 운전자들이 터널 출구 인근의 도로 보수공사 구간을 뒤늦게 확인해 사고가 난 것으로 보고 정확한 경위를 조사하고 있다.",
       "iso_date": "2026-12-11T20:40:00+09:00",
       "published_at": "2026-12-11 20:40",
-      "relative_date": "20시간 전",
+      "relative_date": "21시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2154,7 +2222,7 @@
       "snippet": "\" 이런 불편을 줄이기 위해 광주특별시와 국토교통부가 두 카드의 혜택을 하나로 합친 '전남광주 어르신 교통카드'를 선보였습니다. 이 카드로 도시철도 무료 이용은 물론 시내버스 요금도 30~50%까지 돌려받을 수 있습니다....",
       "iso_date": "2026-12-11T20:40:00+09:00",
       "published_at": "2026-12-11 20:40",
-      "relative_date": "20시간 전",
+      "relative_date": "21시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2170,7 +2238,7 @@
       "snippet": "중국, 말레이시아 ECRL 철도 프로젝트 1단계 완공. 도로·교량·철도 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
       "iso_date": "2026-12-11T19:40:00+09:00",
       "published_at": "2026-12-11 19:40",
-      "relative_date": "21시간 전",
+      "relative_date": "22시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2186,7 +2254,7 @@
       "snippet": "[울산=뉴시스] 안정섭 기자 = 울산항만공사는 한국공공ESG연구원이 주최한 '제4회 한국공공ESG경영대상 시상식'에서 K-ESG 이행평가 부문 대상을 수상했다고 11일 밝혔다",
       "iso_date": "2026-12-11T19:20:07+09:00",
       "published_at": "2026-12-11 19:20",
-      "relative_date": "21시간 전",
+      "relative_date": "22시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2202,7 +2270,7 @@
       "snippet": "2026년 10월 헝가리 건설 생산은 토목 부문이 13.0% 급증한 데 힘입어 전년 대비 3.0% 증가했으나, 건축 부문은 3.2% 감소했고 신규 계약은 39.1% 줄었다.",
       "iso_date": "2026-12-11T19:02:33+09:00",
       "published_at": "2026-12-11 19:02",
-      "relative_date": "21시간 전",
+      "relative_date": "22시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2218,7 +2286,7 @@
       "snippet": "앞서 지난해 2월 경기 안성시 고속도로 건설 현장에서 교량이 무너져 근로자 4명이 숨지고 6명이 다쳤습니다. 국토교통부는 시공사인 현대엔지니어링에 영업정지 처분을 내렸습니다. 현대엔지니어링은 2024년...",
       "iso_date": "2026-12-11T18:40:00+09:00",
       "published_at": "2026-12-11 18:40",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2234,7 +2302,7 @@
       "snippet": "더불어민주당 서영석 의원(경기 부천시갑)은 11일 홍지선 국토교통부 장관을 만나 부천 지역현안을 정리한... 서 의원은 먼저 3기 신도시 부천대장지구의 공공임대주택 비율이 33.3%에서 50.6%로 높아진 만큼 생활 SOC를...",
       "iso_date": "2026-12-11T18:30:00+09:00",
       "published_at": "2026-12-11 18:30",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2250,7 +2318,7 @@
       "snippet": "[박규리 기자]순천 도심을 흐르는 하천에서 수달 가족이 잇따라 발견되면서 도심 생태환경 변화에 관심이 쏠리고 있다.순천시는 최근 신대천에 이어 연향3근린공원 주변",
       "iso_date": "2026-12-11T18:21:22+09:00",
       "published_at": "2026-12-11 18:21",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2266,7 +2334,7 @@
       "snippet": "이상일 용인시장 “철도기금은 민선9기 공약…시 재정 여건 보며 단계적 조성”. 스마트건설·정책 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
       "iso_date": "2026-12-11T18:16:52+09:00",
       "published_at": "2026-12-11 18:16",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2282,7 +2350,7 @@
       "snippet": "고속도로 건설에 5년 이상 걸리는 만큼 27년 적기 착수로 100조 원 규모의 첨단산업 투자를 뒷받침하고 중부권 경제 활성화를 반드시 이끌어 내겠습니다. 감사합니다. ◇ 김종현> 네. 이재덕 과장님, 여기까지 듣겠습니다....",
       "iso_date": "2026-12-11T18:11:00+09:00",
       "published_at": "2026-12-11 18:11",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2298,7 +2366,7 @@
       "snippet": "인천항만공사(IPA, 사장 박인서)는 지난 3일 부산 해양수산부 별관에서 열린 ‘2026년 항만물류산업 혁신대회’에서 최우수상과 장려상을 수상했다고 밝혔다.항만물류산업 혁신대회는 해양수산부가 전국 11개 지방해양수산청과 4개 항만공사를 대상으로 항만물류 분야의 혁신 우수 사례를 발굴하고 전파하기 위해 2004년부터 매년",
       "iso_date": "2026-12-11T18:07:02+09:00",
       "published_at": "2026-12-11 18:07",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2314,7 +2382,7 @@
       "snippet": "해양수산부(장관 황종우)는 지난 10일 정부세종청사 6동 대강당에서 ‘전국 항만 합동 보안 훈련 세미나’를 개최했다고 밝혔다.전국 항만 합동 보안 훈련 세미나는 항만시설의 보안 우수 사례를 확산하기 위해 2013년부터 개최하고 있다. 올해는 지방해양수산청, 항만공사와 자회사, 한국선급, 한국해양교통안전공단, 민간 항만시설",
       "iso_date": "2026-12-11T18:07:02+09:00",
       "published_at": "2026-12-11 18:07",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -2332,17 +2400,17 @@
       "image": ""
     },
     {
-      "id": "9a3de47fcd40",
+      "id": "b3aa002b249a",
       "title": "전남광주통합특별시, 내년 SOC 국비 1조4056억 확보",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE10RWRFV2FLS2lTUnZaTy10UTFLTnh1SXRhdUJKZ1BRcEVnc1lveVNUUDZyREMxVTR5Tk00TmRQTXduSlp3bmpzSVJ6cDE0WmtvVWl3S3cybTRuV2xLaTdFWkxoQjhvLUp0eDdpM3RJa3lRcjVHcFEw0gF3QVVfeXFMTXRFZEVXYUtLaVNSdlpPLXRRMUtOeHVJdGF1QkpnUFFwRWdzWW95U1RQNnJEQzFVNHlOTTROZFBNd25KWnduanNJUnpwMTRaa29VaXdLdzJtNG5XbEtpN0VaTGhCOG8tSnR4N2kzdElreVFyNUdwUTA?oc=5",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=513473",
       "publisher": "핀포인트뉴스",
       "category_id": "smart_policy",
       "category_name": "스마트건설·정책",
       "badge_color": "indigo",
-      "snippet": "전남광주통합특별시, 내년 SOC 국비 1조4056억 확보. 스마트건설·정책 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
-      "iso_date": "2026-12-11T18:04:36+09:00",
+      "snippet": "국토교통부는 2027년도 소관 예산·기금 69조 4000억 원 가운데 사회간접자본(SOC) 분야에 21조 4000억 원을 편성했다. 올해보다 3000억 원 늘어난 규모로, 정부의 SOC 투자가 도로·철도 등 기반시설 확충에 이어지고 있음을...",
+      "iso_date": "2026-12-11T18:04:00+09:00",
       "published_at": "2026-12-11 18:04",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -2396,7 +2464,7 @@
           "image": ""
         }
       ],
-      "latest_iso_date": "2026-12-11T18:04:36+09:00",
+      "latest_iso_date": "2026-12-11T18:04:00+09:00",
       "image": ""
     },
     {
@@ -2410,7 +2478,7 @@
       "snippet": "해남 화원과 신안 압해를 잇는 국도 77호선 연결공사는 해저터널 내부 구조물 공사가 진행 중이며, 전체 공정률은 68%다. 터널 내 지반 여건 등으로 공사 기간이 1년 연장돼 2028년 8월 준공을 목표로 하고 있다. 오시아노...",
       "iso_date": "2026-12-11T18:04:00+09:00",
       "published_at": "2026-12-11 18:04",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2426,7 +2494,7 @@
       "snippet": "주요 SOC 사업들이 적기에 완공될 수 있도록 기획재정부, 국토교통부 등 관계 중앙부처와 긴밀한 협력 체계를 유지할 계획이다. 이와 동시에 미래 신성장 산업...",
       "iso_date": "2026-12-11T17:50:00+09:00",
       "published_at": "2026-12-11 17:50",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [
         {
@@ -2464,7 +2532,7 @@
       "snippet": "[경남 위클리오늘=정순철 기자] 사천시는 2023년 국토교통부 공모사업에 선정된 ‘팔포팔락 도시재생사업’의 주요 사업인 팔포그린웨이 도로개선사업을 완료했다고 11일 밝혔다.이번 사업은 기후변화에 따른 집중호우와 폭염에 대비해 도심 도로의 배수·방재 기능을 강화하고 주민과 관광객이 안전하고 편리하게 이동할 수 있는 보행 환",
       "iso_date": "2026-12-11T17:49:34+09:00",
       "published_at": "2026-12-11 17:49",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [
         {
@@ -2502,7 +2570,7 @@
       "snippet": "서영석의원,국토부장관만나부천시지역현안건의서전달! 부천대장생활SOC설치지원,인천~서울지하고속도로부천구간全구간지하화광명~서울고속도로공사",
       "iso_date": "2026-12-11T17:34:00+09:00",
       "published_at": "2026-12-11 17:34",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2518,7 +2586,7 @@
       "snippet": "[전국뉴스=오명진 기자] 기후변화로 가뭄과 집중호우가 반복되면서 물을 어떻게 확보하고 배분할 것인가는 국가적 과제로 떠오르고 있다. 특히 농업용수는 농산물 생산과",
       "iso_date": "2026-12-11T17:33:12+09:00",
       "published_at": "2026-12-11 17:33",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2534,7 +2602,7 @@
       "snippet": "김윤선 경기 용인시의원이 제5차 국가철도망 구축계획안에서 경강선 연장 사업이 추가 검토 사업으로 분류된 데 유감을 표하며 신규 반영을 촉구했다. 김윤선 의원은 11일 열린 제308회 제2차 정례회 제5차 본회의 5분 자유발언에서 경강선 연장 사업의 조속한 추진을 요구했다.",
       "iso_date": "2026-12-11T17:30:27+09:00",
       "published_at": "2026-12-11 17:30",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2550,7 +2618,7 @@
       "snippet": "[한국철도일보 박지현 기자] 부천지역의 GTX와 대장홍대선, 경인선 철도지하화, 서해선 KTX-이음 소사역 정차 등 주요 철도사업의 조속한 추진을 국토교통부에 요청하는 건의가 이뤄졌다.서영석 의원(더불어민주당, 경기 부천시갑)은 오늘(11일) 홍지선 국토교통부 장관을 만나 부천지역 주",
       "iso_date": "2026-12-11T17:21:11+09:00",
       "published_at": "2026-12-11 17:21",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2566,7 +2634,7 @@
       "snippet": "8천톤의 수자원과 1억 6천만원의 요금을 아끼고, 자체 감독으로 감리비 3억 3천800만원까지 절감한 현장 혁신... 전국 110개 공기업의 도시개발·시설운영 노하우를 천안 실정에 맞게 접목하고, 천안의 우수 정책을 전국으로...",
       "iso_date": "2026-12-11T17:12:00+09:00",
       "published_at": "2026-12-11 17:12",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -2582,7 +2650,7 @@
       "snippet": "한국농어촌공사가 국가 통합물관리 체계 변화에 따른 농업용수의 역할과 관리 방향을 논의하는 자리를 마련했다.한국농어촌공사는 지난 10일 충북 청주시 오송에서 정부와 공공기관, 학계, 농민단체 관계자 등 60여 명이 참석한 가운데 '제23회 농어촌물포럼'을 개최했다고 11일 밝혔다.이번 포럼은 '통합물관리 2.0시대, 농업용",
       "iso_date": "2026-12-11T17:08:36+09:00",
       "published_at": "2026-12-11 17:08",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [
         {
@@ -2735,44 +2803,6 @@
       "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "db98b0bd650b",
-      "title": "안성시, 동막∼옥정 간 도로 확포장 완료…차량 통행 개시",
-      "link": "http://www.inews24.com/view/2036590",
-      "publisher": "아이뉴스24",
-      "category_id": "tunnel_geo",
-      "category_name": "터널·지반·안전",
-      "badge_color": "amber",
-      "snippet": "민선 9기 공약사업으로 추진된 이번 공사에는 총사업비 339억 원이 투입됐다. 시는 금광면 사흥리에서 옥정리까지 총연장 2.5㎞, 폭 10.5m의 왕복 2차로를 조성했으며, 구간 내에는 길이 415m의 터널 1곳이 포함됐다. 이번...",
-      "iso_date": "2026-12-11T16:42:00+09:00",
-      "published_at": "2026-12-11 16:42",
-      "relative_date": "어제",
-      "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "bddd45a7876b",
-          "title": "안성시, 동막∼옥정 간 도로 확포장 공사 완료… 11일 개통",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJRWJqUlhhMlRMbFRkeWV2cDhaWWhPVlZoSktkczBaczc3RGtXV3k0bEIxWnVDSVFmblJ2RzR1cUFiMTF1Q19oc243SzB1V201bjR1dVUyZkRjNDh1TkZnUHBrck0?oc=5",
-          "publisher": "국제일보",
-          "relative_date": "어제",
-          "published_at": "2026-12-10 19:59",
-          "iso_date": "2026-12-10T19:59:50+09:00",
-          "image": ""
-        },
-        {
-          "id": "a288e40c6dfc",
-          "title": "안성시, 동막~옥정 간 도로 확포장 공사 완료… 12월 11일 개통",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RU2dlQkFHTnlCN3BfbU8zM0dtVjVaTDJiS0xES3NiZ0ZvUmtRUXdqcnJZZ3gwNFgyWC1LZ29vVngwdXdGT2hoS3N3a196SU1XTFNQTF85RmpNOWtw?oc=5",
-          "publisher": "누리일보",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-10 12:11",
-          "iso_date": "2026-12-10T12:11:29+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-11T16:42:00+09:00",
       "image": ""
     },
     {
@@ -2942,6 +2972,16 @@
           "image": ""
         },
         {
+          "id": "7cd9cc382aa3",
+          "title": "‘안성 교량 붕괴’ 현대엔지니어링, 8개월 영업정지 피했다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9RWVBKZkFEVTAzY2lhdVdBNmt5NEZXU1lfUXJISm1qbTdmZHZrZ2hUVGtHZVRQcnV6Y1FDSmpSeC1UVGdySHVucWhNc0lLT0xMdmRHZU1Db2lhTmlNTlJOTXZsRE0xbW150gFsQVVfeXFMUHNsbHY2UVhIVmI1NGdFZDZaZWtyQmdUT2VnbFJvejZnUjA4dUtJTGQ5UVhncDQ0TDI2dGpYcmdLMWVZdmQzZW0yek8yR1BkSkFhakVZSHU0V3BxWEI4NlJKWFNvRVE1M3pIOC1w?oc=5",
+          "publisher": "대한전문건설신문",
+          "relative_date": "어제",
+          "published_at": "2026-12-11 11:39",
+          "iso_date": "2026-12-11T11:39:26+09:00",
+          "image": ""
+        },
+        {
           "id": "6c1149e6e5eb",
           "title": "현대엔지니어링, 8개월 영업정지 집행정지 인용…당분간 정상 영업",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9remFvRjJkOERueDFCcVJFOGQ3QjA1SFhVRVZvdXNBWHlROENqMndwa3VlZ2oyZ2p0TWhINjhzdENDZ0Y3SzlCZjNNeFdOWXE3MTM1c2stTVQyZXBIOFd2cndqenJRQjRBdEcydDJIYw?oc=5",
@@ -3002,21 +3042,11 @@
           "image": ""
         },
         {
-          "id": "42c832c09a27",
-          "title": "'안성 교량 붕괴' 현대엔지니어링, 8개월 영업정지 피했다",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kakhTTzVvQkM0RDhUa0tlVXc1X1lXblltQlpuQzBBcGQ0NTFWelZKSFJUbXdTRVN3RllkaGtqM2F3N2phZEhZWV83MU5HSXBZbWl4T1dVTzBPU09nUEt1YtIBeEFVX3lxTE5oMkdJX0VFUGpPa2lscF9nSzk4OUZMeUp5TlNrbUZyYk4xNkVoSUFGUllud25HSnVfR0FtbThHZmcxNGZ6SWNVbzlSY2JoUldxY1BPZzVKMklvdkxDaFRHWTZmNTlDQmtSR0puTmlURWVaTnB6TW5vOA?oc=5",
-          "publisher": "뉴시스",
-          "relative_date": "어제",
-          "published_at": "2026-12-10 18:55",
-          "iso_date": "2026-12-10T18:55:38+09:00",
-          "image": ""
-        },
-        {
           "id": "b326ed47743e",
           "title": "현대엔지니어링 안성 교량 붕괴로 받은 8개월 영업정지 효력 정지 : 수주 리스크 1심 판결 이후로 미뤄져",
           "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PTWRjLXNXUEZKelFVc2RhTVZFMUI4SkFoUUJFMktGSllVLV9TdVYxelhvYVBjYWFqcFVXbEVIMDhzc05Sb1hrOWdsRXJ6dEFCbFRmTzRNdw?oc=5",
           "publisher": "허프포스트코리아",
-          "relative_date": "어제",
+          "relative_date": "2일 전",
           "published_at": "2026-12-10 17:34",
           "iso_date": "2026-12-10T17:34:04+09:00",
           "image": ""
@@ -3026,7 +3056,7 @@
           "title": "‘교량 붕괴’ 현대ENG, 8개월 영업정지 피했다",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaDd6VjFGdnZ5Rk15UjY1Sjd6a0pNa29mZ3hjN3VRQVdoS1BoNFlUbnUybjRfWjUzcFZkamRkWHdhZ2hmeEFIZ3RwYV9kN2Ntd0VKMl85TDZWU3JFbkZWazFuRFZINGhjOE5FM0JLQkI4VXdmYXF6alg4NDVHTlhfSGZ3bTNRZG1iNFNIajNHT21EMVNSVDViV9IBrAFBVV95cUxQLUxYMFBRdUFvWXZsYkg3SkZPTm51TDNUNWRSUnV5cnZZWE5GeEZYMWRFQ3dkN3QtTnB5emdfbnl6eTFuQVFiQlFibzk0Z0pCWFkzZmtWbE56Y3dybUdwTExZUXdudlJIaTR0LWtYZE03R2oyN0tiVGJLMGUwNEQxQlZhaFFBdERSMFJyOUItX05qZXp6T01UaTRqajYtUnhoMk9qenVsZDV0dHhw?oc=5",
           "publisher": "Chosunbiz",
-          "relative_date": "어제",
+          "relative_date": "2일 전",
           "published_at": "2026-12-10 17:17",
           "iso_date": "2026-12-10T17:17:00+09:00",
           "image": ""
@@ -3260,7 +3290,7 @@
           "title": "울산항만공사, '2026 멘탈케어박람회' 개최…직무 스트레스 완화 지원",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBtOXgwT2lsWWNnemRWaHVxR0o2Z180VmQ1eG5oTFZGWlZveEtJOEg0anFWZThvNFlfeGJvZ19FSmRnbnkxY0pKU2lsMTVoV3ZMWXoxYUhvcDMtMnkxTjlZUEtnZHpzS0hNaXM1aF93?oc=5",
           "publisher": "국제뉴스",
-          "relative_date": "어제",
+          "relative_date": "2일 전",
           "published_at": "2026-12-10 17:18",
           "iso_date": "2026-12-10T17:18:58+09:00",
           "image": ""
@@ -3710,22 +3740,6 @@
       "image": ""
     },
     {
-      "id": "a7df513e6381",
-      "title": "국가철도공단, 월곶~판교선 3공구서 불시 비상대응훈련",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90ck5qTWh6YlhXamN5QllNM2xJcnEwdVdodDRJZUUxejFwWFJHeVdad0tzX21rV2FxRGZFaVJXTzNMMzBkWmNkSDZoYzdwNlp4TjJoeDBLcnZCTHVGNTJzbXVnM3AyRC0tVnAzelpmSks?oc=5",
-      "publisher": "한국철도일보",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "[한국철도일보 박지현 기자] 국가철도공단 수도권본부는 월곶~판교 제3공구 노반신설 기타공사 현장에서 사고 발생 시 신속한 초동조치와 현장 안전관리 역량을 높이기 위한 불시 비상대응훈련을 실시했다.이번 훈련에는 공단과 협력사 관계자 등 50여 명이 참여했다.훈련은 사전 예고 없이 진행됐",
-      "iso_date": "2026-12-11T11:46:19+09:00",
-      "published_at": "2026-12-11 11:46",
-      "relative_date": "어제",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
       "id": "343554ede008",
       "title": "서울 9호선 4단계 연장 공정률 45%…2028년 개통 목표",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1MNTZlTFF4MG9vYWFmbzhVQmhNamtmMVVydFc1SjZ2SWFmNzA3VlY4aHRrSlVlZjNCamY0OUhWcXpTWmdmMWlSdWUxOExFcnhnU3l5bFcyMmVzRS1fRW1peDNHQS04Q0JGZ2dJYWVHdm4?oc=5",
@@ -3734,6 +3748,22 @@
       "category_name": "도로·교량·철도",
       "badge_color": "emerald",
       "snippet": "[한국철도일보 박지현 기자] 서울지하철 9호선을 중앙보훈병원역에서 고덕강일지구까지 연장하는 4단계 사업이 공정률 45%를 기록하며 2028년 개통을 목표로 공사가 진행되고 있다.국토교통부 대도시권광역교통위원회 김용석 위원장은 지난 10일 서울 강동구 고덕동의 9호선 4단계 연장사업 현",
+      "iso_date": "2026-12-11T11:46:19+09:00",
+      "published_at": "2026-12-11 11:46",
+      "relative_date": "어제",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "a7df513e6381",
+      "title": "국가철도공단, 월곶~판교선 3공구서 불시 비상대응훈련",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90ck5qTWh6YlhXamN5QllNM2xJcnEwdVdodDRJZUUxejFwWFJHeVdad0tzX21rV2FxRGZFaVJXTzNMMzBkWmNkSDZoYzdwNlp4TjJoeDBLcnZCTHVGNTJzbXVnM3AyRC0tVnAzelpmSks?oc=5",
+      "publisher": "한국철도일보",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "[한국철도일보 박지현 기자] 국가철도공단 수도권본부는 월곶~판교 제3공구 노반신설 기타공사 현장에서 사고 발생 시 신속한 초동조치와 현장 안전관리 역량을 높이기 위한 불시 비상대응훈련을 실시했다.이번 훈련에는 공단과 협력사 관계자 등 50여 명이 참여했다.훈련은 사전 예고 없이 진행됐",
       "iso_date": "2026-12-11T11:46:19+09:00",
       "published_at": "2026-12-11 11:46",
       "relative_date": "어제",
@@ -3890,16 +3920,6 @@
           "published_at": "2026-12-10 09:35",
           "iso_date": "2026-12-10T09:35:00+09:00",
           "image": ""
-        },
-        {
-          "id": "ffc791223f39",
-          "title": "도로공사, 고속도로 사업자 선정 과정서 AI 부정행위 차단",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTWFoSm5vMDRhUEowbG54S2ttUDBmN0UxNUdhYl84aXJMTGxXTEw2bmFkT0tpTHN0VjVCVm4xRENNcW1QWnhSazlESUlfZVF4VXdGUmtfZzk4Uld5Y2pEMkZWal9Ec29YUThpR2xkUlVsOXRBelpVZWZza2dqYlg1MkY1SFc?oc=5",
-          "publisher": "글로벌이코노믹",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 17:02",
-          "iso_date": "2026-12-09T17:02:22+09:00",
-          "image": ""
         }
       ],
       "latest_iso_date": "2026-12-11T10:56:37+09:00",
@@ -3944,7 +3964,7 @@
           "title": "배달의민족, 라이더 도로안전 점검단 표창…위험요인 9653건 제보",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aNjJ5SHdfYkxUeHRyOTZ0T2g2ajJPS3RDZnFrd19pYWRWOU4ydE9NendiWmp4WmE2UTFEZHRuMmZCZTZCeUF5b0ZrMnViUHdOTHBrcXR2SnNaSUU2d1pjMXcxMHRnX29ndjdybEpiRmpjZw?oc=5",
           "publisher": "중앙이코노미뉴스",
-          "relative_date": "어제",
+          "relative_date": "2일 전",
           "published_at": "2026-12-10 18:00",
           "iso_date": "2026-12-10T18:00:00+09:00",
           "image": ""
@@ -3961,34 +3981,6 @@
         }
       ],
       "latest_iso_date": "2026-12-11T10:41:00+09:00",
-      "image": ""
-    },
-    {
-      "id": "408eb7c38a22",
-      "title": "\"이번 역은 홍대입구, 라이너 AI역입니다\"…지하철에 이름 건 스타트업",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkb3FpUU5vZXVoQWR5MHRrLW42ZDc5MnVBSjY0UXdBaVhRak1kMi1qU0QxLVhFR2Q5MDdNallzdTdsYzV3VE9fcHBFR3pPNWNxeTVRVm4zNldaeU92Z3lv?oc=5",
-      "publisher": "MTN 머니투데이방송",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "일평균 승하차 인원이 15만명에 달하는 서울 지하철 2호선 홍대입구역에 인공지능(AI) 스타트업 라이너의 이름이 붙는다. 서울 지하철 역명에 AI 기업의 이름이 들어가는 첫 사례로 라이너는 외국인 관광객이 많이 찾는 홍대입구역을 거점으로 국내외 브랜드 인지도를 높인다는…",
-      "iso_date": "2026-12-11T10:10:15+09:00",
-      "published_at": "2026-12-11 10:10",
-      "relative_date": "어제",
-      "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "d30b84a3a58d",
-          "title": "\"이번 역은 무신사·토스·라이너입니다\"…지하철에 꽂힌 IT기업들",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15Z3djWG04RENYUV96VmdFSTN1WndZOU01d3RZeHg0cmxpNHJUWHh6X2RFTFFXLXp4MGhyOGRxTi1SUWVweG9kLUxLZ3B3cFoyWEdoUWI1ajJKdw?oc=5",
-          "publisher": "한국경제",
-          "relative_date": "어제",
-          "published_at": "2026-12-11 09:09",
-          "iso_date": "2026-12-11T09:09:27+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-11T10:10:15+09:00",
       "image": ""
     },
     {
@@ -4196,6 +4188,22 @@
       "snippet": "제5차 국가철도망 구축계획이 지난 4일 공청회를 통해 공개되었습니다. 2026년부터 2035년까지의 한국 철도를 어떻게 새로이 정비하고, 어떤 노선이 추진될지를 정하는, 한국 철도의 '십년대계'와도 같은 청사진입니다.국토교통부가 공청",
       "iso_date": "2026-12-11T09:16:00+09:00",
       "published_at": "2026-12-11 09:16",
+      "relative_date": "어제",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "d30b84a3a58d",
+      "title": "\"이번 역은 무신사·토스·라이너입니다\"…지하철에 꽂힌 IT기업들",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE15Z3djWG04RENYUV96VmdFSTN1WndZOU01d3RZeHg0cmxpNHJUWHh6X2RFTFFXLXp4MGhyOGRxTi1SUWVweG9kLUxLZ3B3cFoyWEdoUWI1ajJKdw?oc=5",
+      "publisher": "한국경제",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "\"이번 역은 무신사·토스·라이너입니다\"…지하철에 꽂힌 IT기업들, 무신사&middot;토스 이어 AI 스타트업 라이너도 가세 3년간 2억9336만원&hellip;하루 15만명 오가는 역 온라인 기업들, 오프라인 브랜드 인지도 확보 경쟁 서울교통공사, 중견기업서 벤처기업까지 문호 확대",
+      "iso_date": "2026-12-11T09:09:27+09:00",
+      "published_at": "2026-12-11 09:09",
       "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
@@ -4642,6 +4650,16 @@
           "image": ""
         },
         {
+          "id": "5afacce86437",
+          "title": "평택시, 철도망 확충 ‘청신호’... 19조 3660억 원 규모 6개 사업 국가계획안 반영",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iTFJRQ3l4N0hHVXlZclg1U0JMb3R0Y0Q1bjlhcnBOeUtBaUVOYXdxY2hvUWlhamxmZEtiRi1GQTFjTFRFcDZXZjAzbFFCM1kzdWpYa1ppc0dKLXREc254eFJid19oTndsSm1QUjFtM1bSAXRBVV95cUxORUFWY3hsY0kwTU9Rb2VQbEd3ZnA2MmJpdGdSN21sM1hEU2dGM1M2eHJLU3FVQl9PY1Nqb2k0bVFEN2JJSXFrS0RHWms4UjhFNW83aDZoNWJXUENZTDI1Mm12T01Lb25rNGdKa3BjVnJPVW1odg?oc=5",
+          "publisher": "포인트데일리",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 15:01",
+          "iso_date": "2026-12-10T15:01:34+09:00",
+          "image": ""
+        },
+        {
           "id": "0944fbc6c728",
           "title": "평택시, 국가철도망 구축계획에 철도사업 6개 반영 전망",
           "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5DRXFubWFlN25VRmsxZUJWMGk4aEtfVjNsaVJscG1LX05FNFlQc3NJVGQ5X0pTVkV4RC1wQ1AzWUZrVDZrUnp0NXlwMmMzT2ZNbXBrbzBxbDBWSG11U3I5bzdHMWdNTXha?oc=5",
@@ -4806,6 +4824,34 @@
       "image": ""
     },
     {
+      "id": "bddd45a7876b",
+      "title": "안성시, 동막∼옥정 간 도로 확포장 공사 완료… 11일 개통",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJRWJqUlhhMlRMbFRkeWV2cDhaWWhPVlZoSktkczBaczc3RGtXV3k0bEIxWnVDSVFmblJ2RzR1cUFiMTF1Q19oc243SzB1V201bjR1dVUyZkRjNDh1TkZnUHBrck0?oc=5",
+      "publisher": "국제일보",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "안성시가 '농어촌도로 304호선 동막∼옥정 간 도로 확포장 공사'를 완료하고 오는 11일부터 차량 통행을 시작한다고 밝혔다. 이번 사업은 민선 9기 공약사항으로 추진됐으며, 총사업비 339억 원을 투입해 금광면 사흥리에서 옥정리까지 총연장 2.5㎞, 폭 10.5ｍ의 왕복 2차로를 조성했다. 도로에는 길이 415ｍ의 터널",
+      "iso_date": "2026-12-10T19:59:50+09:00",
+      "published_at": "2026-12-10 19:59",
+      "relative_date": "어제",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "a288e40c6dfc",
+          "title": "안성시, 동막~옥정 간 도로 확포장 공사 완료… 12월 11일 개통",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RU2dlQkFHTnlCN3BfbU8zM0dtVjVaTDJiS0xES3NiZ0ZvUmtRUXdqcnJZZ3gwNFgyWC1LZ29vVngwdXdGT2hoS3N3a196SU1XTFNQTF85RmpNOWtw?oc=5",
+          "publisher": "누리일보",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 12:11",
+          "iso_date": "2026-12-10T12:11:29+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-10T19:59:50+09:00",
+      "image": ""
+    },
+    {
       "id": "889dec1dc5a8",
       "title": "수년간 보수공사 반복한 부산역…승강장까지 내려앉아",
       "link": "https://www.pressian.com/pages/articles/2026121015414661332?utm_source=naver&utm_medium=search",
@@ -4860,7 +4906,7 @@
       "snippet": "[서울=뉴시스] 박대로 기자 = 서울 강북구(구청장 정창수)는 행정안전부 주관 '2026년 하천·계곡 불법시설 조사·정비 평가'에서 전국 기초 지방정부 214곳 가운데 2위를 차지해 국무총리 표창을 받는다고 10일 밝혔다.이는 서울 자치구 중에서는 가장 높은 순위다. 구는 이번 평가 결과로 특별교부세 4억원을 확보했다.이",
       "iso_date": "2026-12-10T17:43:33+09:00",
       "published_at": "2026-12-10 17:43",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -4908,7 +4954,7 @@
       "snippet": "서울시, 중소규모 공공공사도 손해보험 의무화…보험료 시가 부담. 터널·지반·안전 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
       "iso_date": "2026-12-10T17:29:46+09:00",
       "published_at": "2026-12-10 17:29",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -4924,7 +4970,7 @@
       "snippet": "매일 도심 골목과 간선도로 최전선을 달리는 배달 라이더들의 현장 시선이 행정기관의 도로 점검 사각지대를 메우는 핵심 안전망으로 자리 잡았다. 승용차와 달리 작은",
       "iso_date": "2026-12-10T17:26:33+09:00",
       "published_at": "2026-12-10 17:26",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -4952,7 +4998,7 @@
       "snippet": "한국수력원자력이 체코 두코바니 원전 신규 시공사 선정을 위한 사전 작업에 본격 돌입했다. 한수원 체코원전사업단이 10일 서울 중구 방사선보건원에서 진행한 두코바니 원전 5·6호기 신규 시공사 선정 1차 사전설명회에는 현대건설과 삼성물산, 대우건설, 두산에너빌리티, G..",
       "iso_date": "2026-12-10T17:26:14+09:00",
       "published_at": "2026-12-10 17:26",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -4968,7 +5014,7 @@
       "snippet": "[한국철도일보 박승호 기자] 대구도시철도 1호선을 영천 금호읍에서 영천 도심까지 추가 연장하는 사업이 제5차 국가철도망 구축계획안 신규사업에 반영됐다.이만희 국회의원(국민의힘, 영천·청도)은 지난 4일 국토교통부와 한국교통연구원이 공청회에서 공개한 '제5차 국가철도망 구축계획(2026",
       "iso_date": "2026-12-10T17:24:59+09:00",
       "published_at": "2026-12-10 17:24",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -4984,7 +5030,7 @@
       "snippet": "[한국철도일보 박지현 기자] 광주와 나주를 잇는 광역철도가 효천역과 대촌동 에너지밸리산단을 경유하는 노선으로 제5차 국가철도망 구축계획안에 다시 반영됐다.정진욱 의원(더불어민주당, 전남광주통합특별시 동구남구갑)은 지난 9일 광주~나주 광역철도가 효천역과 대촌동 도시첨단산단·에너지밸리산",
       "iso_date": "2026-12-10T17:24:59+09:00",
       "published_at": "2026-12-10 17:24",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -5000,7 +5046,7 @@
       "snippet": "대구경실련이 대구도시철도 4호선의 차량 방식을 바꾸라고 요구해 온 시의원 2명이 공론화추진위원회에 참여한 데 대해 중립성 문제를 제기했습니다.대구경실련은 대구시의",
       "iso_date": "2026-12-10T17:24:00+09:00",
       "published_at": "2026-12-10 17:24",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -5016,7 +5062,7 @@
       "snippet": "| 이코노미사이언스 정연재 기자 |서울교통공사가 수해 지역 복구와 농촌 일손 돕기, 취약계층 재난 예방 등 지역사회 안전망을 넓히는 사회공헌 활동을 이어가고 있다",
       "iso_date": "2026-12-10T17:23:05+09:00",
       "published_at": "2026-12-10 17:23",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -5032,7 +5078,7 @@
       "snippet": "[에너지데일리 조남준 기자 ] 한국수자원공사가 행정절차 지연으로 어려움을 겪던 산업용지 분양 문제를 사전컨설팅을 통해 해결하고 365억원 규모의 경제적 편익을 창",
       "iso_date": "2026-12-10T17:22:44+09:00",
       "published_at": "2026-12-10 17:22",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -5048,7 +5094,7 @@
       "snippet": "국토안전관리원이 출범 6주년을 맞아 소규모 건설현장 사고 예방과 노후시설·지하안전 관리 강화를 주요 과제로 제시했다. 올해 상반기 전국 건설업 사고 사망자는 지난해 같은 기간보다 27% 감소했으며 관리원은 현장 점검과 안전조치 이행을 중심으로 안전관리 업무를 이어갈 계획이다.",
       "iso_date": "2026-12-10T17:16:20+09:00",
       "published_at": "2026-12-10 17:16",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -5064,7 +5110,7 @@
       "snippet": "평택=박성훈 기자 경기 평택시가 수도권 남부 철도교통의 핵심 거점으로 도약할 기회를 맞았다. 고속철도 선로 확충부터 항만 물류망 개선, 경기 동부권 연결 노선까지 모두 6개 철도사업이 제5차 국가철도망 구축계획안에 포함되면서다. 시는 오는 2035년까지 추진될 제5차",
       "iso_date": "2026-12-10T17:05:37+09:00",
       "published_at": "2026-12-10 17:05",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -5102,7 +5148,7 @@
       "snippet": "김학균·2026년 5급 공채 토목직 수석·제주과학고·중앙대 건설환경플랜트공학과 4학년 \"1차 PSAT, 문제... 일례로 올해 출제된 DTS 문제에서는 '사스가 BIG 3'(사이버물리시스템(CPS), 스마트 건설·시티, 가상현실, BIM, IoT...",
       "iso_date": "2026-12-10T17:04:00+09:00",
       "published_at": "2026-12-10 17:04",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -5118,7 +5164,7 @@
       "snippet": "유가증권시장 상장사 계룡건설산업(013580)이 목감천 하천정비사업의 계약금액을 998억 4,712만 9,200원에서 1,003억 9,731만 8,000원으로 변경했다고 10일 정정 공시했다. 계약금액은 공사 진행상황에 따라 변동될 수 있다. 금융감독원 전자공시시스템에 따르면 이번 공시는 지난 11월 24일 제출한 단일판",
       "iso_date": "2026-12-10T17:02:46+09:00",
       "published_at": "2026-12-10 17:02",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -5376,22 +5422,6 @@
       "image": ""
     },
     {
-      "id": "37402d4438df",
-      "title": "교통안전공단, 배달 라이더와 도로안전 사각지대 해소 앞장",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iV0tERHhkNWFHT2lSbS1IaGFCaEZzbVJSemFSdmJQNTRFbGs0UHZ4NGlNZXd5c2xSNWd6aktmX19KZkh5d0RhMlBRWGZjWU44SFJYb1poSnFxemVfV0tfSlhjXzk?oc=5",
-      "publisher": "국토일보",
-      "category_id": "smart_policy",
-      "category_name": "스마트건설·정책",
-      "badge_color": "indigo",
-      "snippet": "교통안전공단, 배달 라이더와 도로안전 사각지대 해소 앞장. 스마트건설·정책 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
-      "iso_date": "2026-12-10T15:40:29+09:00",
-      "published_at": "2026-12-10 15:40",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
       "id": "57a80b4486c2",
       "title": "한국도로공사, AI 로드드레인으로 도로 배수 설계 효율↑",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14Z2Q5T3cwNUgxS2lKQnBlS3VfeVZXWVdCTmU4OURLSGdULWhHQ0phSmpMR181U1hVYldNa05acHhSNmh0M1cxSF9GWnBUNkJLNHZubnVBWFEzVXRDODM3a055VUZ6czRfYUQ0VkR3dm5BU1E?oc=5",
@@ -5420,19 +5450,7 @@
       "published_at": "2026-12-10 15:14",
       "relative_date": "2일 전",
       "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "e6997388a16f",
-          "title": "새만금 공사장 70대 노동자 추락사…노조, 태영건설 사과 촉구",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9TSzd3TUpzcnR2X3BjZjZMa3AzamlYblkxZi1abW5wYTZDXzB0TXBFVlplTEJlLVVsUWpSRERBdl8xSkpJa2ViN1h5cw?oc=5",
-          "publisher": "재경일보",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 17:32",
-          "iso_date": "2026-12-09T17:32:50+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-10T15:14:52+09:00",
+      "related_articles": [],
       "image": ""
     },
     {
@@ -5482,6 +5500,26 @@
       "is_opinion": false,
       "related_articles": [
         {
+          "id": "7394b2d68bef",
+          "title": "서울지하철 5호선 광나루역 연기 발생으로 한때 열차 운행 정지",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00NEFhVWhkSVVBT2dkQ2k5YUU3bF84MXBmR2FKZ1d5czE3c285QTUxRUJIZVlSWXpNcmVMZVZ0LWxiLTlxeEx3X0NVUQ?oc=5",
+          "publisher": "뉴스1",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 11:22",
+          "iso_date": "2026-12-10T11:22:48+09:00",
+          "image": ""
+        },
+        {
+          "id": "a7c2e9e45c8d",
+          "title": "출근길 멈췄던 지하철 5호선...광나루역 선로 연기 조치 완료, 정상 운행",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE04UVYybW02U2JNUklMM29UUG1MYVd0X0oxcW5yWDI4VlNyay05NUlsVzJndHFTQ3pOa0lhck1haTZEOEt1MHB1bHkySElQQldJT01mWTFfUzg?oc=5",
+          "publisher": "포커스타임즈",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 10:57",
+          "iso_date": "2026-12-10T10:57:11+09:00",
+          "image": ""
+        },
+        {
           "id": "6d25208e88ac",
           "title": "시민들 발동동…서울지하철 5호선 광나루역 화재로 운행 1시간 중단",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTnRORzdnZTEydWlWRXJLa0REczJZTVJKa05HRDNiVnQzSkZNb0xNV3Bhb1VvWW5jQ25SeGZCWEY1N1FOZVdNMUtDVTVySF96WndqM2ZjbmgwZV9jaGVtYURibGVIYWJyekt0YjhiejFXLUdmMzc0b1RzVzg4V1dXUmVoV0F3WEtqUkFV?oc=5",
@@ -5489,6 +5527,16 @@
           "relative_date": "2일 전",
           "published_at": "2026-12-10 10:49",
           "iso_date": "2026-12-10T10:49:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "f782dc448fd2",
+          "title": "서울 지하철 5호선 광나루역 선로 연기 조치 완료… 전 구간 정상 운행 재개",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zQXJJNElvVnpnXzYyaWdMdUhhT1hERDZFQkFfNHExcU92bm5sVFAwMlhyTG5ORGdLckIydHREMW9Udk5fYnFGbFlFYzN2ekFMSlB4UWlXeUpfalg5bXZBc2hlZW9EdUFWNGRz?oc=5",
+          "publisher": "독립신문",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 10:12",
+          "iso_date": "2026-12-10T10:12:06+09:00",
           "image": ""
         },
         {
@@ -5502,9 +5550,19 @@
           "image": ""
         },
         {
-          "id": "0d3a25fb4a75",
+          "id": "d9efc9edb39e",
+          "title": "서울교통공사 \"광나루역 연기 진압…5호선 운행 재개\"",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wUzA5SW5ORFl3M212a2NyWWlCTUVWWUhudGM0cmRFOWIzWjR2YjhGTkRCMUtzSUp3T2Joa3doc1p0X3ZSTFZxdElCazdMZjItV2NIalMxWDgxNnJmaFNKTVVrZGdVRXFNZXZlalpsNlhsQlE?oc=5",
+          "publisher": "핀포인트뉴스",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 09:55",
+          "iso_date": "2026-12-10T09:55:58+09:00",
+          "image": ""
+        },
+        {
+          "id": "f0359c0ce6ea",
           "title": "지하철 5호선 광나루역 선로서 연기…1시간 운행 중단후 재개(종합)",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWnVZYnpxalZWUk96RUIxTVhIdjdlaV9mbjNfT3M4ckV3WVFFSFdOb0RydU9fU29HSDktSjVvc2lwdEVtaFU1cUFiS2Q3TTRpOVY1ejNrVlpNeXfSAWBBVV95cUxPdkx2YzlQcEE0RVBiOU1ySnpjMWNVaXpMQ1ZkeFFQa19mbkt5dEE2VFFXR2NxakhuZEJyS3huRGxoUDh3NVRyWmNOUlJudXpEekNwRUpSNkdoMnBMSk8xV18?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWnVZYnpxalZWUk96RUIxTVhIdjdlaV9mbjNfT3M4ckV3WVFFSFdOb0RydU9fU29HSDktSjVvc2lwdEVtaFU1cUFiS2Q3TTRpOVY1ejNrVlpNeXc?oc=5",
           "publisher": "연합뉴스",
           "relative_date": "2일 전",
           "published_at": "2026-12-10 09:35",
@@ -5512,13 +5570,13 @@
           "image": ""
         },
         {
-          "id": "a0d2608aa7c3",
-          "title": "광나루역 선로 연기 조치 완료…서울지하철 5호선 열차 정상운행",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GeW0yaVJ1S19hV0c5aXR2X04zR296dXZ3UlhsMVVLa1ZfYndpY1psekl0NlUzcGRzU0xtcEFqcnc0ZEtZLWRHRjBOUUlsQ1IxV0tMWDlkVWxQc2RrNzNicExGYjk5UnY4eVHSAW9BVV95cUxNRFdlVllzTV90NGJIckQwajNuUDZqbU5fZWVMU3lHS2tRbm5Cal9xNXo5M1pzc1BFaUdsajUwRTJBcklZVWNrMVYwRUp2NlZ4eUs0WEJyeWljTk1GR045YXdlc0pwLTU3aU9iMTZZQjQ?oc=5",
-          "publisher": "머니투데이",
+          "id": "269e5fb099dd",
+          "title": "서울지하철 5호선 광나루역 양방향 운행 재개...선로 연기로 한때 중단",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ETDFDOFVpdXdyR0hXSE5wQXYybDJOQzVOaHo2dFV6UThsV0ZKY2hHajhaV1VLMktnTmVXaXJKbnNsSmd2d0Q2M0dEbDBzNWl2UDRsbDFLMFozeGs?oc=5",
+          "publisher": "경기일보",
           "relative_date": "2일 전",
-          "published_at": "2026-12-10 09:32",
-          "iso_date": "2026-12-10T09:32:57+09:00",
+          "published_at": "2026-12-10 09:29",
+          "iso_date": "2026-12-10T09:29:10+09:00",
           "image": ""
         },
         {
@@ -5532,6 +5590,26 @@
           "image": ""
         },
         {
+          "id": "79416f0de61d",
+          "title": "서울 지하철 5호선 운행 재개…광나루역 연기 발생 상황 종료",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5YZEJwNWJuczFEcm5aYUZ5bE9RbnlRX1BUUFIwaFpfdUx4UmVpZmJycFFZZ05Kal9IeDYyTTF2UG9sRExtaEd2aHBHWnBQUmxfcGNWaUJMY0pZMjhoZnJjNW13UUdwRFlQVS13?oc=5",
+          "publisher": "BBS",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 09:24",
+          "iso_date": "2026-12-10T09:24:45+09:00",
+          "image": ""
+        },
+        {
+          "id": "f30dad7f4e63",
+          "title": "서울 지하철 5호선 광나루역 연기 발생…군자역~강동역 양방향 운행 재개",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DdkVGME5oS2lvTkxrN3dPb25ZNks2cjdTWUUtNEs3YW5FRGcxWTI0VmhaakdMcU04WS1MdzlXSmNYcGJEVkZGVjRObjVPekVLOEVWd19QZkl0YUNuNW5MOWh1bnJ0R3QtWXlvZHBB?oc=5",
+          "publisher": "미디어인뉴스",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 09:22",
+          "iso_date": "2026-12-10T09:22:01+09:00",
+          "image": ""
+        },
+        {
           "id": "593cb1b6283e",
           "title": "5호선 지하철 광나루역 양방향 운행 재개…연기 진화",
           "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5fZWNuUTY3a0I4NDdkaHJOVFZzamd5NDRwVnhjWHIyUGJoc2I4S3RELVFNdkdteWxhY3YwcUpCR1FXWVJZellqV0JyeUhKczRod2dNWGM2bS1HVE1hWWV5U2lhYWlueHNWaVE?oc=5",
@@ -5539,6 +5617,16 @@
           "relative_date": "2일 전",
           "published_at": "2026-12-10 09:15",
           "iso_date": "2026-12-10T09:15:40+09:00",
+          "image": ""
+        },
+        {
+          "id": "f35ec0e80a53",
+          "title": "[상보] 출근길 서울 지하철 5호선 운행 중단…광나루역 선로서 연기 발생",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBQMzVic3ZNWDlDOTVHX01LeXFxeGRuamN0MEx2VUltWU5WWEZ3ejZ2WUxmQ0pKTzBteTBOZUJsT014cnQycFFfZHptdUZqYU5uZVJ6VVp1dzFkZ29SOUJydEdKRURfN3ZpUlp5Ng?oc=5",
+          "publisher": "뉴시안",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 09:11",
+          "iso_date": "2026-12-10T09:11:21+09:00",
           "image": ""
         },
         {
@@ -5559,16 +5647,6 @@
           "relative_date": "2일 전",
           "published_at": "2026-12-10 09:05",
           "iso_date": "2026-12-10T09:05:34+09:00",
-          "image": ""
-        },
-        {
-          "id": "e1f45609cf58",
-          "title": "출근길 서울 지하철 5호선 광나루역 선로 연기 발생…군자~강동 양방향 운행 중단",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAzdV9uenlxTF8wQ0hEWjNvMmhuVUg0VnhEa1I2VkVtb09Wakc2VzRKUEpCc3RBWDJoOGFJTDItcjBsS0xXNVNFWUN0dE9TMzBXNi1lS0FDOWhYUFdIOEFpajBkaFV5Z2FjM3ZCdUF3cU5pMndv0gF0QVVfeXFMUDN1X256eXFMXzBDSERaM28yaG5VSDRWeERrUjZWRW1vT1ZqRzZXNEpQSkJzdEFYMmg4YUlMMi1yMGxLTFc1U0VZQ3R0T1MzMFc2LWVLQUM5aFhQV0g4QWlqMGRoVXlnYWMzdkJ1QXdxTmkyd28?oc=5",
-          "publisher": "더페어",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-10 08:59",
-          "iso_date": "2026-12-10T08:59:35+09:00",
           "image": ""
         },
         {
@@ -5602,6 +5680,26 @@
           "image": ""
         },
         {
+          "id": "0e22d7ff5b21",
+          "title": "출근길 서울 지하철 5호선 광나루역 선로 연기 발생…군자~강동 양방향 운행 중단",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fLWJ2OEI3czFEajB1ZVBZUVJrV1YzQ0t1OGstbjdSZkxua0dRamh1aGVlSXZDZTVTekdDQ0ExOXRQemRTaVNSc2NSMkdlVHFTTU11aUpMSHp3S2QyQTJkTE9qMkNtdVViOU5BVG5LOTXSAXRBVV95cUxQM3Vfbnp5cUxfMENIRFozbzJoblVINFZ4RGtSNlZFbW9PVmpHNlc0SlBKQnN0QVgyaDhhSUwyLXIwbEtMVzVTRVlDdHRPUzMwVzYtZUtBQzloWFBXSDhBaWowZGhVeWdhYzN2QnVBd3FOaTJ3bw?oc=5",
+          "publisher": "더페어",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 08:52",
+          "iso_date": "2026-12-10T08:52:49+09:00",
+          "image": ""
+        },
+        {
+          "id": "45bfdd8e9674",
+          "title": "지하철 5호선 광나루역 선로 사고 발생…열차운행 지연",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBVaWZIMGE0SlV1Yi1VQnYxNmNkSjVyTUJLLUFQdzF2NC1qNW9YUlE2TUN2YU1LOHdLVkxyUmZrQkxCcUN4RTNtVTdUci1HMFdQRUNQVWQxZkEwVVU?oc=5",
+          "publisher": "경기일보",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 08:49",
+          "iso_date": "2026-12-10T08:49:25+09:00",
+          "image": ""
+        },
+        {
           "id": "3e6d823d675d",
           "title": "서울 지하철 5호선 광나루역 화재로 한때 열차 운행 정지",
           "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90MWZtQ1lpWWFxeHVKWHdVUVJSOXlyeS1lWlBQM0tRYmR5eWJYaVg2NTVMbmFZckl5cFoxQVNURk1jSWRlY0NZSDUxcmVWZE4yQ0xZ?oc=5",
@@ -5609,6 +5707,26 @@
           "relative_date": "2일 전",
           "published_at": "2026-12-10 08:47",
           "iso_date": "2026-12-10T08:47:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "28f1a77b86bc",
+          "title": "서울지하철 5호선 광나루역 선로 연기 발생…일부 구간 운행 중단",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNamFDWklsWUxjQ3lfaDdBdm5Fck5NT2NQOTJpbTV4TXpGMWRhczVNTHZEd2NVUkJFdUdMdFVLUVIxM2dYRlFzaURPdE83V25rb1lza3Jtd3NwbTNFeGVlVHZXdlFiU1hXZTUweHByamw4Um5UNTJ0VjdPaEc5Z0hjNFlhakhpUGxoZy1qZXpIa0pFSW1nQTB0cXZ5ZnRDY3g0cERLajhER1ZhWUR6RHhNbmwxai1DTWxOZ1NJNG5nbVprRmhjUWkzTWZRM3I2bGlGQnhFdTNQcGpHeHFiMkpzZGE1TnB0TGNZSHR0NTA3aUpXaWJDQzJIdEJNSXg4NS1xaGUzY3pZVWY1YlZ6Q01NYnpyZ0g3OWlk?oc=5",
+          "publisher": "데일리안",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 08:46",
+          "iso_date": "2026-12-10T08:46:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "8c9e2ad24a11",
+          "title": "서울 지하철 5호선 광나루역 선로 연기…군자~강동 운행중단",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EdFBJWG54eWpDbVg1NzBWeVVNcFZvNV8tWGlJck1EZmM2MTZqaDdtX19Ta055Y1R2OWtwZGx6VW1GSmtHZlFyUlVSZm9sT2k0bzVPNHlIblZzNmdCMzFHUkFSU1p0Nkpmb3lR?oc=5",
+          "publisher": "한국사회복지저널",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-10 08:43",
+          "iso_date": "2026-12-10T08:43:50+09:00",
           "image": ""
         },
         {
@@ -5728,6 +5846,22 @@
       "image": ""
     },
     {
+      "id": "406f149c5491",
+      "title": "‘묶음’ 진접2 A-5·8… 시공자 선정",
+      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9ES01zT09zQTN1R3JNVXdNQzQxQmgycFhKbFRvV0R0UVpzN0RoRjZIalNLX1FFVFJZbFl2dQ?oc=5",
+      "publisher": "남양주뉴스",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "진접2공공주택지구 A-5BL(1만6천633㎡)과A-8BL(1만8천636㎡)에각각통합, 분양전환 공공임대 주택이지어진다. 지구내가칭풍양역(신설예정,지하철4·9호선",
+      "iso_date": "2026-12-10T14:34:00+09:00",
+      "published_at": "2026-12-10 14:34",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
       "id": "11f6bd837a2b",
       "title": "강진~광주간 고속도로 '작천1터널 배수관' 부실 논란",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DeUw3ZnBNbmxabkMyVzN0T09zQWdoOW8wNnpWVEJQVmhFci1JREhsNzFkUVlvSEtFbXdEbXhQelV3NktOU0E3ZjY2OEZ5YU1Gc3JuaHN6djF1Nl9TQW04S1k3eWPSAWhBVV95cUxPRkhyMGlrc1NZeTQzcVpJZVhKUHBPV1dhVDZCMURqQV84WDFLNVVJSVM3SGJScG5sUnNZR2RHZXkxWENEOVk4eUJXWkdzZWxPS2k5c25uRHV3dUh1Y25iN0pMS19GQzJNcw?oc=5",
@@ -5788,13 +5922,13 @@
           "image": ""
         },
         {
-          "id": "55b64eb1fb37",
+          "id": "19887530107b",
           "title": "'5×5 고속철도망' 구축 추진…신규 고속열차 도입·이용 편의 ↑",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQTB6N19rSWhFWks2bHdNMUd6aDhpVlV5ZXozN0tGSS1ENnRzR2o1RjN3ZGg1RUpuMTF6S25tZ3htMkRjSGVZcEpXNlZ4eWl4anBESHlQaUliYnRCc2EtVTBSZHRzN2QtcG1TUGVwaGtneThkZzBPMER0OVpvODNONDZSZjNGRk5qRmdQSg?oc=5",
-          "publisher": "정책브리핑",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBILXBmb0xBNjhEZzc4MUdqRjhMNkdJSlZkNHRDR01vdVBQczI1N1VNM3U3TENsLWNydjZYU3ZJN09qbmJWY2ZjZXdUc29pUkpfdUlpdWJ4cG94bDZJdjNVLWs0S1lKcUxTbVo0OQ?oc=5",
+          "publisher": "대한민국 정책브리핑",
           "relative_date": "2일 전",
-          "published_at": "2026-12-09 18:25",
-          "iso_date": "2026-12-09T18:25:32+09:00",
+          "published_at": "2026-12-09 18:18",
+          "iso_date": "2026-12-09T18:18:45+09:00",
           "image": ""
         }
       ],
@@ -5827,22 +5961,6 @@
         }
       ],
       "latest_iso_date": "2026-12-10T14:06:44+09:00",
-      "image": ""
-    },
-    {
-      "id": "ac1dfbb144c4",
-      "title": "리스크제로, 한국석유공사 ‘KNOC 스마트 안전관리 통합시스템 2단계 구축 용역’ 수주",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2NVk5cmRGODZ0QTk1YkdpY1NjV09IbFFuUWFpMWhlZ3BtN1dTeDVLM182eU15RWU1clAwMDZBZll2M1hOUzZxSS1RRUl0dw?oc=5",
-      "publisher": "www.dt.co.kr",
-      "category_id": "smart_policy",
-      "category_name": "스마트건설·정책",
-      "badge_color": "indigo",
-      "snippet": "AI 사고예측·예방 스마트안전관리 솔루션 전문기업 ㈜리스크제로(RiskZero, 대표 최영호)가 한국석유공사(KNOC)가 발주한 ‘KNOC 스마트 안전관리 통합시스템 2단계 구축 용역’을 수주했다고 10일 밝혔다. 리스크제로는 앞서 한국지역난방공사의 스마트안전관리 플랫",
-      "iso_date": "2026-12-10T13:35:33+09:00",
-      "published_at": "2026-12-10 13:35",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
       "image": ""
     },
     {
@@ -5888,22 +6006,6 @@
       "snippet": "인천녹색연합 등 인천지역 시민·환경단체들이 한남정맥의 녹지축 훼손을 우려하며 봉오~경명도로 건설계획 재검토를 촉구했다. 인천시는 ○○라는 입장이다. 이들 단체로",
       "iso_date": "2026-12-10T13:03:49+09:00",
       "published_at": "2026-12-10 13:03",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "9f10661cfee2",
-      "title": "서울 지하철 2호선 신림역 환기실서 불…인명 피해 없어",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tV1kwZUwzZXFPbnB0Q2plRjgwZ2V1Q0tQYkdyZ09HcnhDS1R5WmRnRHpKTS1FLWhXZHFCMlROWHRPOExPdGNBS0FwQVNrbVczdGdmdjlUTVE1M1dQdGFsSjdBeXRxQ2c?oc=5",
-      "publisher": "연합뉴스TV",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "서울 지하철 2호선 신림역에서 불이 나, 한때 일부 구간 보행이 통제됐습니다. 소방당국과 서울교통공사에 따르면 오늘(10일) 오전 10시 32분쯤 신림역 내부 환기실에서 불이 났습니다. 소방은 화재 약 40분 만인 오전 11시 10분쯤 불을 완전히 껐습니다. 불로 인한",
-      "iso_date": "2026-12-10T12:53:00+09:00",
-      "published_at": "2026-12-10 12:53",
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
@@ -6000,6 +6102,22 @@
       "snippet": "[데일리로그 = 김수란 기자] 인천항만공사가 선박자동식별장치(AIS)와 인공지능(AI)을 활용한 항만 운영 개선 사례로 항만물류산업 혁신대회에서 2개 상을 받았다.인천항만공사(사장 박인서, IPA)는 최근 부산 해양수산부 별관에서 열린 ‘올해 항만물류산업 혁신대회’에서 최우수상과 장려상을 수상했다고 10일 밝혔다.항만물류",
       "iso_date": "2026-12-10T11:56:54+09:00",
       "published_at": "2026-12-10 11:56",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "a14c9c8b5b28",
+      "title": "최원용 평택시장 \"평택, 수도권 남부 철도 핵심 거점으로 키우겠다\" |",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5QXdTeXhOVDVkVTdTaUJvTHRGd2N0RmJZNFBYNEwyUnhFd09uWHA3VUxRTG1pSTJMVzRCUnQwNXBuNTJIc25VaTFyN2NZdllFU3JDTV9jbjJmdXN0Yk4zUGEzeVBZR0JqZUZtRV9UOA?oc=5",
+      "publisher": "뉴스로드",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "최원용 평택시장 \"평택, 수도권 남부 철도 핵심 거점으로 키우겠다\" |. 도로·교량·철도 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
+      "iso_date": "2026-12-10T11:40:53+09:00",
+      "published_at": "2026-12-10 11:40",
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
@@ -6146,14 +6264,14 @@
       "image": ""
     },
     {
-      "id": "c48875bf5c42",
+      "id": "1b912ac2b403",
       "title": "광나루역 선로에서 연기 발생... 지하철 운행 1시간가량 중단됐다 재개",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1CV2lEc2hXQW9lZWhmX2F4d2R3M0JpTWFXRTZLSV9oWi1rX2FyOHhPQWQwd2FHVldHdDNpWnJ2YWJSck0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94RldXMEhfNUdMX21HX29Fc1lBR2NDSmJTSVRfVzBnS3NUcVNIcFI2RHJhR0R2WUs1RWJxUTRScW5DaWFDVGJwNFJGTy1jY1RI?oc=5",
       "publisher": "인디포커스",
       "category_id": "road_rail",
       "category_name": "도로·교량·철도",
       "badge_color": "emerald",
-      "snippet": "사진은 이날 오전 소방차가 출동한 광나루 역 출입구 모습. 2026.12.10 [연합뉴스 독자 제공] 서울교통공사(이하, ‘공사’라 함)는 10일 오전 8시 7분경 서",
+      "snippet": "서울교통공사(이하, ‘공사’라 함)는 10일 오전 8시 7분경 서울 지하철 5호선 광나루역~천호역 하선 선로에서 연기가 발생해 지하철 운행이 1시간가량 중단됐다 재개됐다.    오전 8시 7분경 상황을 인지한 역 직원은 즉시 현장에 출동해 연기를 진압했으며, 출동한 소방이 선로에 들어가 현장 확인을 했다. 이로 인해 한때",
       "iso_date": "2026-12-10T10:46:00+09:00",
       "published_at": "2026-12-10 10:46",
       "relative_date": "2일 전",
@@ -6291,6 +6409,22 @@
         }
       ],
       "latest_iso_date": "2026-12-10T10:13:00+09:00",
+      "image": ""
+    },
+    {
+      "id": "6674ea5d78ee",
+      "title": "의정부시, 행정안전부 주관 ‘하천·계곡 정비지역 생활안전 편의시설 지원 공모사업’ 최종 선정",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LVTlzSkE0SGY3d3hVQ0Z4UHFiRG9seWZuQ1RYdGV5OVI3cVRkUkJWWmxXai1XdW9rLU11Q3VrV0dMenoxY0hMRWNfUkFNTXJiNFZYT0NFaEZUUGpXdjRjZER6M3U3U3hmdG1SenVUONIBckFVX3lxTFBkUkFKUTdmSmZwNzlkZGJkSFM3OGpEckU4TGFVT3o0elFrblVxNEJVdkNFOWg2OHNuX2hER2g0b0lfOFVVcUp3NmItVm9yRDMycXl3cmxxMDZyYlIxaGU2UWVmQUJ3SzdvNFk5MlpsVE5VUQ?oc=5",
+      "publisher": "경인종합일보",
+      "category_id": "water_port",
+      "category_name": "수자원·하천·항만",
+      "badge_color": "cyan",
+      "snippet": "[의정부= 임재신 기자]\r\n의정부시가 행정안전부가 주관한 ‘하천·계곡 정비지역 생활안전 편의시설 지원 공모사업’에 최종 선정돼 특별교부세 5억 원을 확보했다고 10일 밝혔다.\r\n이번 공모는 전국 기초지방자치단체 중 하천·계곡 내 불법 상업시설(상행위) 정비 실적을 보유한 지자체를 대상으로 마련됐다. 정비가 끝난 지역에 대",
+      "iso_date": "2026-12-10T10:04:15+09:00",
+      "published_at": "2026-12-10 10:04",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
       "image": ""
     },
     {
@@ -6434,9 +6568,9 @@
       "image": ""
     },
     {
-      "id": "ee9aa8639151",
+      "id": "1622d6c0bbca",
       "title": "은평구·고양시, 서북권 공동 현안 푼다…교통·하천 협력 시동",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vWGt1eVdKNDV3c2J6SkFaUlVLYnZ6aXdTNWpwWGtXZk54QUtQTWhXVVMzQ3NZR3FGZDlZbkZFcGhGWUR6TGpMd1NBb2otSWdXc2VrNXhfSQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5PSnBKRjViNlZqb1ZsZW9LUG9VcVZRWFVENEtMZXFmUGJnMEl4VWhQVnhWY1dMT3ZGb1FXSzFGUWRlSkZwLWJJbFZadWRldUFuNW5JbXFB?oc=5",
       "publisher": "헤럴드경제",
       "category_id": "water_port",
       "category_name": "수자원·하천·항만",
@@ -6520,16 +6654,6 @@
           "published_at": "2026-12-09 22:14",
           "iso_date": "2026-12-09T22:14:44+09:00",
           "image": ""
-        },
-        {
-          "id": "e5943db472bf",
-          "title": "이상일 용인시장, 국토부 장관에 \"경강선 연장, 5차 철도망 '신규사업'으로 반영해 달라\"",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuUms4OVZ6cHZQQUhxa1lCS1ZROHhjenpsSnV4bnZGcGR5N0JtX0FfTFhKUDRmaks4RFZ3TGgxbWRlaTZTUXdBYlhBQmJKNG1mRi11NkZ5SFl3V0U?oc=5",
-          "publisher": "비전21뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 17:10",
-          "iso_date": "2026-12-09T17:10:05+09:00",
-          "image": ""
         }
       ],
       "latest_iso_date": "2026-12-10T06:22:26+09:00",
@@ -6598,6 +6722,16 @@
       "is_opinion": false,
       "related_articles": [
         {
+          "id": "d54ba02ba019",
+          "title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5",
+          "publisher": "한국경제",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-09 23:59",
+          "iso_date": "2026-12-09T23:59:54+09:00",
+          "image": ""
+        },
+        {
           "id": "3306af7d9e40",
           "title": "철도노조 파업 시 지하철 1·3·4호선 운행 영향…KTX·새마을호도 감축",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TMjZaOTJZdjYzQXRVLUJoZkp2UEx5WUFVT3Z3eUNsMHdfNGNvbXJFdFBWWkNjb2lBSjgzR1FzT2JvREw3clc0TlRMV19zaEZ1bUtWazk0aERVZ9IBWEFVX3lxTE5PWDRnLVNZRFdoU3NTY1pEUGJoc0JwNWVydVcwWGNnNkt1bllSaUVQUWxYS3BCVEVERUo4TzZjT1BLbzdKZkNTUUhpVl9LNm1CczFaR3FreW0?oc=5",
@@ -6605,46 +6739,6 @@
           "relative_date": "2일 전",
           "published_at": "2026-12-09 19:51",
           "iso_date": "2026-12-09T19:51:20+09:00",
-          "image": ""
-        },
-        {
-          "id": "59d467de7e4a",
-          "title": "철도노조 총파업 예고 D-1…국토부, 비상수송대책본부 가동",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVTlBNkRSRFBVcVlFZ0ZCTnhXOTVDV0RxUXBGWXFYaXZHVU9xYUtCZlZrZEdOV0t0ME1YdEF6QTdEZGNWNWwyaXZtRHRFczh5QlFrSGh2WmM0bnYz?oc=5",
-          "publisher": "뉴스핌",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 18:54",
-          "iso_date": "2026-12-09T18:54:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "f1ff84d68d25",
-          "title": "철도노조 총파업 예고…국토부, 비상대책본부 가동",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lZFZ6Vi1naU5GYThOdlcyRlpBcTdDb1lJaW9xVUFIVEF1S1h0dGFMRVlfc3dPM1ZZR3hvbUxpVjR4RzFxOV9jNFZOTG1xYnptV3dicmxYbGFRX2o2dUFCaUdseE1nR0hWVXdGd2RFQdIBc0FVX3lxTE1QUzFwNDhweFBGeGVrUVdTNDNxcEd1eXdQTFdIWW1neERJT2pwUlZOX3dJSVVDU3AwWFpaTWs5MndDWXhxSzNvRVRCZmlJV0Z6cmNZQW1iVTBoWjBvUDMyaU05SmJ2ekV6TnVqa3RkdTlmOG8?oc=5",
-          "publisher": "뉴스웍스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 17:49",
-          "iso_date": "2026-12-09T17:49:18+09:00",
-          "image": ""
-        },
-        {
-          "id": "d6bbd9562b48",
-          "title": "[D-1] 철도노조 10일 총파업 기로…KTX 77.1%·수도권전철 75.4% 운행",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQY19mLWhHNUxNc0JNSkJwTnVIRlQ5a2NsSUpQU1hXOGx0a0c5Ri1ZRzI0TTNKaUFBWmZDdVdmdFJBQjhPMGprbnFnN3VpMURLa01ZZnZJTEdxZ0p3T3NWWUR2WQ?oc=5",
-          "publisher": "에너지경제신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 17:34",
-          "iso_date": "2026-12-09T17:34:22+09:00",
-          "image": ""
-        },
-        {
-          "id": "6250427ab4a4",
-          "title": "철도노조 10일 파업 예고…수도권전철 75%·KTX 77% 운행",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PeE9tRHBBX3Q1YVFXQkIycjBfcmlvbElaZWdjdXBZalcyTUU4YkNYcllrQ19xcHNjQmdXZ0QzX3lzX0ZrX1VDQWgtamU1anQzX1HSAVNBVV95cUxNN05TS1IxMlB1ZDBEVDhUOEFFZFo1cUlZcWNOVXFxQ2p0c3RVUndzeWpwUFYyTjB5WHpkbkpNeUFLVTU1WlpjS01ZZzJWc20tNUQtTQ?oc=5",
-          "publisher": "서울경제",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 17:08",
-          "iso_date": "2026-12-09T17:08:50+09:00",
           "image": ""
         }
       ],
@@ -6694,22 +6788,6 @@
       "snippet": "울산항만공사(UPA·사장직무대행 정우용)는 9일 울산시사회복지협의회와 함께 가정 밖 청소년 및 보호 취약 아동의 따뜻한 겨울나기를 위한 ‘가정 밖 위기 청소년·아동 대상 혹한기 대비 나눔사업’ 물품 전달식을 열었다. 울산항만공사는 울산지역 청소년쉼터와 아동공동생활가정 등 12개 기관에서 추천한 가정 밖 청소년·보호 취약",
       "iso_date": "2026-12-10T00:00:02+09:00",
       "published_at": "2026-12-10 00:00",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "d54ba02ba019",
-      "title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5",
-      "publisher": "한국경제",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행', SR 통합 후 첫 파업 피해 KTX&middot;SRT&middot;전철 평소대로 안전인력&middot;승진&middot;숙소 쟁점 합의",
-      "iso_date": "2026-12-09T23:59:54+09:00",
-      "published_at": "2026-12-09 23:59",
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
@@ -7026,6 +7104,22 @@
       "image": ""
     },
     {
+      "id": "59d467de7e4a",
+      "title": "철도노조 총파업 예고 D-1…국토부, 비상수송대책본부 가동",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pVTlBNkRSRFBVcVlFZ0ZCTnhXOTVDV0RxUXBGWXFYaXZHVU9xYUtCZlZrZEdOV0t0ME1YdEF6QTdEZGNWNWwyaXZtRHRFczh5QlFrSGh2WmM0bnYz?oc=5",
+      "publisher": "뉴스핌",
+      "category_id": "smart_policy",
+      "category_name": "스마트건설·정책",
+      "badge_color": "indigo",
+      "snippet": "[서울=뉴스핌] 정영희 기자 = 정부가 전국철도노동조합(철도노조)의 총파업 예고에 따라 비상수송체계를 가동한다. KTX 주요 노선과 출퇴근 시간대 광역전철의 수송력을 우선 확보하고 지하철 추가 운행과 버스 집중 배차 등 대체 교통수단을 마련한다.서울역 승강장",
+      "iso_date": "2026-12-09T18:54:00+09:00",
+      "published_at": "2026-12-09 18:54",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
       "id": "f45de420d7bc",
       "title": "인천교통공사 임금협상 타결..철도파업 예고속 시민 우려 덜어",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MYVQ4ejhXRzVYNFZOLUVkdmQ2UUc1SUpHZjVkTHdkd3JfQWp6a01pbXlfUUhvNmRIbTJGWnVtT0FzMWZZa2pGc0FUSTlhOXNCMEZLZnBsRTQ2aGMtRlZWd2xaTkNnVWhx?oc=5",
@@ -7052,6 +7146,22 @@
       "snippet": "화순 동복댐 증축 주변지역 인구 증가에 위장전입 논란. 수자원·하천·항만 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요.",
       "iso_date": "2026-12-09T18:53:07+09:00",
       "published_at": "2026-12-09 18:53",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "60e1485cdcd6",
+      "title": "용인시, 경강선 연장 '신규사업' 전환 촉구…JTX 추진 근거 강조",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1WTmN5SUtPR3l5MFl2TThwaUZXT1p5VUhJU1ZpeFZXaDQtVVVwSGpSQU4zdFVvRkVWaEUyQWlYSTJCcF9ZZThhV1pnbUt5c0VkX3FfZ29SWFVBWGJTT1QyVnI3dlpObmhzdFg5UHR1UHg?oc=5",
+      "publisher": "한국철도일보",
+      "category_id": "smart_policy",
+      "category_name": "스마트건설·정책",
+      "badge_color": "indigo",
+      "snippet": "[한국철도일보 박지현 기자] 이상일 용인특례시장은 오늘(9일) 홍지선 국토교통부 장관에게 보낸 서한을 통해 경강선 연장을 제5차 국가철도망 구축계획의 신규사업으로 선정해 달라고 건의했다.경강선 연장은 지난 4일 공개된 제5차 국가철도망 구축계획 공청회안에서 추가검토사업으로 분류됐다.용",
+      "iso_date": "2026-12-09T18:42:51+09:00",
+      "published_at": "2026-12-09 18:42",
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
@@ -7144,16 +7254,6 @@
           "published_at": "2026-12-09 18:06",
           "iso_date": "2026-12-09T18:06:17+09:00",
           "image": ""
-        },
-        {
-          "id": "336bc624b80b",
-          "title": "허영 의원, 기후부 장관과 화천댐 용수 수익 지역 환원 논의",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAwLWNuZ3ZfbVhncm53TWR6d1U1c1VJc3ZUM0YyODhJZkNLTTl0VEo0TXVKY1VzeW1vSEFzdE82dktfV2hxdlpaam10MnpyNjRxWGc?oc=5",
-          "publisher": "매일경제 마켓",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 17:44",
-          "iso_date": "2026-12-09T17:44:59+09:00",
-          "image": ""
         }
       ],
       "latest_iso_date": "2026-12-09T18:11:03+09:00",
@@ -7176,125 +7276,17 @@
       "image": ""
     },
     {
-      "id": "7417fb9182bf",
-      "title": "‘철도 파업 D-1’ 서울시 비상수송대책 가동…지하철 1·3·4호선 증차·버스 출퇴근 집중 배차",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sc0hJVWN0V0V6TF8yWmFIWnJhNUZjUFhQamM2VGxCTHdMWGF2eE9nRC1KZk1kXzYxcVdjTktIUEpSZ1dGMjVabGJPYkhGTzJiVnVUeA?oc=5",
-      "publisher": "JTBC",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "전국철도노동조합 총파업이 내일 예고된 가운데 서울시가 비상수송대책을 시행합니다.  철도 노사는 오늘(9일) 임금·단체협약을 놓고 막판 교섭을 벌...",
-      "iso_date": "2026-12-09T17:53:00+09:00",
-      "published_at": "2026-12-09 17:53",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "b6ac94575def",
-          "title": "철도파업 대비 나선 李정부…지하철 증편·버스 집중 배차",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sWTBnMUZsLWpYeXZWSEZiRU1TWGRrTGhRdzZwc3owSmtkbWxtUEJEd0djQU1TNXRtVmZDVmQ5WW1jOHFIRFY0bTRPeVJvZ2JSSFBwR0s2R1BxQdIBVEFVX3lxTFBaaEQ1OFJzMC1BdlRpdVJBdk1DZ19HN3RmcXZsOUxWTTJzc1JaLWtJLTJ3aXlLUjk1VFJrRzI0ajNHcTc3QUpfNUt2Q1R3LU05bWx1MA?oc=5",
-          "publisher": "더팩트",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-09 17:42",
-          "iso_date": "2026-12-09T17:42:36+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-09T17:53:00+09:00",
-      "image": ""
-    },
-    {
-      "id": "3136f53149b8",
-      "title": "안산시 ‘GTX-F·KTX 인천공항 연장’ 등 국가철도망 반영…사통팔달 청신호",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE81aGlqYmg1Z0lHMEZ2bHluTHo3NGg4Z0JrVm1WYllYZnRWSTNrbXhkcGpBbkE2Mzd0QmtUWHJ3TktYNUNvR1hJQ01ncmk2Vmd4X1QyTkZxbzc1VnFWdVpmd25tY1R5bjJyLXVR0gFUQVVfeXFMTmNRdEhSQmlfRE1TZXRmZ2ZqYTNPY2RIX0txcnRMVzN4bXZZVVgtdkFuMGFJWlcxUUI1Y2huTi1EVk1uTjhaZm9YT2lGTTBrc29HXzVV?oc=5",
-      "publisher": "세계일보",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "경기 안산시가 건의한 4개 철도 노선이 ‘제5차 국가철도망 구축계획(2026~2035)’안에 모두 이름을 올리며 수도권 서남부 교통 허브 도약에 청신호가 켜졌다. 9일 안산시에 따르면 국토교통부가 최근 공청회에서 공개한 이번 계획안에는 수도권 외곽을 순환하는 수도권광역급행철도(GTX)-F 노선과 기존 초지역 정차 노선을",
-      "iso_date": "2026-12-09T17:47:46+09:00",
-      "published_at": "2026-12-09 17:47",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "c593afd8bba3",
-      "title": "GTX-C노선 천안 연장 국가철도망 계획 반영 무산과 천안 민주당 정치인들의 이해할 수 없는 반응",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZLXNHdTNBa0xGLXEtakRzX3BfcGRIakNYVUpQR0YyOFhUQ0hMUWFiQkpVZDEwRDlreFZsRWhiRC1WSnp4el8zZ2xJRlhXMWxtZEsyZzhkWGxXQUtJYmlkRlAtdFY1ajg?oc=5",
-      "publisher": "엠뉴스",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "정부는 최근 ‘제5차 국가철도망 구축 계획(2026~2035년)’ 안(5년마다 수립하는 10년 단위 계획)을 발표했습니다.충남 서부권의 오랜 숙원이었던 중부권 동",
-      "iso_date": "2026-12-09T17:45:02+09:00",
-      "published_at": "2026-12-09 17:45",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "7f35c6b2eee9",
+      "id": "1151b32c37cf",
       "title": "고려대 공사장서 트럭 넘어져…40대 인부 경상",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVE9xQXhFaDBoWFRqaTFlajl0OHZFMDl6bURKa2VUb3YzYXpYR19rU3BvUm9QUHVNVmM2WGt6YlM4d3hramhQUXBGY2c5bmIxdi1HWWZSMjJMZGfSAWBBVV95cUxOTkFzMkotODFqMkd1NlJlNENGNmptRlV1cl9aeWw3REN1NzNTSExPc3J5MW9aMTFtVDBuRDAtTzhrN3pPU1NHMkNEeW43ajdQb3MtLTFxQWp3Z0NBaEU4d2c?oc=5",
+      "link": "https://www.yna.co.kr/view/AKR20261209162500004?input=1195m",
       "publisher": "연합뉴스",
       "category_id": "tunnel_geo",
       "category_name": "터널·지반·안전",
       "badge_color": "amber",
-      "snippet": "(서울=연합뉴스) 이민영 기자 = 9일 낮 12시 49분께 서울 성북구 고려대 인문관 공사장에서 15톤 트럭이 넘어져 인부가 다치는 사고가 발생...",
-      "iso_date": "2026-12-09T17:27:04+09:00",
+      "snippet": "고려대 관계자는 \"실어 온 모래를 바닥에 내리기 위해 기울이는 과정에서 차가 균형을 잃고 넘어진 것으로 보인다\"며 \"싱크홀도 아니고 그 외 안전 문제도 없다고 판단해 공사는 지속해 진행 중\"이라고 말했다. 경찰은...",
+      "iso_date": "2026-12-09T17:27:00+09:00",
       "published_at": "2026-12-09 17:27",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "b1018f80f401",
-      "title": "국토부·코레일, 철도 파업 대비 비상수송체제 돌입",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DclZVUW5uWEVNR1FieGstU0ZYcnhpOVUxRnlDVWthdERhSDFQdGsyZVN4VkotNzJMaFRLanBlTVVxcE1scVpBQmVCOGtRUmZmcmNRNWFNWDRrcFB5VDBhYl9XSXFnSzBzX1BUQdIBcEFVX3lxTE9uWHQ4V0Q4Tm9ZQm1IU2FMbTZiUldfTllBQkQtRzBCdFF1YllMbjR5MTFpNTI0TTZrNnNWUEZQMWxacUJqREpCMmtWR2tCSC1YVWN6ekFsSHVZQUotX2x0ZllIVXI5dzFYQXh1T2dRSTc?oc=5",
-      "publisher": "전기신문",
-      "category_id": "smart_policy",
-      "category_name": "스마트건설·정책",
-      "badge_color": "indigo",
-      "snippet": "국토교통부와 한국철도공사(코레일)가 전국철도노동조합의 10일 총파업 예고에 대비해 비상수송체제에 돌입한 가운데, 철도 노사가 임금·단체협약 교섭에서 핵심 쟁점을 좁히지 못했다.국토부는 9일 방현하 철도국장 주재로 관계기관 합동 비상수송대책 점검회의를 열고 파업 대비 상황과 기관 간 협조사항을 점검했다고 밝혔다. 회의에는",
-      "iso_date": "2026-12-09T17:20:28+09:00",
-      "published_at": "2026-12-09 17:20",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "6ac475ca3ea3",
-      "title": "조달청, 건설사업관리·안전진단 원가계산 작성도구 3종 공개",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNTjloZU9KUW1NTFpXXzlDbzE3UEFzU3VHYjdES2d2UGt1YjRPYVVQbVRMd0hvTXIwRnptTGlIZVJUMnA4RXVULTAxaUlad1ZpcVJBWTV5R1NpSWExdFNEV2pnM0FNNDNM0gFsQVVfeXFMTmJZYm56TDJreGw5anlWZ3RtTlQtcmdGd0hndVBGeHFuYlRxVl9zU1BjbFVwM3RBTFhpamh1aVY1cEtBVGpQSlViMmdlcFRPZTNZcnRraVRYVVhUbzhVb1hsa1dkYlN3eGhPeGdh?oc=5",
-      "publisher": "대한전문건설신문",
-      "category_id": "general",
-      "category_name": "토목 종합",
-      "badge_color": "blue",
-      "snippet": "조달청이 건설사업관리와 안전진단 용역의 원가계산을 지원하는 작성도구 3종을 공개했다. 관련 기준에 따라 용역비를 자동으로 계산하고 입력 누락과 기준 충족 여부를 점검해 수요기관의 발주 업무 부담과 오류를 줄이기 위한 것이다.조달청은 건설사업관리(건축·토목)와 안전진단 원가계산 작성도구",
-      "iso_date": "2026-12-09T17:17:27+09:00",
-      "published_at": "2026-12-09 17:17",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "abb853d87a32",
-      "title": "국토부, 비상수송대책 점검…철도노조 파업계획 철회 촉구",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5EOTgyN2NVdjRoMmE4NlpaQUJQMmM5YTMwWUpBbzRPRFF2NWtWOEpSSk1kVDlsX3MtYm1oTjlYSlJ1U3Z6RGo1Z1hNWnZTM0x6a29tTVNPNF9tOG91QmhWNnhlOVZUSEpOTldabmlMUDFYUVRXYmNKd9IBeEFVX3lxTE5EOTgyN2NVdjRoMmE4NlpaQUJQMmM5YTMwWUpBbzRPRFF2NWtWOEpSSk1kVDlsX3MtYm1oTjlYSlJ1U3Z6RGo1Z1hNWnZTM0x6a29tTVNPNF9tOG91QmhWNnhlOVZUSEpOTldabmlMUDFYUVRXYmNKdw?oc=5",
-      "publisher": "뉴시스",
-      "category_id": "smart_policy",
-      "category_name": "스마트건설·정책",
-      "badge_color": "indigo",
-      "snippet": "[서울=뉴시스] 변해정 기자 = 국토교통부가 전국철도노동조합 총파업을 하루 앞둔 9일 노조의 파업 계획 철회를 촉구하며 비상수송 대책 점검에 나섰다",
-      "iso_date": "2026-12-09T17:07:52+09:00",
-      "published_at": "2026-12-09 17:07",
-      "relative_date": "2일 전",
+      "relative_date": "3일 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -7438,7 +7430,7 @@
       "snippet": "신기술협회는 8일 국가철도공단에서 2026국가철도공단 건설교통신기술 전시회가 개최됐다고 밝혔다. 전시회는 국가철도공단이 주최하고 협회, 국토교통과학기술진흥원, 신기술진흥연구원이 주관하며 국토교통부가...",
       "iso_date": "2026-12-08T17:08:00+09:00",
       "published_at": "2026-12-08 17:08",
-      "relative_date": "3일 전",
+      "relative_date": "4일 전",
       "is_opinion": false,
       "related_articles": [
         {
