@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14 13:01:54",
-  "last_updated_display": "12월 14일 13:01",
-  "total_count": 30,
-  "featured_count": 30,
+  "last_updated": "2026-12-14 14:02:20",
+  "last_updated_display": "12월 14일 14:02",
+  "total_count": 29,
+  "featured_count": 29,
   "categories": [
     "ALL",
     "토목",
@@ -921,35 +921,6 @@
       "dday_info": {
         "text": "D-41",
         "days": 41,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "contestkorea-202612120001",
-      "source_name": "콘테스트코리아",
-      "title": "첫선 by 실속플러스 제1회 AI 부업 박람회",
-      "organizer": "첫선 by 실속플러스",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "start_date": "2026-12-12",
-      "period": "2026.12.12 ~ 01.31 마감",
-      "deadline_date": "2027-01-31",
-      "deadline_time": "23:59",
-      "fields": [],
-      "description": "첫선 by 실속플러스 주최",
-      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612120001",
-      "image": "",
-      "is_active": true,
-      "source": "contestkorea_it",
-      "track": "it",
-      "dday_info": {
-        "text": "D-48",
-        "days": 48,
         "is_urgent": false,
         "is_closed": false
       }
