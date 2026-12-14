@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-14 23:02:06",
-  "last_updated_display": "12월 14일 23:02",
-  "total_count": 34,
-  "featured_count": 34,
+  "last_updated": "2026-12-15 00:01:54",
+  "last_updated_display": "12월 15일 00:01",
+  "total_count": 30,
+  "featured_count": 30,
   "categories": [
     "ALL",
     "토목",
@@ -10,138 +10,6 @@
     "컴퓨터공학"
   ],
   "contests": [
-    {
-      "id": "wevity-112299",
-      "source": "wevity",
-      "source_name": "위비티",
-      "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
-      "organizer": "국토교통부",
-      "category": "토목",
-      "badge_color": "emerald",
-      "prize": "",
-      "target": "제한없음",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.16 ~ 12.14 마감",
-      "deadline_date": "2026-12-14",
-      "deadline_time": "23:59",
-      "fields": [
-        "과학/공학"
-      ],
-      "description": "국토교통부 주최 · 분야: 과학/공학",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&ix=112299",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-16",
-      "prize_total": "1천만원이하",
-      "prize_first": "300만원",
-      "homepage": "https://smartcity-ai.kr/",
-      "track": "civil",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "devevent-6436832318",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "2027 서울대 ANCHOR 소형 자율드론 미션 챌린지",
-      "organizer": "서울대학교 ANCHOR 사업단",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.30 ~ 12.14 마감",
-      "start_date": "2026-11-30",
-      "deadline_date": "2026-12-14",
-      "deadline_time": "23:59",
-      "fields": [
-        "오프라인(서울 관악구)",
-        "대회",
-        "AI"
-      ],
-      "description": "서울대학교 ANCHOR 사업단 주최 · 오프라인(서울 관악구), 무료, 대회, AI",
-      "link": "https://forms.gle/vw5qxDLS2HKqjioB6",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112665",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "FLIP 48 충주 48시간 지역 문제해결 해커톤 참가자 모집",
-      "organizer": "국립한국교통대학교 앵커사업단",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "일반인, 대학생",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.03 ~ 12.14 마감",
-      "deadline_date": "2026-12-14",
-      "deadline_time": "23:59",
-      "fields": [
-        "기획/아이디어"
-      ],
-      "description": "국립한국교통대학교 앵커사업단 주최 · 분야: 기획/아이디어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112665",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-03",
-      "prize_total": "1천만원이하",
-      "prize_first": "200만원",
-      "homepage": "https://newkidsinvest.kr/program/flip48-chungju-2026",
-      "track": "it",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "contestkorea-202612010009",
-      "source_name": "콘테스트코리아",
-      "title": "제1회 선봄 AI 박람회",
-      "organizer": "선봄(SEONBOM)",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "start_date": "2026-12-01",
-      "period": "2026.12.01 ~ 12.14 마감",
-      "deadline_date": "2026-12-14",
-      "deadline_time": "23:59",
-      "fields": [],
-      "description": "선봄(SEONBOM) 주최",
-      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612010009",
-      "image": "",
-      "is_active": true,
-      "source": "contestkorea_it",
-      "track": "it",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "wevity-112711",
       "source": "wevity_it",
@@ -171,8 +39,8 @@
       "homepage": "https://docs.google.com/forms/d/e/1FAIpQLSdH0WiNblrJTTlQ6GK6glqW05YFxTqYnTFaM-sfSsZLmRnSrw/viewform",
       "track": "it",
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -200,8 +68,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -233,8 +101,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -266,8 +134,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -295,8 +163,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -328,8 +196,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -363,8 +231,8 @@
       "homepage": "https://www.konicof.or.kr/neti/html/sub05/0501.html?mode=V&no=41af0915179ff71c4d865dab55e8821f&GotoPage=1&category=",
       "track": "it",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -398,8 +266,8 @@
       "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
       "track": "it",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -433,8 +301,8 @@
       "homepage": "https://bageljam-campus.bagelcode.ai/snu-2027",
       "track": "it",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -467,8 +335,8 @@
       "homepage": "https://game.saaskr.com/awards",
       "track": "it",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -501,8 +369,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -534,8 +402,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -563,8 +431,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -593,8 +461,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       }
@@ -625,8 +493,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       }
@@ -660,8 +528,8 @@
       "homepage": "https://dream-challenge.baze.cloud/",
       "track": "it",
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       }
@@ -698,8 +566,8 @@
       "homepage": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
       "result_date": "2027-01-11",
       "dday_info": {
-        "text": "D-19",
-        "days": 19,
+        "text": "D-18",
+        "days": 18,
         "is_urgent": false,
         "is_closed": false
       }
@@ -727,8 +595,8 @@
       "source": "contestkorea_it",
       "track": "it",
       "dday_info": {
-        "text": "D-19",
-        "days": 19,
+        "text": "D-18",
+        "days": 18,
         "is_urgent": false,
         "is_closed": false
       }
@@ -760,8 +628,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-21",
-        "days": 21,
+        "text": "D-20",
+        "days": 20,
         "is_urgent": false,
         "is_closed": false
       }
@@ -793,8 +661,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-21",
-        "days": 21,
+        "text": "D-20",
+        "days": 20,
         "is_urgent": false,
         "is_closed": false
       }
@@ -823,8 +691,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-23",
-        "days": 23,
+        "text": "D-22",
+        "days": 22,
         "is_urgent": false,
         "is_closed": false
       }
@@ -856,8 +724,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-24",
-        "days": 24,
+        "text": "D-23",
+        "days": 23,
         "is_urgent": false,
         "is_closed": false
       }
@@ -889,8 +757,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-24",
-        "days": 24,
+        "text": "D-23",
+        "days": 23,
         "is_urgent": false,
         "is_closed": false
       }
@@ -923,8 +791,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-27",
-        "days": 27,
+        "text": "D-26",
+        "days": 26,
         "is_urgent": false,
         "is_closed": false
       }
@@ -952,8 +820,8 @@
       "source": "contestkorea_it",
       "track": "it",
       "dday_info": {
-        "text": "D-27",
-        "days": 27,
+        "text": "D-26",
+        "days": 26,
         "is_urgent": false,
         "is_closed": false
       }
@@ -986,8 +854,8 @@
       "homepage": "https://www.lh.or.kr",
       "track": "civil",
       "dday_info": {
-        "text": "D-39",
-        "days": 39,
+        "text": "D-38",
+        "days": 38,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1020,8 +888,8 @@
       "homepage": "https://kitpa.org/notice/89",
       "track": "it",
       "dday_info": {
-        "text": "D-41",
-        "days": 41,
+        "text": "D-40",
+        "days": 40,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1053,8 +921,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-46",
-        "days": 46,
+        "text": "D-45",
+        "days": 45,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1086,8 +954,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-48",
-        "days": 48,
+        "text": "D-47",
+        "days": 47,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1143,8 +1011,8 @@
       "is_active": true,
       "track": "civil",
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       },
