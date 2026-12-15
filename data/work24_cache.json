@@ -1,4 +1,64 @@
 {
+  "189148": {
+    "fp": "2027년 상반기 신입사원 채용|20261214|20261227|정규직전환형|기간제|기타|https://recruit.ehyundai.com/recruit-info/announcement/view.nhd?hireId=2026700&regCoCd=HDDWKU",
+    "fetched_at": "2026-12-15T04:02:12.515107+00:00",
+    "job": null
+  },
+  "189147": {
+    "fp": "2026년 제4차 신규직원 채용 공고|20261218|20261228|정규직|정규직전환형|기간제|기타|https://www.koagi.or.kr/www/user/bbs/BD_selectBbs.do?q_bbsSn=1009&q_clsfNo=&q_bbsDocNo=20261211143007517&q_searchKeyTy=&q_searchVal=&q_currPage=1&q_sortName=&q_sortOrder=&q_rowPerPage=10",
+    "fetched_at": "2026-12-15T04:02:12.515107+00:00",
+    "job": {
+      "id": "w24-189147",
+      "source": "고용24 공채속보",
+      "company": "한국수목원정원관리원",
+      "company_type": "공공기관",
+      "category_id": "public",
+      "category_name": "공기업·공공기관",
+      "title": "2026년 제4차 신규직원 채용 공고",
+      "fields": [
+        "[일반정규직] 3급 AI·디지털 外"
+      ],
+      "career": "신입·경력",
+      "is_intern": false,
+      "intern_type": "채용형",
+      "location": "세종",
+      "period": "2026.12.18 ~ 2026.12.28",
+      "deadline_date": "2026-12-28",
+      "tags": [
+        "정규직",
+        "정규직전환형",
+        "기간제",
+        "공공기관"
+      ],
+      "link": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbs.do?q_bbsSn=1009&q_clsfNo=&q_bbsDocNo=20261211143007517&q_searchKeyTy=&q_searchVal=&q_currPage=1&q_sortName=&q_sortOrder=&q_rowPerPage=10",
+      "summary": "[일반정규직] - 3급 · AI·디지털 - 4급 · 시설관리(전기, 기계, 통신) / 전시기획(학예) - 5급가 · 기록물관리 / AI·디지털 / 일반행정 / 일반행정(보훈, 장애인) / 고객지원 / 고객지원(보훈, 장애인) / 시설관리(전기, 가스, 기계, 건축, 환경, 토목, 산업안전) / 보건 / 교육기획·운영 / 교육기획·운영(장애인) / 전시원·정원관리 / 전시원·정원관리(장애인) / 호랑이 사육 / 산림생물 자원연구(보전·복원) - 5급나(고졸제한) · 고객지원 / 교육기획·운영 / 전시원·정원관리 [공무직(무기계약직)] - 일반행정 / 일반행정(비서) / 운전원 / 시설관리(건축전기) / 시설관리(건축·전기)(장애인) / 안전관리(보훈) / 전시기획 ※ 모집분야별 상세 내용은 채용 홈페이지 및 ",
+      "steps": [
+        "1차(서류)전형",
+        "2차(필기)전형",
+        "최종 면접전형"
+      ]
+    }
+  },
+  "189134": {
+    "fp": "[계약직] 안전교육센터 (S+) 사내 전문 강사 담당자 모집|20261209|20261222|기간제|기타|https://hyundai-wia.recruiter.co.kr/career/jobs/136895",
+    "fetched_at": "2026-12-15T04:02:12.515107+00:00",
+    "job": null
+  },
+  "189133": {
+    "fp": "[글로벌부문] 보은사업장 전문직(생산) 계약직 채용|20261208|20261220|기간제|기타|https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20282",
+    "fetched_at": "2026-12-15T04:02:12.515107+00:00",
+    "job": null
+  },
+  "189132": {
+    "fp": "2027년 상반기 대졸 신입사원 채용 (외주관리)|20261211|20261220|정규직|https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20285",
+    "fetched_at": "2026-12-15T04:02:12.515107+00:00",
+    "job": null
+  },
+  "189131": {
+    "fp": "포항공장 기술연구소 신입사원 모집|20261210|20261227|정규직|https://hyundaiweld.saramin.co.kr/apply_site/recruit/list",
+    "fetched_at": "2026-12-15T04:02:12.515107+00:00",
+    "job": null
+  },
   "188972": {
     "fp": "2027년 1차 기간제근로자(사업지원, 육아휴직 대체) 직원 채용 공고|20261210|20261227|기간제|기타|https://www.tpf.or.kr/tpf/contents/recruitment.do?&schM=view&page=1&viewCount=10&id=7264&schBdcode=&schGroupCode=#none",
     "fetched_at": "2026-12-14T05:02:22.331552+00:00",
@@ -861,7 +921,7 @@
   },
   "187552": {
     "fp": "2026년 제3차 신규직원(정규직) 채용공고|20261130|20261215|정규직|https://kwwa.recruiter.co.kr/career/jobs/135317",
-    "fetched_at": "2026-12-15T03:02:15.235172+00:00",
+    "fetched_at": "2026-12-15T04:02:12.515107+00:00",
     "job": {
       "id": "w24-187552",
       "source": "고용24 공채속보",
@@ -976,7 +1036,7 @@
   },
   "186140": {
     "fp": "국내 현장 토목(공사/공무), 토목(품질) 경력직 채용|20261116|20261215|정규직|기타|https://sgc.careerlink.kr/jobs/RC20261116039339",
-    "fetched_at": "2026-12-15T03:02:15.235172+00:00",
+    "fetched_at": "2026-12-15T04:02:12.515107+00:00",
     "job": {
       "id": "w24-186140",
       "source": "고용24 공채속보",

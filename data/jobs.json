@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-15 12:02",
-  "last_updated_display": "2026년 12월 15일 12:02",
+  "last_updated": "2026-12-15 13:02",
+  "last_updated_display": "2026년 12월 15일 13:02",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 17,
+  "total_count": 18,
   "failed_sources": [],
   "categories": [
     {
@@ -501,6 +501,37 @@
       "steps": [
         "서류전형",
         "면접전형"
+      ]
+    },
+    {
+      "id": "w24-189147",
+      "source": "고용24 공채속보",
+      "company": "한국수목원정원관리원",
+      "company_type": "공공기관",
+      "category_id": "public",
+      "category_name": "공기업·공공기관",
+      "title": "2026년 제4차 신규직원 채용 공고",
+      "fields": [
+        "[일반정규직] 3급 AI·디지털 外"
+      ],
+      "career": "신입·경력",
+      "is_intern": false,
+      "intern_type": "채용형",
+      "location": "세종",
+      "period": "2026.12.18 ~ 2026.12.28",
+      "deadline_date": "2026-12-28",
+      "tags": [
+        "정규직",
+        "정규직전환형",
+        "기간제",
+        "공공기관"
+      ],
+      "link": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbs.do?q_bbsSn=1009&q_clsfNo=&q_bbsDocNo=20261211143007517&q_searchKeyTy=&q_searchVal=&q_currPage=1&q_sortName=&q_sortOrder=&q_rowPerPage=10",
+      "summary": "[일반정규직] - 3급 · AI·디지털 - 4급 · 시설관리(전기, 기계, 통신) / 전시기획(학예) - 5급가 · 기록물관리 / AI·디지털 / 일반행정 / 일반행정(보훈, 장애인) / 고객지원 / 고객지원(보훈, 장애인) / 시설관리(전기, 가스, 기계, 건축, 환경, 토목, 산업안전) / 보건 / 교육기획·운영 / 교육기획·운영(장애인) / 전시원·정원관리 / 전시원·정원관리(장애인) / 호랑이 사육 / 산림생물 자원연구(보전·복원) - 5급나(고졸제한) · 고객지원 / 교육기획·운영 / 전시원·정원관리 [공무직(무기계약직)] - 일반행정 / 일반행정(비서) / 운전원 / 시설관리(건축전기) / 시설관리(건축·전기)(장애인) / 안전관리(보훈) / 전시기획 ※ 모집분야별 상세 내용은 채용 홈페이지 및 ",
+      "steps": [
+        "1차(서류)전형",
+        "2차(필기)전형",
+        "최종 면접전형"
       ]
     },
     {
