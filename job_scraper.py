@@ -32,6 +32,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 
 import career_sites
+import fail_alert
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
@@ -481,11 +482,13 @@ def collect_source(name, key_name, collector):
     api_key = load_api_key(key_name) if key_name else None
     if key_name and not api_key:
         print(f"  [!] {key_name}가 없어 {name} 이전 수집 결과를 유지합니다.")
+        fail_alert.report(name, f"{key_name} 없음")
     else:
         try:
             return collector(api_key), False
         except Exception as e:
             print(f"  [!] {name} 수집 실패, 이전 수집 결과를 유지합니다: {e}")
+            fail_alert.report(name, e)
     return load_previous_jobs(name), True
 
 

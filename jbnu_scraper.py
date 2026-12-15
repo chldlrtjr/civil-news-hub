@@ -13,6 +13,7 @@ import sys
 import json
 import urllib.request
 from datetime import datetime, timezone, timedelta
+import fail_alert
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "data")
@@ -522,4 +523,5 @@ if __name__ == "__main__":
         scrape_jbnu_albas()
     except AlbaFetchError as e:
         print(f"❌ [JBNU Alba] {e}")
+        fail_alert.report("전북대 알바", e)
         sys.exit(1)  # cron_scrape.sh가 카카오톡 실패 알림 발송

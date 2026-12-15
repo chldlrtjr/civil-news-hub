@@ -12,6 +12,7 @@ from collections import Counter
 from dotenv import load_dotenv
 import requests
 from bs4 import BeautifulSoup
+import fail_alert
 import safe_http
 
 # 구글 뉴스 링크 → 원문 URL 디코더. 의존성(selectolax 등) 문제로 import가 깨져도
@@ -527,6 +528,7 @@ def scrape_civil_news():
     failed_sources = [name for name, (ok, fail) in request_stats.items() if ok == 0 and fail > 0]
     for name in failed_sources:
         print(f"❌ [{name}] 검색어 {request_stats[name][1]}개 요청이 모두 실패했습니다")
+        fail_alert.report(name, "검색 요청이 모두 실패했습니다")
 
     # 기사가 하나도 없으면 기존 news.json을 덮어쓰지 않음 (빈 피드 배포 방지)
     if not all_articles:
@@ -1170,5 +1172,6 @@ if __name__ == "__main__":
         result = scrape_civil_news()
     except NewsFetchError as e:
         print(f"❌ {e}")
+        fail_alert.report("뉴스 전체", e)
         sys.exit(1)
     sys.exit(1 if result["failed_sources"] else 0)

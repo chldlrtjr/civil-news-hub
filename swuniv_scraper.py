@@ -21,6 +21,7 @@ import time
 import urllib.parse
 from datetime import datetime, timezone, timedelta
 from bs4 import BeautifulSoup
+import fail_alert
 import safe_http
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -587,4 +588,5 @@ if __name__ == "__main__":
         save_swuniv_programs()
     except SwunivFetchError as e:
         print(f"[-] {e}")
+        fail_alert.report("전북대 SW사업단", e)
         sys.exit(1)  # cron_scrape.sh가 카카오톡 실패 알림 발송

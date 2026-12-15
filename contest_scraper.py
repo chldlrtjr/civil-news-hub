@@ -27,6 +27,7 @@ from bs4 import BeautifulSoup
 import contest_notice_parser
 import contest_validator
 import contestkorea_contest_scraper
+import fail_alert
 import it_contest_scraper
 import jbnu_contest_scraper
 import wevity_contest_scraper
@@ -195,6 +196,7 @@ def collect_raw_contests() -> tuple:
         except Exception as e:
             print(f"❌ [{name}] 수집 실패: {e} → 이전 데이터 유지")
             failed.append(name)
+            fail_alert.report(name, e)
             if previous is None:
                 previous = load_previous_contests()
             items = [dict(c) for c in previous if source_of(c) == key]

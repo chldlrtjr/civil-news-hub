@@ -17,16 +17,22 @@ echo "[$(date '+%Y-%m-%d %H:%M:%S %Z')] 🚀 Civil News Hub 자동 크롤링 시
 echo "=================================================================" >> "$LOG_FILE"
 
 # 단계별 실행: 한 수집기가 실패해도 나머지 단계는 계속 진행 (실패한 수집기의 JSON은 원자적 저장이라 이전 데이터 유지)
-FAILED_STEPS=()
+# 실패는 CNH_FAIL_FILE 에 모아요: 수집기가 수집원별로 적고(fail_alert.report), 못 적고 죽은 단계는 여기서 적어요
+CNH_FAIL_FILE="$(mktemp)"
+export CNH_FAIL_FILE
+trap 'rm -f "$CNH_FAIL_FILE"' EXIT
 run_step() {
-  local label="$1" script="$2"
+  local label="$1" script="$2" code=0 before
+  before="$(wc -l < "$CNH_FAIL_FILE")"
   echo "$label ($script)..." >> "$LOG_FILE"
   # 15분 한도: 응답을 아주 느리게 흘리는 사이트에 걸려도 다음 회차·아침 다이제스트를 막지 않게 (보통 전체 2~3분)
-  if ! timeout -k 30s 15m nice -n 10 "$SCRIPT_DIR/venv/bin/python3" "$script" >> "$LOG_FILE" 2>&1; then
-    echo "  ❌ $script 실패" >> "$LOG_FILE"
-    FAILED_STEPS+=("$script")
-    return 1
+  timeout -k 30s 15m nice -n 10 "$SCRIPT_DIR/venv/bin/python3" "$script" >> "$LOG_FILE" 2>&1 || code=$?
+  [ "$code" -eq 0 ] && return 0
+  echo "  ❌ $script 실패" >> "$LOG_FILE"
+  if [ "$code" -ge 124 ] || [ "$(wc -l < "$CNH_FAIL_FILE")" -eq "$before" ]; then
+    printf '%s\t%s\t종료 코드 %s\n' "$script" "$script" "$code" >> "$CNH_FAIL_FILE"
   fi
+  return 1
 }
 
 run_step "[1/8] 뉴스 수집 중" scraper.py || true
@@ -68,34 +74,19 @@ else
 
   if [ "$PUSH_OK" -eq 0 ]; then
     echo "  ❌ push 3회 연속 실패 — 다음 크롤링 시 재시도됩니다." >> "$LOG_FILE"
-    FAILED_STEPS+=("git push")
+    printf 'git push\tgit push\t3회 연속 실패\n' >> "$CNH_FAIL_FILE"
     DATA_OK=0
   else
     echo "  ✅ GitHub push 성공 → Vercel 자동 배포" >> "$LOG_FILE"
   fi
 fi
 
-# 실패 알림: 같은 실패 목록이 2회 연속일 때만 카카오톡 1번 (학교 사이트 새벽 점검 같은 1회성 장애는 안 알림),
-# 알림 보낸 실패가 풀리면 복구 1번. 판정 규칙은 fail_alert.py
+# 실패·복구 알림: 수집원별로 세고, 접속 장애는 오래 이어질 때만 카카오톡으로 알려요. 판정 규칙은 fail_alert.py
 FAIL_STATE_FILE="$SCRIPT_DIR/.cron_fail_state"
-CURRENT_FAILS="${FAILED_STEPS[*]}"
-PREV_FAILS="$(tail -n 1 "$FAIL_STATE_FILE" 2>/dev/null || true)"  # 마지막으로 알린 실패 목록
-ALERT_KIND="$("$SCRIPT_DIR/venv/bin/python3" fail_alert.py check "$FAIL_STATE_FILE" "$CURRENT_FAILS" 2>> "$LOG_FILE")"
-if [ -n "$ALERT_KIND" ]; then
-  if [ "$ALERT_KIND" = "fail" ]; then
-    ALERT="⚠️ [Civil News Hub] 자동 수집 실패 ($(date '+%m-%d %H:%M'))
-
-실패 단계: ${CURRENT_FAILS} (2회 연속)
-
-서버 로그: ~/workspace/cron_scrape.log
-다른 단계는 계속 실행되며, 원인이 바뀌거나 복구되면 다시 알려드려요."
-  else
-    ALERT="✅ [Civil News Hub] 자동 수집 복구 ($(date '+%m-%d %H:%M'))
-
-이전 실패(${PREV_FAILS})가 해결되어 모든 단계가 정상 동작합니다."
-  fi
+ALERT="$("$SCRIPT_DIR/venv/bin/python3" fail_alert.py check "$FAIL_STATE_FILE" "$CNH_FAIL_FILE" 2>> "$LOG_FILE")"
+if [ -n "$ALERT" ]; then
   if "$SCRIPT_DIR/venv/bin/python3" kakao_notifier.py --message "$ALERT" >> "$LOG_FILE" 2>&1; then
-    "$SCRIPT_DIR/venv/bin/python3" fail_alert.py sent "$FAIL_STATE_FILE" "$CURRENT_FAILS"  # 발송 성공 시에만 기록 → 실패하면 다음 회차에 재시도
+    "$SCRIPT_DIR/venv/bin/python3" fail_alert.py sent "$FAIL_STATE_FILE"  # 발송 성공 시에만 기록 → 실패하면 다음 회차에 재시도
   fi
 fi
 
