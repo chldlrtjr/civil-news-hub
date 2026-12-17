@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18 02:02:12",
-  "last_updated_display": "12월 18일 02:02",
-  "total_count": 26,
-  "featured_count": 26,
+  "last_updated": "2026-12-18 03:01:30",
+  "last_updated_display": "12월 18일 03:01",
+  "total_count": 29,
+  "featured_count": 29,
   "categories": [
     "ALL",
     "토목",
@@ -72,6 +72,35 @@
       "dday_info": {
         "text": "D-1",
         "days": 1,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-220997",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "수상팀에게 듣는 '창의적 종합설계 경진대회' 성공 전략 워크숍 - 참가학생 모집 안내(~12.20.일 까지 온라인 접수)",
+      "organizer": "공학교육혁신센터",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.11 ~ 12.20 (23:59 마감)",
+      "deadline_date": "2026-12-20",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "공학교육혁신연구정보센터에서는 아래와 같이 수상팀에게 듣는 '창의적 종합설계 경진대회' 성공 전략 워크숍 신청자를 아래와 같이 모집하오니 공과대학 학생들의 많은 신청 바랍니다. 1. 추진 목적 - 2026 창의적 종합설계 경진대회 수상팀이 아이디어 발굴부터 설계 및 제작, 본선 발표까지의 실제 경험을 공유하여, (*'창의적 종합설계 경진대회'는 공과대학 학생…",
+      "link": "https://www.jbnu.ac.kr/web/Board/220997/detailView.do",
+      "image": "",
+      "is_active": true,
+      "track": "campus",
+      "dday_info": {
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -345,6 +374,36 @@
       }
     },
     {
+      "id": "campus-220380",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "2026학년도 J-ABLE 활용 학습 수기 공모전 운영 안내",
+      "organizer": "교육혁신본부 교육혁신부",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "최우수상 1명(30만원), 우수상 3명(20만원), 장려상 6명(15만원), 입상 10명(10만원)",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.27 ~ 12.31 (23:59 마감)",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "result_date": "2027-01-15",
+      "result_label": "",
+      "description": "전북대학교 글로컬대학 30 교육혁신본부 2026학년도 J-ABLE 활용 학습 수기 공모전 * JBNU AI Based Learning & Evaluation 지금부터 J-ABLE로 공부해요! 공모 내용 J-ABLE 프로그램 참여 계기 및 참여 과정 AI 맞춤형 보완 학습을 활용한 학습 과정 및 방법 프로그램 참여 전·후 학습 태도 및 성취도 변화 등 참여 …",
+      "link": "https://www.jbnu.ac.kr/web/Board/220380/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=5VWGtgZFlrU8GU01RXC+Y8Ps8Ynycjtvg/STGzsnrDabogArox7F3zTHPRWuKQj7",
+      "is_active": true,
+      "deadline_source": "poster",
+      "track": "campus",
+      "dday_info": {
+        "text": "D-13",
+        "days": 13,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-4e28da74e8",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -569,6 +628,36 @@
       "dday_info": {
         "text": "D-17",
         "days": 17,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-219961",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "2026학년도 AI Agent 활용 문제해결 경진대회 운영 안내",
+      "organizer": "교육혁신본부 교육혁신부",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "총 상금 510만원! 최우수상 60만원, 우수상 40만원, 장 려 상 30만원, 입 상 15만원",
+      "target": "학부 재학생(팀별 2인 이상)",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.17 ~ 01.06 (23:59 마감)",
+      "deadline_date": "2027-01-06",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "교육혁신본부 전북대학교 글컬대학 30 AI Agent 활용 문제해결 경진대회 AI Agent를 처음 접해보는 학생도 참여 가능! 일상의 문제를 AI Agent로 해결하라! AI Agent를 활용한 나만의 창의적인 문제해결 아이디어를 펼쳐보세요! AI Agent 특강 11. 25.(수) 14:00-16:00 AI 이해 및 프롬프트 엔지니어링 11. 30.(월…",
+      "link": "https://www.jbnu.ac.kr/web/Board/219961/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=eNEzIkfZi/JrSOIPfxBjmUtTLO4P6oW8h3H4e/ViXgXUJ+/5j/Y8gExVae5WJIBC",
+      "is_active": true,
+      "deadline_source": "poster",
+      "track": "campus",
+      "dday_info": {
+        "text": "D-19",
+        "days": 19,
         "is_urgent": false,
         "is_closed": false
       }
