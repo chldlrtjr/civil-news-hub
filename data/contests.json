@@ -1,13 +1,14 @@
 {
-  "last_updated": "2026-12-19 08:02:01",
-  "last_updated_display": "12월 19일 08:02",
-  "total_count": 35,
-  "featured_count": 35,
+  "last_updated": "2026-12-19 08:49:14",
+  "last_updated_display": "12월 19일 08:49",
+  "total_count": 71,
+  "featured_count": 71,
   "categories": [
     "ALL",
     "토목",
     "전북대",
-    "컴퓨터공학"
+    "컴퓨터공학",
+    "아이디어·AI"
   ],
   "contests": [
     {
@@ -278,6 +279,95 @@
       }
     },
     {
+      "id": "wevity-112685",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "더마드라이 AI디어 영상 광고 공모전",
+      "organizer": "(주)트루석세스헬스앤메디컬",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.20 마감",
+      "deadline_date": "2026-12-20",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "(주)트루석세스헬스앤메디컬 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112685",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-1",
+        "days": 1,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112629",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "[YBM] 수능 영어 부스터 AI영상 공모전",
+      "organizer": "YBM]",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.20 마감",
+      "deadline_date": "2026-12-20",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "YBM] 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112629",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-1",
+        "days": 1,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "contestkorea-202612070016",
+      "source_name": "콘테스트코리아",
+      "title": "2027 K-IBC 대학생 국제 창업 경진대회",
+      "organizer": "국제지도자연합",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "start_date": "2026-12-07",
+      "period": "2026.12.07 ~ 12.20 마감",
+      "deadline_date": "2026-12-20",
+      "deadline_time": "23:59",
+      "fields": [],
+      "description": "국제지도자연합 주최",
+      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612070016",
+      "image": "",
+      "is_active": true,
+      "source": "contestkorea_idea",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-1",
+        "days": 1,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-b83e86b871",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -379,6 +469,191 @@
       }
     },
     {
+      "id": "wevity-112925",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "양동시장 브랜드슬로건 공모전",
+      "organizer": "(재)광주광역시경제진흥상생일자리재단",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.21 마감",
+      "deadline_date": "2026-12-21",
+      "deadline_time": "23:59",
+      "fields": [
+        "네이밍/슬로건"
+      ],
+      "description": "(재)광주광역시경제진흥상생일자리재단 주최 · 분야: 네이밍/슬로건",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&ix=112925",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-2",
+        "days": 2,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112766",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "커뮤니버시티 AI 공모전 (우리 삶 속의 열린 대학, AI로 보고 듣고 디자인 하다)",
+      "organizer": "전남대학교 앵커사업단",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.22 마감",
+      "deadline_date": "2026-12-22",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "전남대학교 앵커사업단 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112766",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112295",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "[부산과학기술대학교·KNN] 2026 부산 미래 직업·평생교육 AI 영상 공모전",
+      "organizer": "부산과학기술대학교",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.23 마감",
+      "deadline_date": "2026-12-23",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "부산과학기술대학교 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112295",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-4",
+        "days": 4,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-110817",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "제6회 플라이하이 AI 패션 디자인 고교 콘테스트",
+      "organizer": "라사라패션교육개발",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.23 마감",
+      "deadline_date": "2026-12-23",
+      "deadline_time": "23:59",
+      "fields": [
+        "디자인/캐릭터/웹툰"
+      ],
+      "description": "라사라패션교육개발 주최 · 분야: 디자인/캐릭터/웹툰",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&ix=110817",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-4",
+        "days": 4,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112490",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "1004섬 분재정원 새 이름 공모전",
+      "organizer": "신안군",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.23 마감",
+      "deadline_date": "2026-12-23",
+      "deadline_time": "23:59",
+      "fields": [
+        "네이밍/슬로건"
+      ],
+      "description": "신안군 주최 · 분야: 네이밍/슬로건",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&ix=112490",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-4",
+        "days": 4,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112445",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "제 3회 스마트그리드 아이디어 공모전",
+      "organizer": "한국스마트그리드협회",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "청소년, 기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.16 ~ 12.24 마감",
+      "deadline_date": "2026-12-24",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "한국스마트그리드협회 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112445",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-11-16",
+      "prize_total": "1천만원이하",
+      "prize_first": "50만원",
+      "homepage": "https://www.ksga.org/web/Board/7914/detailView.do",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-5",
+        "days": 5,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "campus-219676",
       "source": "campus",
       "source_name": "학생공지",
@@ -400,6 +675,36 @@
       "image": "https://www.jbnu.ac.kr/common/file.do?file=RwA8nBAUwGeborDiMgYrwRbA73cf1/UORVTHL6+zfC1qEteHBIHaWPr8G0LNzEBZ",
       "is_active": true,
       "track": "campus",
+      "dday_info": {
+        "text": "D-8",
+        "days": 8,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112927",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회",
+      "organizer": "JST공유대학(전북대학교)",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.27 마감",
+      "deadline_date": "2026-12-27",
+      "deadline_time": "23:59",
+      "fields": [
+        "취업/창업"
+      ],
+      "description": "JST공유대학(전북대학교) 주최 · 분야: 취업/창업",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=88&gbn=view&ix=112927",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
       "dday_info": {
         "text": "D-8",
         "days": 8,
@@ -432,6 +737,174 @@
       "dday_info": {
         "text": "D-9",
         "days": 9,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-111222",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "NEXMUSE AI Music Video Contest 2027",
+      "organizer": "주식회사 에이아이아트",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.28 마감",
+      "deadline_date": "2026-12-28",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "주식회사 에이아이아트 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=111222",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-9",
+        "days": 9,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112682",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
+      "organizer": "한국벤처투자",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "제한없음",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.02 ~ 12.29 마감",
+      "deadline_date": "2026-12-29",
+      "deadline_time": "23:59",
+      "fields": [
+        "광고/마케팅",
+        "영상/UCC/사진",
+        "웹/모바일/IT",
+        "예체능/미술/음악",
+        "대외활동/서포터즈"
+      ],
+      "description": "한국벤처투자 주최 · 분야: 광고/마케팅, 영상/UCC/사진, 웹/모바일/IT, 예체능/미술/음악, 대외활동/서포터즈",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=2&gbn=view&ix=112682",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-02",
+      "prize_total": "1천만원이하",
+      "prize_first": "100만원",
+      "homepage": "https://www.kvic.or.kr/notice/kvic-notice/other-notice?pageNo=1&searchType=all&searchWord=&id=5251",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-10",
+        "days": 10,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112729",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "코로나 피해 소상공인 특별채무조정 프로그램 명칭 공모전",
+      "organizer": "캠코(한국자산관리공사)",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.29 마감",
+      "deadline_date": "2026-12-29",
+      "deadline_time": "23:59",
+      "fields": [
+        "네이밍/슬로건"
+      ],
+      "description": "캠코(한국자산관리공사) 주최 · 분야: 네이밍/슬로건",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&ix=112729",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-10",
+        "days": 10,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112488",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
+      "organizer": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "대학생, 기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.18 ~ 12.30 마감",
+      "deadline_date": "2026-12-30",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트) 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112488",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-11-18",
+      "prize_total": "다양한 혜택",
+      "homepage": "https://www.eeas.europa.eu/delegations/south-korea/gongmo-2026-syuman-chaellinji-eu-han-pateuneosib-ganghwaleul-wihan-jeongchaeg-aidieo-gongmojeon_ko?s=179",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-11",
+        "days": 11,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112945",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "AI 영상 공모전 - 도보고 드라마 어워즈 2027 (총상금 3만 달러)",
+      "organizer": "Dobogo (Fana AI)",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "일반인, 대학생",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.04 ~ 12.30 마감",
+      "deadline_date": "2026-12-30",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "Dobogo (Fana AI) 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112945",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-04",
+      "prize_total": "5천만원~3천만원",
+      "prize_first": "15,000달러",
+      "homepage": "https://studio.dobogo.app/awards/ko/?utm_source=wevity&utm_medium=community&utm_campaign=awards_director_kr",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-11",
+        "days": 11,
         "is_urgent": false,
         "is_closed": false
       }
@@ -533,6 +1006,126 @@
       }
     },
     {
+      "id": "wevity-112817",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "아르콘의 AI디어 어워즈",
+      "organizer": "컴투스 <제우스: 오만의 신>",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.31 마감",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "컴투스 <제우스: 오만의 신> 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112817",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-12",
+        "days": 12,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112319",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2026 SCENE AI·실사 숏드라마 공모전 (내용 수정)",
+      "organizer": "씬(SCENE)",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.31 마감",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "씬(SCENE) 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112319",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-12",
+        "days": 12,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-111800",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+      "organizer": "중앙대학교",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.31 마감",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "fields": [
+        "웹/모바일/IT"
+      ],
+      "description": "중앙대학교 주최 · 분야: 웹/모바일/IT",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-12",
+        "days": 12,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112585",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "[인사혁신처] 우리가 쓰는 국민추천제 첫 문장 - 국민추천제 홍보 문구 공모",
+      "organizer": "인사혁신처",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2026.12.31 마감",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "fields": [
+        "네이밍/슬로건"
+      ],
+      "description": "인사혁신처 주최 · 분야: 네이밍/슬로건",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&ix=112585",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-12",
+        "days": 12,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-830244f698",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -578,7 +1171,7 @@
       "category": "컴퓨터공학",
       "badge_color": "blue",
       "prize": "",
-      "target": "",
+      "target": "대학생, 청소년, 기타",
       "status": "접수중",
       "status_color": "emerald",
       "start_date": "2026-12-02",
@@ -592,6 +1185,9 @@
       "is_active": true,
       "source": "contestkorea_it",
       "track": "it",
+      "prize_total": "1천만원이하",
+      "prize_first": "100만원",
+      "homepage": "https://www.zenprep.io/challenge",
       "dday_info": {
         "text": "D-14",
         "days": 14,
@@ -666,6 +1262,82 @@
       }
     },
     {
+      "id": "wevity-112589",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
+      "organizer": "뉴테이크",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "일반인, 대학생, 청소년, 기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.07 ~ 01.05 마감",
+      "deadline_date": "2027-01-05",
+      "deadline_time": "23:59",
+      "fields": [
+        "광고/마케팅",
+        "논문/리포트",
+        "웹/모바일/IT",
+        "게임/소프트웨어",
+        "예체능/미술/음악",
+        "대외활동/서포터즈"
+      ],
+      "description": "뉴테이크 주최 · 분야: 광고/마케팅, 논문/리포트, 웹/모바일/IT, 게임/소프트웨어, 예체능/미술/음악, 대외활동/서포터즈",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=2&gbn=view&ix=112589",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-07",
+      "prize_total": "5,024만 원 상당",
+      "prize_first": "현금 1,000만 원과 뉴테이크 크레딧 1,000만 원 상당",
+      "homepage": "https://aikive.com/event/801d4e8cf26949ddba0ed968517f1e05",
+      "result_date": "2027-01-22",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-17",
+        "days": 17,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112293",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "제24회 KPR 대학생 PR 아이디어 공모전",
+      "organizer": "케이피알앤드어소시에이츠",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "대학생, 기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.09 ~ 01.05 마감",
+      "deadline_date": "2027-01-05",
+      "deadline_time": "23:59",
+      "fields": [
+        "광고/마케팅"
+      ],
+      "description": "케이피알앤드어소시에이츠 주최 · 분야: 광고/마케팅",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=2&gbn=view&ix=112293",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-11-09",
+      "prize_total": "3천만원~1천만원",
+      "prize_first": "500만원",
+      "homepage": "https://www.kpr.co.kr/praward/",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-17",
+        "days": 17,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "campus-219961",
       "source": "campus",
       "source_name": "교내공지",
@@ -721,6 +1393,36 @@
       "link": "https://aicommunitydays.ai/hackathon/south-korea",
       "image": "",
       "is_active": true,
+      "dday_info": {
+        "text": "D-18",
+        "days": 18,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-111713",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "[방송미디어통신위원회] 제12회 한국문화AI영상대전",
+      "organizer": "방송미디어통신위원회",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2027.01.06 마감",
+      "deadline_date": "2027-01-06",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "방송미디어통신위원회 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=111713",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
       "dday_info": {
         "text": "D-18",
         "days": 18,
@@ -787,6 +1489,41 @@
       "link": "https://aifactory.space/ko/competitions/9333",
       "image": "",
       "is_active": true,
+      "dday_info": {
+        "text": "D-19",
+        "days": 19,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112508",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "제1회 서울국제AI광고영상제 (SIADAFF)",
+      "organizer": "(주)케이미디어진흥원",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "일반인, 대학생, 청소년",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.10.10 ~ 01.07 마감",
+      "deadline_date": "2027-01-07",
+      "deadline_time": "23:59",
+      "fields": [
+        "광고/마케팅"
+      ],
+      "description": "(주)케이미디어진흥원 주최 · 분야: 광고/마케팅",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=2&gbn=view&ix=112508",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-10-10",
+      "prize_total": "1천만원이하",
+      "prize_first": "100만원",
+      "homepage": "https://www.siadaff.com/",
+      "track": "idea",
       "dday_info": {
         "text": "D-19",
         "days": 19,
@@ -891,6 +1628,137 @@
       }
     },
     {
+      "id": "wevity-112755",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+      "organizer": "착한전국꽃배달",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "제한없음",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.10 ~ 01.10 마감",
+      "deadline_date": "2027-01-10",
+      "deadline_time": "23:59",
+      "fields": [
+        "광고/마케팅"
+      ],
+      "description": "착한전국꽃배달 주최 · 분야: 광고/마케팅",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=2&gbn=view&ix=112755",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-10",
+      "prize_total": "1천만원이하",
+      "prize_first": "50만원",
+      "homepage": "https://event.45000.co.kr/",
+      "result_date": "2027-01-20",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-22",
+        "days": 22,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112881",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "제 1회 에임무비 AI 영화 공모전",
+      "organizer": "에임무비",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "일반인, 대학생, 기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.18 ~ 01.10 마감",
+      "deadline_date": "2027-01-10",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "에임무비 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112881",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-18",
+      "prize_total": "1천만원이하",
+      "prize_first": "300만원",
+      "homepage": "https://awards.aimmovie.com/",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-22",
+        "days": 22,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112723",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+      "organizer": "아도바",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2027.01.10 마감",
+      "deadline_date": "2027-01-10",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "아도바 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112723",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-22",
+        "days": 22,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112862",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+      "organizer": "청년장애인 창업공유대학(12개 대학)",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2027.01.10 마감",
+      "deadline_date": "2027-01-10",
+      "deadline_time": "23:59",
+      "fields": [
+        "취업/창업"
+      ],
+      "description": "청년장애인 창업공유대학(12개 대학) 주최 · 분야: 취업/창업",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=88&gbn=view&ix=112862",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-22",
+        "days": 22,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "campus-221207",
       "source": "campus",
       "source_name": "교내공지",
@@ -916,6 +1784,141 @@
       "dday_info": {
         "text": "D-25",
         "days": 25,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-110750",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "상주시 대표축제 대국민 아이디어 공모전",
+      "organizer": "상주시",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "일반인, 대학생, 기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.10.01 ~ 01.15 마감",
+      "deadline_date": "2027-01-15",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "상주시 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=110750",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-10-01",
+      "prize_total": "5천만원이상",
+      "prize_first": "3,000만원",
+      "homepage": "https://sangjufestival.com/",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-27",
+        "days": 27,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112913",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전",
+      "organizer": "부산앵커센터",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.09 ~ 01.15 마감",
+      "deadline_date": "2027-01-15",
+      "deadline_time": "23:59",
+      "fields": [
+        "광고/마케팅"
+      ],
+      "description": "부산앵커센터 주최 · 분야: 광고/마케팅",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=2&gbn=view&ix=112913",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-09",
+      "prize_total": "1천만원이하",
+      "prize_first": "200만원",
+      "homepage": "https://bs-anchor.re.kr/bbs/104010/1701?page=0&size=10&order=createdAt&sort=desc&cmtPage=0",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-27",
+        "days": 27,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112853",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "무신사 스튜디오 대학생 AI 브랜드 필름 공모전",
+      "organizer": "무신사스튜디오",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "대학생",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.14 ~ 01.15 마감",
+      "deadline_date": "2027-01-15",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "무신사스튜디오 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112853",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-14",
+      "prize_total": "1천만원이하",
+      "prize_first": "200만원",
+      "homepage": "https://buly.kr/615NGYP",
+      "result_date": "2027-01-29",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-27",
+        "days": 27,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "contestkorea-202611160035",
+      "source_name": "콘테스트코리아",
+      "title": "사랑의열매 배분사업 아이디어 공모전",
+      "organizer": "사회복지공동모금회",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "start_date": "2026-11-16",
+      "period": "2026.11.16 ~ 01.15 마감",
+      "deadline_date": "2027-01-15",
+      "deadline_time": "23:59",
+      "fields": [],
+      "description": "사회복지공동모금회 주최",
+      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202611160035",
+      "image": "",
+      "is_active": true,
+      "source": "contestkorea_idea",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-27",
+        "days": 27,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1088,6 +2091,36 @@
       }
     },
     {
+      "id": "wevity-112066",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2026–27 스토리리그 AI 영상 예고편 공모전",
+      "organizer": "TNJ INTERNATIONAL",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2027.01.30 마감",
+      "deadline_date": "2027-01-30",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "TNJ INTERNATIONAL 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112066",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-42",
+        "days": 42,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-58a431112d",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -1116,6 +2149,137 @@
       "dday_info": {
         "text": "D-43",
         "days": 43,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112978",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2026 남이섬 AI 영상 광고 숏폼 겨울 공모전",
+      "organizer": "(주)남이섬",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "일반인, 대학생, 청소년",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.18 ~ 01.31 마감",
+      "deadline_date": "2027-01-31",
+      "deadline_time": "23:59",
+      "fields": [
+        "광고/마케팅"
+      ],
+      "description": "(주)남이섬 주최 · 분야: 광고/마케팅",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=2&gbn=view&ix=112978",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-18",
+      "prize_total": "다양한 혜택",
+      "homepage": "https://www.namisum.com/36/?q=YToxOntzOjEyOiJrZXl3b3JkX3R5cGUiO3M6MzoiYWxsIjt9&bmode=view&idx=177082937&t=board",
+      "result_date": "2027-02-08",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-43",
+        "days": 43,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112905",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "아이스크림 중·고등학교 선생님 아이디어 공모전",
+      "organizer": "아이스크림미디어",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.16 ~ 02.05 마감",
+      "deadline_date": "2027-02-05",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "아이스크림미디어 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112905",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-16",
+      "prize_total": "1억",
+      "prize_first": "3,000만원",
+      "homepage": "https://i-screammedia-platform.github.io/competition/",
+      "result_date": "2027-02-19",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-48",
+        "days": 48,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112823",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "(18만원-돈의 설계자 시즌1)을 위한 캐릭터 및 네이밍 공모전 (참가비 있음)",
+      "organizer": "스페이스피플",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2027.02.25 마감",
+      "deadline_date": "2027-02-25",
+      "deadline_time": "23:59",
+      "fields": [
+        "네이밍/슬로건"
+      ],
+      "description": "스페이스피플 주최 · 분야: 네이밍/슬로건",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&ix=112823",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-68",
+        "days": 68,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112816",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2027년 제47회 진도신비의바닷길축제 AI 창작 노래 영상 공모전",
+      "organizer": "진도군",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "~ 2027.02.28 마감",
+      "deadline_date": "2027-02-28",
+      "deadline_time": "23:59",
+      "fields": [
+        "영상/UCC/사진"
+      ],
+      "description": "진도군 주최 · 분야: 영상/UCC/사진",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=10&gbn=view&ix=112816",
+      "image": "",
+      "is_active": true,
+      "track": "idea",
+      "dday_info": {
+        "text": "D-71",
+        "days": 71,
         "is_urgent": false,
         "is_closed": false
       }
