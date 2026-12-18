@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18 15:02:12",
-  "last_updated_display": "12월 18일 15:02",
+  "last_updated": "2026-12-18 16:01:49",
+  "last_updated_display": "12월 18일 16:01",
   "total_count": 34,
   "featured_count": 34,
   "categories": [
@@ -403,36 +403,6 @@
       "dday_info": {
         "text": "D-9",
         "days": 9,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "campus-220380",
-      "source": "campus",
-      "source_name": "교내공지",
-      "title": "2026학년도 J-ABLE 활용 학습 수기 공모전 운영 안내",
-      "organizer": "교육혁신본부 교육혁신부",
-      "category": "전북대",
-      "badge_color": "teal",
-      "prize": "최우수상 1명(30만원), 우수상 3명(20만원), 장려상 6명(15만원), 입상 10명(10만원)",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.27 ~ 12.31 (23:59 마감)",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "result_date": "2027-01-15",
-      "result_label": "",
-      "description": "전북대학교 글로컬대학 30 교육혁신본부 2026학년도 J-ABLE 활용 학습 수기 공모전 * JBNU AI Based Learning & Evaluation 지금부터 J-ABLE로 공부해요! 공모 내용 J-ABLE 프로그램 참여 계기 및 참여 과정 AI 맞춤형 보완 학습을 활용한 학습 과정 및 방법 프로그램 참여 전·후 학습 태도 및 성취도 변화 등 참여 …",
-      "link": "https://www.jbnu.ac.kr/web/Board/220380/detailView.do",
-      "image": "https://www.jbnu.ac.kr/common/file.do?file=5VWGtgZFlrU8GU01RXC+Y8Ps8Ynycjtvg/STGzsnrDabogArox7F3zTHPRWuKQj7",
-      "is_active": true,
-      "deadline_source": "poster",
-      "track": "campus",
-      "dday_info": {
-        "text": "D-13",
-        "days": 13,
         "is_urgent": false,
         "is_closed": false
       }
@@ -887,6 +857,36 @@
       "dday_info": {
         "text": "D-23",
         "days": 23,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-221207",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "[JJEC] 2026학년도 콘텐츠 우수 에세이 공모전 안내",
+      "organizer": "JJEC",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "우수상 6명·각 20만원 (공동교육혁신센터장 상장 및 상금)",
+      "target": "참여대학 콘텐츠 교과목 2과목 이상 수강자, 과목별 90% 이상 수강 필수",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.18 ~ 01.13 (23:59 마감)",
+      "deadline_date": "2027-01-13",
+      "deadline_time": "23:59",
+      "result_date": "2027-01-21",
+      "result_label": "",
+      "description": "국립대학육성사업 | JJEC 2026학년도 콘텐츠 우수 에세이 공모전 배움의 경험을 기록하고, 나의 성장을 공유하세요! 접수 마감 2027. 1. 13.(수)까지 공동교육혁신센터장 상장 및 상금 우수상 6명·각 20만원 참여 대상 참여대학 콘텐츠 교과목 2과목 이상 수강자 과목별 90% 이상 수강 필수 에세이 분량 • A4 2장 이상 • 굴림체 12pt, …",
+      "link": "https://www.jbnu.ac.kr/web/Board/221207/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=t4CXt1TAANF2e1xuldDrd2lhjz0bEXwi29jhCpPrl3iUOg0/dfIl7FZsqKVurKUH",
+      "is_active": true,
+      "deadline_source": "poster",
+      "track": "campus",
+      "dday_info": {
+        "text": "D-26",
+        "days": 26,
         "is_urgent": false,
         "is_closed": false
       }
