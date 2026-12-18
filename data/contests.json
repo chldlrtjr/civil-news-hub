@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18 10:02:29",
-  "last_updated_display": "12월 18일 10:02",
-  "total_count": 29,
-  "featured_count": 29,
+  "last_updated": "2026-12-18 11:01:43",
+  "last_updated_display": "12월 18일 11:01",
+  "total_count": 34,
+  "featured_count": 34,
   "categories": [
     "ALL",
     "토목",
@@ -273,6 +273,40 @@
       "dday_info": {
         "text": "D-2",
         "days": 2,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "devevent-b83e86b871",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "Europe-Asia Quantum Bridge Hackathon 2027",
+      "organizer": "Beerantum · QKorea · SDT Quantum · HY-IQQ",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.18 ~ 12.21 마감",
+      "start_date": "2026-12-18",
+      "deadline_date": "2026-12-21",
+      "deadline_time": "07:59",
+      "fields": [
+        "온라인",
+        "오프라인(서울 성동구)",
+        "대회",
+        "기술일반"
+      ],
+      "description": "Beerantum · QKorea · SDT Quantum · HY-IQQ 주최 · 온라인, 오프라인(서울 성동구), 무료, 대회, 기술일반",
+      "link": "https://bridge.eaq.events/",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-3",
+        "days": 3,
         "is_urgent": true,
         "is_closed": false
       }
@@ -663,6 +697,39 @@
       }
     },
     {
+      "id": "devevent-bd121f6080",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "AICD Global Hackathon 2027: App + Agent (한국 예선)",
+      "organizer": "AI Community Days (AICD)",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.01 ~ 01.06 마감",
+      "start_date": "2026-12-01",
+      "deadline_date": "2027-01-06",
+      "deadline_time": "07:59",
+      "fields": [
+        "온라인",
+        "대회",
+        "AI"
+      ],
+      "description": "AI Community Days (AICD) 주최 · 온라인, 무료, 대회, AI",
+      "link": "https://aicommunitydays.ai/hackathon/south-korea",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-19",
+        "days": 19,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-86bd739ba3",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -724,6 +791,39 @@
       "dday_info": {
         "text": "D-20",
         "days": 20,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "devevent-da9070ff68",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "DEEPX NPU Physical AI Challenge 2027 : Make It Real",
+      "organizer": "딥엑스 · 한국AI반도체팹리스산업협회 · 서울대학교 AI반도체대학원사업단",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.28 ~ 01.08 마감",
+      "start_date": "2026-12-28",
+      "deadline_date": "2027-01-08",
+      "deadline_time": "18:00",
+      "fields": [
+        "온라인",
+        "대회",
+        "AI"
+      ],
+      "description": "딥엑스 · 한국AI반도체팹리스산업협회 · 서울대학교 AI반도체대학원사업단 주최 · 온라인, 무료, 대회, AI",
+      "link": "https://challenge.deepx.ai/",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-21",
+        "days": 21,
         "is_urgent": false,
         "is_closed": false
       }
@@ -826,6 +926,39 @@
       }
     },
     {
+      "id": "devevent-1f583c8d95",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "제1회 키움증권 AI 트레이딩 에이전트 해커톤",
+      "organizer": "키움증권",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.17 ~ 01.22 마감",
+      "start_date": "2026-12-17",
+      "deadline_date": "2027-01-22",
+      "deadline_time": "23:59",
+      "fields": [
+        "온라인",
+        "대회",
+        "AI"
+      ],
+      "description": "키움증권 주최 · 온라인, 무료, 대회, AI",
+      "link": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-35",
+        "days": 35,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "wevity-112714",
       "source": "wevity_it",
       "source_name": "위비티",
@@ -883,6 +1016,39 @@
       ],
       "description": "Hackathon Raptors 주최 · 온라인, 무료, 대회, 기술일반",
       "link": "https://speeddemon.dev/2027/kr/",
+      "image": "",
+      "is_active": true,
+      "dday_info": {
+        "text": "D-42",
+        "days": 42,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "devevent-93ca1f3e23",
+      "source": "devevent",
+      "source_name": "데브이벤트",
+      "track": "it",
+      "title": "GGJ27 HACK:ON Online (글로벌 게임잼 2027 온라인)",
+      "organizer": "HACK:ON",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2027.01.29 행사 시작 전 신청",
+      "start_date": "",
+      "deadline_date": "2027-01-29",
+      "deadline_time": "19:00",
+      "fields": [
+        "온라인",
+        "대회",
+        "기술일반"
+      ],
+      "description": "HACK:ON 주최 · 온라인, 무료, 대회, 기술일반",
+      "link": "https://hackon.kr/e/a197e855",
       "image": "",
       "is_active": true,
       "dday_info": {
