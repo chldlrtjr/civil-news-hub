@@ -65,6 +65,34 @@ def is_civil(contest: dict) -> bool:
     return bool(matched) and not NON_CIVIL_KEYWORDS.search(title)
 
 
+# 분야와 상관없이 아이디어·창업·이름 짓기·AI 제작 공모전 (AI로 제출물을 만들기 좋은 것). 토목·컴공과 겹치면 contest_scraper 가 그쪽 분류로 합친다
+IDEA_CATEGORIES = [
+    (1, "기획/아이디어", 10),
+    (2, "광고/마케팅", 3),
+    (10, "영상/UCC/사진", 5),
+    (19, "디자인/캐릭터/웹툰", 3),
+    (20, "웹/모바일/IT", 3),
+    (21, "게임/소프트웨어", 3),
+    (22, "과학/공학", 3),
+    (24, "건축/건설/인테리어", 3),
+    (25, "네이밍/슬로건", 3),
+    (88, "취업/창업", 3),
+]
+IDEA_KEYWORDS = re.compile(
+    r"아이디어|제안|정책\s*공모|기획(?!단)|창업|네이밍|이름|명칭|문구|슬로건|표어|"
+    r"(?<![A-Za-z])AI(?![A-Za-z])|인공지능|생성형",
+    re.I,
+)
+# 같은 분야에 섞여 올라오는 멘토·봉사·교육 모집을 빼려고 공모전이라는 말이 제목에 있어야 인정
+CONTEST_WORDS = re.compile(r"공모|경진|경연|대회|콘테스트|챌린지|해커톤|아이디어톤|어워[드즈]|영상제|영상대전|contest|challenge|award", re.I)
+NON_IDEA_KEYWORDS = re.compile(r"서포터즈|기자단|사진|논문|학술|수기|교정\s*서비스|이라면\?", re.I)
+
+
+def is_idea(contest: dict) -> bool:
+    title = contest.get("title", "")
+    return bool(IDEA_KEYWORDS.search(title) and CONTEST_WORDS.search(title)) and not NON_IDEA_KEYWORDS.search(title)
+
+
 class WevityFetchError(Exception):
     """위비티 목록을 하나도 읽지 못했을 때 (네트워크 오류 또는 페이지 구조 변경)"""
 
@@ -316,6 +344,14 @@ def fetch_wevity(categories, keep, label: str, source: str = "wevity") -> list:
 def fetch_wevity_contests() -> list:
     """위비티 접수중 공모전 중 토목 관련만 수집"""
     return fetch_wevity(CATEGORIES, is_civil, "토목")
+
+
+def fetch_idea_contests() -> list:
+    """위비티 접수중 공모전 중 아이디어·AI 제작 공모전만 수집"""
+    items = fetch_wevity(IDEA_CATEGORIES, is_idea, "아이디어·AI", source="wevity_idea")
+    for c in items:
+        c["track"] = "idea"
+    return items
 
 
 if __name__ == "__main__":

@@ -14,8 +14,8 @@
   const TITLES = { home: '홈', news: '뉴스', contests: '공모전', jobs: '채용', exams: '시험·공채 일정', jbnu: '전북대', my: '마이페이지', saved: '저장', search: '검색' };
   // 필터 칩은 한 줄에 들어가게 짧은 이름 (관심 분야 고르기는 긴 이름)
   const NEWS_CATS = [['all', '전체'], ['general', '토목 종합'], ['road', '도로·철도'], ['water', '수자원·항만'], ['tunnel', '터널·지반'], ['smart', '스마트건설']];
-  const CONTEST_CATS = [['all', '전체'], ['토목', '토목'], ['컴퓨터공학', '컴퓨터공학'], ['전북대', '전북대']];
-  const COLOR = { general: 'general', road: 'road', water: 'water', tunnel: 'tunnel', smart: 'smart', '토목': 'road', '컴퓨터공학': 'smart', '전북대': 'water' };
+  const CONTEST_CATS = [['all', '전체'], ['토목', '토목'], ['컴퓨터공학', '컴퓨터공학'], ['아이디어·AI', '아이디어·AI'], ['전북대', '전북대']];
+  const COLOR = { general: 'general', road: 'road', water: 'water', tunnel: 'tunnel', smart: 'smart', '토목': 'road', '컴퓨터공학': 'smart', '전북대': 'water', '아이디어·AI': 'tunnel' };
   const JOB_LVLS = ['전체', '인턴', '신입', '경력'];
   const JOB_ORGS = [['all', '모든 기관'], ['public', '공기업·공공기관'], ['major', '건설·민간기업'], ['design', '설계·엔지니어링']];
   const GRP_NAME = { public: '공기업·공공기관', major: '건설·민간기업', design: '설계·엔지니어링' };

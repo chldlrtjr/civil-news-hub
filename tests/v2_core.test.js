@@ -85,7 +85,7 @@ const ALL = { news: ['road'], contests: ['토목'], jobs: ['public'] };
 test('INTEREST_GROUPS: 세 묶음과 값', () => {
   assert.deepEqual(V.INTEREST_GROUPS.map(g => [g.key, g.options.map(o => o[0])]), [
     ['news', ['general', 'road', 'water', 'tunnel', 'smart']],
-    ['contests', ['토목', '전북대', '컴퓨터공학']],
+    ['contests', ['토목', '전북대', '컴퓨터공학', '아이디어·AI']],
     ['jobs', ['public', 'major', 'design']],
   ]);
 });

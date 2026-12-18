@@ -9,6 +9,7 @@ Civil News Hub - 토목 공모전 수집 파이프라인 (contest_scraper.py)
 - campus : jbnu_contest_scraper (전북대 교내·학생공지)
 - devevent / wevity_it : it_contest_scraper (컴퓨터공학 공모전·해커톤, track="it"으로 따로 표시)
 - contestkorea / contestkorea_it : contestkorea_contest_scraper (콘테스트코리아 아이디어·과학IT 분야, 같은 토목·IT 필터)
+- wevity_idea / contestkorea_idea : 위 두 사이트에서 분야와 상관없이 아이디어·AI 제작 공모전 (track="idea")
 규칙 준수 (GEMINI.md):
 1. contest_validator로 마감/과거/블랙리스트 항목 차단, 저장 직전 전수 재검증
 2. 접수 마감된 공모전은 목록에서 즉시 제외 (Rule 1-⑤)
@@ -37,12 +38,13 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 CONTESTS_JSON_PATH = os.path.join(DATA_DIR, "contests.json")
 KST = timezone(timedelta(hours=9))
 
-# 카테고리 기본 정의 (토목, 전북대, 컴퓨터공학 3분류 원칙)
+# 카테고리 기본 정의 (토목, 전북대, 컴퓨터공학, 아이디어·AI 4분류 원칙)
 CONTEST_CATEGORIES = [
     "ALL",
     "토목",
     "전북대",
-    "컴퓨터공학"
+    "컴퓨터공학",
+    "아이디어·AI"
 ]
 
 # (수집원 키, 이름, 수집 함수) — 앞에 있을수록 같은 공모전이 중복될 때 우선
@@ -54,6 +56,8 @@ SOURCES = [
     ("wevity_it", "위비티 IT", it_contest_scraper.fetch_wevity_it_contests),
     ("contestkorea", "콘테스트코리아", contestkorea_contest_scraper.fetch_civil_contests),
     ("contestkorea_it", "콘테스트코리아 IT", contestkorea_contest_scraper.fetch_it_contests),
+    ("wevity_idea", "위비티 아이디어", wevity_contest_scraper.fetch_idea_contests),
+    ("contestkorea_idea", "콘테스트코리아 아이디어", contestkorea_contest_scraper.fetch_idea_contests),
 ]
 
 
@@ -117,7 +121,7 @@ def normalize_title(title: str) -> str:
 def source_of(contest: dict) -> str:
     """이전 contests.json 항목의 수집원 키 (source 필드가 없던 예전 수동 항목은 manual)"""
     src = contest.get("source")
-    if src in ("campus", "wevity", "devevent", "wevity_it", "contestkorea", "contestkorea_it"):
+    if src in ("campus", "wevity", "devevent", "wevity_it", "contestkorea", "contestkorea_it", "wevity_idea", "contestkorea_idea"):
         return src
     return "manual"
 
@@ -227,7 +231,7 @@ def scrape_civil_contests():
     # 2. 유효 공모전 검증 (Rule 1-①, 1-⑤, 1-⑦: 무결성 검증 게이트)
     active_contests = []
     for c in raw_contests:
-        # [카테고리 3분류 정규화: 토목 / 전북대 / 컴퓨터공학]
+        # [카테고리 4분류 정규화: 토목 / 전북대 / 컴퓨터공학 / 아이디어·AI]
         link = str(c.get("link", ""))
         source = str(c.get("source", ""))
         organizer = str(c.get("organizer", ""))
@@ -243,7 +247,11 @@ def scrape_civil_contests():
             "성남시 창의도시계획", "물빛정원"
         ])
 
-        if (track == "it" or source in ("devevent", "wevity_it", "contestkorea_it")) and not is_civil_domain:
+        # 토목·컴공 공모전은 앞 수집원이 이미 가져가서, 여기 남은 idea 는 설명에 '건설' 같은 분야명이 있어도 토목으로 보내지 않는다
+        if track == "idea":
+            c["category"] = "아이디어·AI"
+            c["badge_color"] = "amber"
+        elif (track == "it" or source in ("devevent", "wevity_it", "contestkorea_it")) and not is_civil_domain:
             c["category"] = "컴퓨터공학"
             c["track"] = "it"
             c["badge_color"] = "blue"
@@ -314,8 +322,6 @@ def scrape_civil_contests():
         print(f"  • {cat}: {cnt}건")
         cat_sum += cnt
 
-    it_cnt = len([c for c in active_contests if c.get("track") == "it"])
-    print(f"  (섹션) 토목·건설 {len(active_contests) - it_cnt}건 / 컴퓨터공학·해커톤 {it_cnt}건")
     print(f"  -------------------------------------")
     print(f"  총 건수 [ALL]: {len(active_contests)}건 | 개별 카테고리 합계: {cat_sum}건")
     if len(active_contests) == cat_sum:

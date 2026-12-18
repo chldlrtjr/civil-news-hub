@@ -58,7 +58,7 @@
   // 데이터마다 분류가 달라서 관심 분야를 세 묶음으로 골라요 (뉴스 cat · 공모전 category · 채용 grp)
   const INTEREST_GROUPS = [
     { key: 'news', title: '뉴스 분야', options: [['general', '토목 종합'], ['road', '도로·교량·철도'], ['water', '수자원·하천·항만'], ['tunnel', '터널·지반·안전'], ['smart', '스마트건설·정책']] },
-    { key: 'contests', title: '공모전 종류', options: [['토목', '토목'], ['전북대', '전북대'], ['컴퓨터공학', '컴퓨터공학']] },
+    { key: 'contests', title: '공모전 종류', options: [['토목', '토목'], ['전북대', '전북대'], ['컴퓨터공학', '컴퓨터공학'], ['아이디어·AI', '아이디어·AI']] },
     { key: 'jobs', title: '채용 기관', options: [['public', '공기업·공공기관'], ['major', '건설·민간기업'], ['design', '설계·엔지니어링']] },
   ];
   const hasInterests = (it) => !!it && ['news', 'contests', 'jobs'].some((k) => Array.isArray(it[k]) && it[k].length > 0);

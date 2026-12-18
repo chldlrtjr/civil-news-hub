@@ -1,5 +1,6 @@
 import os
 import sys
+import tempfile
 import unittest
 from datetime import date, datetime, timedelta, timezone
 from unittest import mock
@@ -143,6 +144,15 @@ class WevityParseTest(unittest.TestCase):
         self.assertFalse(civil("제21회 2026년 한국공간디자인 전국공모전", "한국공간디자인협회"))
         self.assertFalse(civil("2026 에어-비트 시티 건축디자인 공모전", "에어-비트 시티 미래전략위원회"))
         self.assertFalse(civil("제1회 스마트시티 디자인어워드", "OO시"))  # 디자인 어워드는 토목 키워드가 있어도 제외
+
+    def test_idea_filter(self):
+        for title in ("상주시 대표축제 대국민 아이디어 공모전", "제6회 전국 장애-비장애 대학(원)생 창업경진대회", "2027 창업 경진대회 참가팀 모집",
+                      "1004섬 분재정원 새 이름 공모전", "양동시장 브랜드슬로건 공모전", "뉴테이크 AI 영상 공모전", "[YBM] 수능 영어 부스터 AI영상 공모전"):
+            self.assertTrue(wevity.is_idea({"title": title}), title)
+        for title in ("공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!", "2027 대구핫페스티벌 시민기획단 핫메이커스 모집",
+                      "한국AI융합사회복지평생교육협회 자원봉사자(경기북부) 모집", "AI와 신학 논문 공모전", "한중일 사진 공모전",
+                      "2026 여성정책 숏폼 공모전", "제8회 CHAIR 디자인 공모전"):
+            self.assertFalse(wevity.is_idea({"title": title}), title)
 
     def test_missing_list_means_layout_changed(self):
         self.assertIsNone(wevity.parse_list_page("<html><body>점검중</body></html>", datetime.now(KST), 24))
@@ -313,6 +323,27 @@ class SourceFallbackTest(unittest.TestCase):
         self.assertEqual(failed, ["위비티"])
         self.assertEqual([c["id"] for c in raw], ["fc-new", "campus-2", "wevity-1"])
         self.assertEqual(raw[0]["source"], "manual")
+
+
+class IdeaCategoryTest(unittest.TestCase):
+    def test_idea_gets_own_category_and_overlap_stays_civil(self):
+        end = (datetime.now(timezone(timedelta(hours=9))) + timedelta(days=9)).date()
+
+        def card(cid, title, source, **extra):
+            return {"id": cid, "source": source, "title": title, "organizer": "", "status": "접수중", "link": "https://example.com/1",
+                    "description": "분야: 건축/건설/인테리어", "period": f"~ {end:%Y.%m.%d} 마감", "deadline_date": end.isoformat(), "deadline_time": "23:59", **extra}
+
+        raw = [card("wevity-1", "도로 안전 아이디어 공모전", "wevity"),
+               card("wevity-1", "도로 안전 아이디어 공모전", "wevity_idea", track="idea"),
+               card("wevity-2", "대표축제 아이디어 공모전", "wevity_idea", track="idea")]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(contest_scraper, "collect_raw_contests", return_value=(raw, [])), \
+                mock.patch.object(contest_scraper, "DATA_DIR", tmp), \
+                mock.patch.object(contest_scraper, "CONTESTS_JSON_PATH", os.path.join(tmp, "contests.json")):
+            data, _ = contest_scraper.scrape_civil_contests()
+        self.assertEqual({c["id"]: c["category"] for c in data["contests"]}, {"wevity-1": "토목", "wevity-2": "아이디어·AI"})
+
+    def test_failed_idea_source_keeps_previous_items(self):
+        self.assertEqual([contest_scraper.source_of({"source": s}) for s in ("wevity_idea", "contestkorea_idea")], ["wevity_idea", "contestkorea_idea"])
 
 
 class JbnuBoardTitleFilterTest(unittest.TestCase):
