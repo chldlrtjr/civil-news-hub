@@ -147,11 +147,13 @@ class WevityParseTest(unittest.TestCase):
 
     def test_idea_filter(self):
         for title in ("상주시 대표축제 대국민 아이디어 공모전", "제6회 전국 장애-비장애 대학(원)생 창업경진대회", "2027 창업 경진대회 참가팀 모집",
-                      "1004섬 분재정원 새 이름 공모전", "양동시장 브랜드슬로건 공모전", "뉴테이크 AI 영상 공모전", "[YBM] 수능 영어 부스터 AI영상 공모전"):
+                      "1004섬 분재정원 새 이름 공모전", "양동시장 브랜드슬로건 공모전", "2026 AI 플레이 콘텐츠 제작 공모전"):
             self.assertTrue(wevity.is_idea({"title": title}), title)
         for title in ("공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!", "2027 대구핫페스티벌 시민기획단 핫메이커스 모집",
                       "한국AI융합사회복지평생교육협회 자원봉사자(경기북부) 모집", "AI와 신학 논문 공모전", "한중일 사진 공모전",
-                      "2026 여성정책 숏폼 공모전", "제8회 CHAIR 디자인 공모전"):
+                      "2026 여성정책 숏폼 공모전", "뉴테이크 AI 영상 공모전", "2027 Beyond Your Imagination AI 숏폼 콘테스트",
+                      "NEXMUSE AI Music Video Contest 2027", "제 1회 에임무비 AI 영화 공모전", "제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전",
+                      "2026 부산형 앵커 대학생 AI 홍보 콘텐츠 공모전", "제8회 CHAIR 디자인 공모전"):
             self.assertFalse(wevity.is_idea({"title": title}), title)
 
     def test_missing_list_means_layout_changed(self):

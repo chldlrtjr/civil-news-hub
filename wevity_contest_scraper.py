@@ -69,7 +69,6 @@ def is_civil(contest: dict) -> bool:
 IDEA_CATEGORIES = [
     (1, "기획/아이디어", 10),
     (2, "광고/마케팅", 3),
-    (10, "영상/UCC/사진", 5),
     (19, "디자인/캐릭터/웹툰", 3),
     (20, "웹/모바일/IT", 3),
     (21, "게임/소프트웨어", 3),
@@ -84,8 +83,13 @@ IDEA_KEYWORDS = re.compile(
     re.I,
 )
 # 같은 분야에 섞여 올라오는 멘토·봉사·교육 모집을 빼려고 공모전이라는 말이 제목에 있어야 인정
-CONTEST_WORDS = re.compile(r"공모|경진|경연|대회|콘테스트|챌린지|해커톤|아이디어톤|어워[드즈]|영상제|영상대전|contest|challenge|award", re.I)
-NON_IDEA_KEYWORDS = re.compile(r"서포터즈|기자단|사진|논문|학술|수기|교정\s*서비스|이라면\?", re.I)
+CONTEST_WORDS = re.compile(r"공모|경진|경연|대회|콘테스트|챌린지|해커톤|아이디어톤|어워[드즈]|contest|challenge|award", re.I)
+# 영상을 내는 공모전은 뺀다 (2026-12-19 사용자 결정). 위비티 영상 분야(cidx 10)도 그래서 읽지 않는다
+NON_IDEA_KEYWORDS = re.compile(
+    r"서포터즈|기자단|사진|논문|학술|수기|교정\s*서비스|이라면\?|"
+    r"영상|숏\s*폼|숏\s*드라마|필름|영화\s*공모|UCC|video|film|CM송|홍보\s*콘텐츠",
+    re.I,
+)
 
 
 def is_idea(contest: dict) -> bool:
