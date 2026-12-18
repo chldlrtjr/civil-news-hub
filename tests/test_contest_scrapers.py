@@ -327,6 +327,19 @@ class SourceFallbackTest(unittest.TestCase):
         self.assertEqual(raw[0]["source"], "manual")
 
 
+class VideoContestTest(unittest.TestCase):
+    def test_video_contests_are_dropped_from_it(self):
+        for title in ("2026 SCENE AI·실사 숏드라마 공모전", "제 1회 에임무비 AI 영화 공모전", "무신사 스튜디오 대학생 AI 브랜드 필름 공모전", "NEXMUSE AI Music Video Contest 2027"):
+            self.assertFalse(it.is_it({"title": title}), title)
+        self.assertTrue(it.is_it({"title": "Video Understanding AI Challenge"}))  # 영상 인식 기술 대회는 남긴다
+
+    def test_video_contests_without_hint_in_title_are_banned(self):
+        for title in ("봄날엔 4주년 기념 [봄날엔 Ai런 맛 어때?] 공모전", "ZENprep Global AI Marketing Challenge"):
+            ok, reason = contest_scraper.contest_validator.validate_contest({"title": title})
+            self.assertFalse(ok)
+            self.assertIn("영상", reason)
+
+
 class IdeaCategoryTest(unittest.TestCase):
     def test_idea_gets_own_category_and_overlap_stays_civil(self):
         end = (datetime.now(timezone(timedelta(hours=9))) + timedelta(days=9)).date()
