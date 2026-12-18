@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-18 14:01",
-  "last_updated_display": "2026년 12월 18일 14:01",
+  "last_updated": "2026-12-18 15:02",
+  "last_updated_display": "2026년 12월 18일 15:02",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 12,
+  "total_count": 13,
   "failed_sources": [],
   "categories": [
     {
@@ -353,6 +353,37 @@
         "서류전형",
         "면접전형",
         "개별면접"
+      ]
+    },
+    {
+      "id": "alio-308198",
+      "source": "잡알리오",
+      "company": "국토안전관리원",
+      "company_type": "공공기관",
+      "category_id": "public",
+      "category_name": "공기업·공공기관",
+      "title": "2027년도 개방형 계약직 채용 공고",
+      "fields": [
+        "교육.자연.사회과학"
+      ],
+      "career": "경력",
+      "is_intern": false,
+      "intern_type": "",
+      "civil_match": "토목 명시",
+      "location": "경북",
+      "period": "2026.12.18 ~ 2027.01.04",
+      "deadline_date": "2027-01-04",
+      "tags": [
+        "토목 명시",
+        "비정규직",
+        "1명"
+      ],
+      "link": "https://www.kalis.or.kr/www/brd/m_630/view.do?seq=327&srchFr=&srchTo=&srchWord=&srchTp=&itm_seq_1=0&itm_seq_2=0&multi_itm_seq=0&company_cd=&company_nm=&p_stat=&p_itmseq1=&diviTp=",
+      "summary": "■ 개방형 계약직 ※ 아래 요건 중 하나 이상에 해당하는 자 - 토목, 건축, 건설안전 등 분야 기술사 자격 취득 후 3년 이상 해당분야 경력자 - 토목, 건축, 건설안전 등 분야 박사학위소지 후 3년, 석사학위소지 후 7년 이상인 자 ※ 보다 자세한 사항은 첨부파일의 채용공고문을 참조",
+      "steps": [
+        "서류전형",
+        "면접전형",
+        "인성·직무면접"
       ]
     },
     {
