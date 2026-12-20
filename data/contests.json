@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-20 23:01:56",
-  "last_updated_display": "12월 20일 23:01",
-  "total_count": 47,
-  "featured_count": 47,
+  "last_updated": "2026-12-21 00:02:24",
+  "last_updated_display": "12월 21일 00:02",
+  "total_count": 40,
+  "featured_count": 40,
   "categories": [
     "ALL",
     "토목",
@@ -11,239 +11,6 @@
     "아이디어·AI"
   ],
   "contests": [
-    {
-      "id": "campus-220997",
-      "source": "campus",
-      "source_name": "교내공지",
-      "title": "수상팀에게 듣는 '창의적 종합설계 경진대회' 성공 전략 워크숍 - 참가학생 모집 안내(~12.20.일 까지 온라인 접수)",
-      "organizer": "공학교육혁신센터",
-      "category": "전북대",
-      "badge_color": "teal",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.11 ~ 12.20 (23:59 마감)",
-      "deadline_date": "2026-12-20",
-      "deadline_time": "23:59",
-      "result_date": "",
-      "result_label": "",
-      "description": "공학교육혁신연구정보센터에서는 아래와 같이 수상팀에게 듣는 '창의적 종합설계 경진대회' 성공 전략 워크숍 신청자를 아래와 같이 모집하오니 공과대학 학생들의 많은 신청 바랍니다. 1. 추진 목적 - 2026 창의적 종합설계 경진대회 수상팀이 아이디어 발굴부터 설계 및 제작, 본선 발표까지의 실제 경험을 공유하여, (*'창의적 종합설계 경진대회'는 공과대학 학생…",
-      "link": "https://www.jbnu.ac.kr/web/Board/220997/detailView.do",
-      "image": "",
-      "is_active": true,
-      "track": "campus",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "devevent-c57f54dea5",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "매경 AladdinX AI 창업경진대회",
-      "organizer": "매일경제 · 고투엑스(GotoX)",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "제한없음",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.01 ~ 12.20 마감",
-      "start_date": "2026-12-01",
-      "deadline_date": "2026-12-20",
-      "deadline_time": "23:59",
-      "fields": [
-        "온라인",
-        "대회",
-        "AI"
-      ],
-      "description": "매일경제 · 고투엑스(GotoX) 주최 · 온라인, 무료, 대회, AI",
-      "link": "https://challenge.vibe-x.app/entrys",
-      "image": "",
-      "is_active": true,
-      "prize_total": "3천만원~1천만원",
-      "prize_first": "1,000만원",
-      "homepage": "https://challenge.aladdinx.app/",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112815",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집",
-      "organizer": "한국원자력협력재단",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "대학생",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.26 ~ 12.20 마감",
-      "deadline_date": "2026-12-20",
-      "deadline_time": "23:59",
-      "fields": [
-        "웹/모바일/IT"
-      ],
-      "description": "한국원자력협력재단 주최 · 분야: 웹/모바일/IT",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112815",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-26",
-      "prize_total": "1천만원이하",
-      "prize_first": "120만원",
-      "homepage": "https://www.konicof.or.kr/neti/html/sub05/0501.html?mode=V&no=41af0915179ff71c4d865dab55e8821f&GotoPage=1&category=",
-      "track": "it",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112285",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
-      "organizer": "세종사이버대학교",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "제한없음",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.23 ~ 12.20 마감",
-      "deadline_date": "2026-12-20",
-      "deadline_time": "23:59",
-      "fields": [
-        "웹/모바일/IT"
-      ],
-      "description": "세종사이버대학교 주최 · 분야: 웹/모바일/IT",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112285",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-23",
-      "prize_total": "1천만원이하",
-      "prize_first": "200만원",
-      "homepage": "https://www.sjcu.ac.kr/aispark/main/index.asp",
-      "track": "it",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112810",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼",
-      "organizer": "베이글코드",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "기타",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.07 ~ 12.20 마감",
-      "deadline_date": "2026-12-20",
-      "deadline_time": "23:59",
-      "fields": [
-        "게임/소프트웨어"
-      ],
-      "description": "베이글코드 주최 · 분야: 게임/소프트웨어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&ix=112810",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-07",
-      "prize_total": "3천만원~1천만원",
-      "prize_first": "500만원",
-      "homepage": "https://bageljam-campus.bagelcode.ai/snu-2027",
-      "track": "it",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112277",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
-      "organizer": "saaskr",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "일반인, 대학생, 청소년",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.10.20 ~ 12.20 마감",
-      "deadline_date": "2026-12-20",
-      "deadline_time": "23:59",
-      "fields": [
-        "게임/소프트웨어"
-      ],
-      "description": "saaskr 주최 · 분야: 게임/소프트웨어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&ix=112277",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-10-20",
-      "prize_total": "다양한 혜택",
-      "homepage": "https://game.saaskr.com/awards",
-      "track": "it",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "contestkorea-202612070016",
-      "source_name": "콘테스트코리아",
-      "title": "2027 K-IBC 대학생 국제 창업 경진대회",
-      "organizer": "국제지도자연합",
-      "category": "아이디어·AI",
-      "badge_color": "amber",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "start_date": "2026-12-07",
-      "period": "2026.12.07 ~ 12.20 마감",
-      "deadline_date": "2026-12-20",
-      "deadline_time": "23:59",
-      "fields": [],
-      "description": "국제지도자연합 주최",
-      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612070016",
-      "image": "",
-      "is_active": true,
-      "source": "contestkorea_idea",
-      "track": "idea",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "devevent-b83e86b871",
       "source": "devevent",
@@ -272,8 +39,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -306,8 +73,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -339,8 +106,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -373,8 +140,8 @@
       "homepage": "https://moaform.com/q/7dfcsK",
       "track": "idea",
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -409,8 +176,8 @@
       "result_date": "2027-01-22",
       "track": "idea",
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -446,8 +213,8 @@
       "result_label": "2월 중",
       "track": "idea",
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -481,9 +248,9 @@
       "homepage": "https://www.ksga.org/web/Board/7914/detailView.do",
       "track": "idea",
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -510,8 +277,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -544,8 +311,8 @@
       "homepage": "https://career.jst.ac.kr/ko/extra/total/view/237",
       "track": "idea",
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -573,8 +340,8 @@
       "is_active": true,
       "track": "campus",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -608,8 +375,8 @@
       "homepage": "https://blog.naver.com/blogkamco/224509586374",
       "track": "idea",
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -642,8 +409,8 @@
       "homepage": "https://www.eeas.europa.eu/delegations/south-korea/gongmo-2026-syuman-chaellinji-eu-han-pateuneosib-ganghwaleul-wihan-jeongchaeg-aidieo-gongmojeon_ko?s=179",
       "track": "idea",
       "dday_info": {
-        "text": "D-10",
-        "days": 10,
+        "text": "D-9",
+        "days": 9,
         "is_urgent": false,
         "is_closed": false
       }
@@ -674,8 +441,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -709,8 +476,8 @@
       "homepage": "https://dream-challenge.baze.cloud/",
       "track": "it",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -744,8 +511,8 @@
       "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=111800",
       "track": "idea",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -778,8 +545,8 @@
       "homepage": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1931&category=&pageIdx=",
       "track": "idea",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -816,8 +583,8 @@
       "homepage": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
       "result_date": "2027-01-11",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -849,8 +616,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -882,8 +649,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -917,8 +684,8 @@
       "homepage": "https://www.kpr.co.kr/praward/",
       "track": "idea",
       "dday_info": {
-        "text": "D-16",
-        "days": 16,
+        "text": "D-15",
+        "days": 15,
         "is_urgent": false,
         "is_closed": false
       }
@@ -947,8 +714,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       }
@@ -980,8 +747,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-17",
-        "days": 17,
+        "text": "D-16",
+        "days": 16,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1013,8 +780,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-18",
-        "days": 18,
+        "text": "D-17",
+        "days": 17,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1046,8 +813,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-18",
-        "days": 18,
+        "text": "D-17",
+        "days": 17,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1079,8 +846,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-19",
-        "days": 19,
+        "text": "D-18",
+        "days": 18,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1113,8 +880,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-21",
-        "days": 21,
+        "text": "D-20",
+        "days": 20,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1142,8 +909,8 @@
       "source": "contestkorea_it",
       "track": "it",
       "dday_info": {
-        "text": "D-21",
-        "days": 21,
+        "text": "D-20",
+        "days": 20,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1176,8 +943,8 @@
       "homepage": "https://inclusive-startup.ai.studio",
       "track": "idea",
       "dday_info": {
-        "text": "D-21",
-        "days": 21,
+        "text": "D-20",
+        "days": 20,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1206,8 +973,8 @@
       "deadline_source": "poster",
       "track": "campus",
       "dday_info": {
-        "text": "D-24",
-        "days": 24,
+        "text": "D-23",
+        "days": 23,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1241,8 +1008,8 @@
       "homepage": "https://sangjufestival.com/",
       "track": "idea",
       "dday_info": {
-        "text": "D-26",
-        "days": 26,
+        "text": "D-25",
+        "days": 25,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1270,8 +1037,8 @@
       "source": "contestkorea_idea",
       "track": "idea",
       "dday_info": {
-        "text": "D-26",
-        "days": 26,
+        "text": "D-25",
+        "days": 25,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1304,8 +1071,8 @@
       "homepage": "https://www.lh.or.kr",
       "track": "civil",
       "dday_info": {
-        "text": "D-33",
-        "days": 33,
+        "text": "D-32",
+        "days": 32,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1337,8 +1104,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-33",
-        "days": 33,
+        "text": "D-32",
+        "days": 32,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1371,8 +1138,8 @@
       "homepage": "https://kitpa.org/notice/89",
       "track": "it",
       "dday_info": {
-        "text": "D-35",
-        "days": 35,
+        "text": "D-34",
+        "days": 34,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1404,8 +1171,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-40",
-        "days": 40,
+        "text": "D-39",
+        "days": 39,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1437,8 +1204,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-40",
-        "days": 40,
+        "text": "D-39",
+        "days": 39,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1470,8 +1237,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-42",
-        "days": 42,
+        "text": "D-41",
+        "days": 41,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1506,8 +1273,8 @@
       "result_date": "2027-02-19",
       "track": "idea",
       "dday_info": {
-        "text": "D-47",
-        "days": 47,
+        "text": "D-46",
+        "days": 46,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1541,8 +1308,8 @@
       "homepage": "https://slssp.co.kr/contest",
       "track": "idea",
       "dday_info": {
-        "text": "D-67",
-        "days": 67,
+        "text": "D-66",
+        "days": 66,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1598,8 +1365,8 @@
       "is_active": true,
       "track": "civil",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       },
