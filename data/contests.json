@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21 15:01:59",
-  "last_updated_display": "12월 21일 15:01",
-  "total_count": 38,
-  "featured_count": 38,
+  "last_updated": "2026-12-21 16:01:38",
+  "last_updated_display": "12월 21일 16:01",
+  "total_count": 39,
+  "featured_count": 39,
   "categories": [
     "ALL",
     "토목",
@@ -407,6 +407,41 @@
       "prize_first": "500만원",
       "homepage": "https://dream-challenge.baze.cloud/",
       "track": "it",
+      "dday_info": {
+        "text": "D-10",
+        "days": 10,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112988",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "한전KPS Interesting KPS - 윤리·인권 아이디어 공모전",
+      "organizer": "한전KPS",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "제한없음",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.14 ~ 12.31 마감",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "한전KPS 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112988",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-14",
+      "prize_total": "1천만원이하",
+      "prize_first": "30만원",
+      "homepage": "https://www.kps.co.kr/web/Board/49414/detailView.do?pageIndex=1&menu=2467",
+      "track": "idea",
       "dday_info": {
         "text": "D-10",
         "days": 10,
