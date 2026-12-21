@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21 09:02:13",
-  "last_updated_display": "12월 21일 09:02",
-  "total_count": 39,
-  "featured_count": 39,
+  "last_updated": "2026-12-21 10:01:46",
+  "last_updated_display": "12월 21일 10:01",
+  "total_count": 38,
+  "featured_count": 38,
   "categories": [
     "ALL",
     "토목",
@@ -11,40 +11,6 @@
     "아이디어·AI"
   ],
   "contests": [
-    {
-      "id": "devevent-7d0263024d",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "2026 HAI(하이)! - Hecto AI x Wallet Service Challenge",
-      "organizer": "헥토(Hecto)",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.10.26 ~ 12.21 마감",
-      "start_date": "2026-10-26",
-      "deadline_date": "2026-12-21",
-      "deadline_time": "10:00",
-      "fields": [
-        "온라인",
-        "대회",
-        "AI",
-        "블록체인"
-      ],
-      "description": "헥토(Hecto) 주최 · 온라인, 무료, 대회, AI, 블록체인",
-      "link": "https://daker.ai/public/hackathons/2026-hai-hecto-ai-challenge",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "devevent-2dbbdcb7b2",
       "source": "devevent",
