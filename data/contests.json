@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21 18:01:41",
-  "last_updated_display": "12월 21일 18:01",
-  "total_count": 39,
-  "featured_count": 39,
+  "last_updated": "2026-12-21 19:01:39",
+  "last_updated_display": "12월 21일 19:01",
+  "total_count": 40,
+  "featured_count": 40,
   "categories": [
     "ALL",
     "토목",
@@ -339,6 +339,39 @@
       "start_date": "2026-11-18",
       "prize_total": "다양한 혜택",
       "homepage": "https://www.eeas.europa.eu/delegations/south-korea/gongmo-2026-syuman-chaellinji-eu-han-pateuneosib-ganghwaleul-wihan-jeongchaeg-aidieo-gongmojeon_ko?s=179",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-9",
+        "days": 9,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112990",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "(가칭)소사도서관 명칭 공모",
+      "organizer": "부천시",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "제한없음",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.17 ~ 12.30 마감",
+      "deadline_date": "2026-12-30",
+      "deadline_time": "23:59",
+      "fields": [
+        "네이밍/슬로건"
+      ],
+      "description": "부천시 주최 · 분야: 네이밍/슬로건",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&ix=112990",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-17",
+      "homepage": "https://www.bcl.go.kr/site/program/board/basicboard/view?boardtypeid=26&menuid=019005001001001&boardid=96984",
       "track": "idea",
       "dday_info": {
         "text": "D-9",
