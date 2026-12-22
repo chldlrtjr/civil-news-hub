@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22 19:01:58",
-  "last_updated_display": "12월 22일 19:01",
-  "total_count": 39,
-  "featured_count": 39,
+  "last_updated": "2026-12-22 20:01:48",
+  "last_updated_display": "12월 22일 20:01",
+  "total_count": 40,
+  "featured_count": 40,
   "categories": [
     "ALL",
     "토목",
@@ -239,6 +239,41 @@
       "image": "https://www.jbnu.ac.kr/common/file.do?file=L2bY/w/xTi5qz6oAy09YdW2ibuDe5+mUL4uZEn1g3YY1I6FRTD9PN8N55+ZSnWYw",
       "is_active": true,
       "track": "campus",
+      "dday_info": {
+        "text": "D-6",
+        "days": 6,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112996",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2027 제주들불축제 전국 아이디어 공모",
+      "organizer": "제주들불축제사무국",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "제한없음",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.15 ~ 12.28 마감",
+      "deadline_date": "2026-12-28",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "제주들불축제사무국 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112996",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-15",
+      "prize_total": "1천만원이하",
+      "prize_first": "100만원",
+      "homepage": "https://firefestivaljeju.info.festiv.kr/posts/158",
+      "track": "idea",
       "dday_info": {
         "text": "D-6",
         "days": 6,
