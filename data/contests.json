@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-22 16:01:54",
-  "last_updated_display": "12월 22일 16:01",
-  "total_count": 38,
-  "featured_count": 38,
+  "last_updated": "2026-12-22 17:01:40",
+  "last_updated_display": "12월 22일 17:01",
+  "total_count": 39,
+  "featured_count": 39,
   "categories": [
     "ALL",
     "토목",
@@ -141,6 +141,41 @@
       "image": "https://www.jbnu.ac.kr/common/file.do?file=RwA8nBAUwGeborDiMgYrwRbA73cf1/UORVTHL6+zfC1qEteHBIHaWPr8G0LNzEBZ",
       "is_active": true,
       "track": "campus",
+      "dday_info": {
+        "text": "D-5",
+        "days": 5,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112810",
+      "source": "wevity_it",
+      "source_name": "위비티",
+      "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼 (기간연장)",
+      "organizer": "베이글코드",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "기타",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.07 ~ 12.27 마감",
+      "deadline_date": "2026-12-27",
+      "deadline_time": "23:59",
+      "fields": [
+        "게임/소프트웨어"
+      ],
+      "description": "베이글코드 주최 · 분야: 게임/소프트웨어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&ix=112810",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-07",
+      "prize_total": "3천만원~1천만원",
+      "prize_first": "500만원",
+      "homepage": "https://bageljam-campus.bagelcode.ai/snu-2027",
+      "track": "it",
       "dday_info": {
         "text": "D-5",
         "days": 5,
