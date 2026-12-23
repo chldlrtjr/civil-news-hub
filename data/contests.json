@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23 09:02:44",
-  "last_updated_display": "12월 23일 09:02",
-  "total_count": 41,
-  "featured_count": 41,
+  "last_updated": "2026-12-23 10:01:48",
+  "last_updated_display": "12월 23일 10:01",
+  "total_count": 42,
+  "featured_count": 42,
   "categories": [
     "ALL",
     "토목",
@@ -209,6 +209,35 @@
       "start_date": "2026-12-14",
       "prize_total": "다양한 혜택",
       "homepage": "https://career.jst.ac.kr/ko/extra/total/view/237",
+      "track": "idea",
+      "dday_info": {
+        "text": "D-4",
+        "days": 4,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "contestkorea-202612160007",
+      "source_name": "콘테스트코리아",
+      "title": "2026학년도 JST공유대학 드림업(Dream-Up) 기업분석 & 창업아이디어 경진대회",
+      "organizer": "JST공유대학",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "start_date": "2026-12-14",
+      "period": "2026.12.14 ~ 12.27 마감",
+      "deadline_date": "2026-12-27",
+      "deadline_time": "23:59",
+      "fields": [],
+      "description": "JST공유대학 주최",
+      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612160007",
+      "image": "",
+      "is_active": true,
+      "source": "contestkorea_idea",
       "track": "idea",
       "dday_info": {
         "text": "D-4",
