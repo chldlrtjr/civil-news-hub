@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-23 12:02:01",
-  "last_updated_display": "12월 23일 12:02",
-  "total_count": 42,
-  "featured_count": 42,
+  "last_updated": "2026-12-23 13:01:43",
+  "last_updated_display": "12월 23일 13:01",
+  "total_count": 41,
+  "featured_count": 41,
   "categories": [
     "ALL",
     "토목",
@@ -911,35 +911,6 @@
       "link": "https://bdai.co.kr/lectures/contest/18/",
       "image": "",
       "is_active": true,
-      "dday_info": {
-        "text": "D-18",
-        "days": 18,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "contestkorea-202611170034",
-      "source_name": "콘테스트코리아",
-      "title": "2027 제 2회 Superb AI X BDAI Vision AI 해커톤",
-      "organizer": "Superb AI × BDAI",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "start_date": "2026-11-16",
-      "period": "2026.11.16 ~ 01.10 마감",
-      "deadline_date": "2027-01-10",
-      "deadline_time": "23:59",
-      "fields": [],
-      "description": "Superb AI × BDAI 주최",
-      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611170034",
-      "image": "",
-      "is_active": true,
-      "source": "contestkorea_it",
-      "track": "it",
       "dday_info": {
         "text": "D-18",
         "days": 18,
