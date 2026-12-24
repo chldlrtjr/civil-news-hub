@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-24 14:01:36",
-  "last_updated_display": "12월 24일 14:01",
-  "total_count": 41,
-  "featured_count": 41,
+  "last_updated": "2026-12-24 15:01:47",
+  "last_updated_display": "12월 24일 15:01",
+  "total_count": 42,
+  "featured_count": 42,
   "categories": [
     "ALL",
     "토목",
@@ -1269,6 +1269,35 @@
       "dday_info": {
         "text": "D-43",
         "days": 43,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-221432",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "[홍보] 2026 충북 국제개발협력 참여 활성화 공모전 (~02.07.)",
+      "organizer": "홍보",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.24 ~ 02.07 (23:59 마감)",
+      "deadline_date": "2027-02-07",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "충북국제개발협력센터에서 <충청북도 지역자원 활용 국제개발협력 아이디어 공모전>을 개최합니다. 📌 공모 주제 충북의 산업특성화로 글로벌이슈를 해결하다: 충북 지역자원 활용 ODA 모델 📌 공모 자격 만 19세~34세 청년 (개인 또는 2~3인 팀) ※ 접수 마감일(2027.2.7.) 기준, 1992.2.8.~2008.2.7. 출생자 ※ 개인 또는 팀당 1개 …",
+      "link": "https://www.jbnu.ac.kr/web/Board/221432/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=Sywch0SmeE99tHL1Xg6qui2nCkMAa3Jg2Wus29rEbJ7lnZIQkeIQw6kml5sMAgy1",
+      "is_active": true,
+      "track": "campus",
+      "dday_info": {
+        "text": "D-45",
+        "days": 45,
         "is_urgent": false,
         "is_closed": false
       }
