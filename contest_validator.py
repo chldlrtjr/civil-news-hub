@@ -16,21 +16,22 @@ from datetime import datetime, timezone, timedelta
 
 # 영구 배제(Blacklist) 공모전 키워드 시그니처
 # (실제 미개최, 당해 연도 공고 미오픈, 이미 마감된 과거 공모전 등)
+# until: 이 날까지만 막아요. '2026년 공고 없음'이 이유인 것은 2027년에 정말 열리면 나와야 해요
 PERMANENT_BANNED_SIGNATURES = [
-    {"keyword": "삼성 epc", "reason": "2026.09.04 접수 마감 완료 (영구 배제)"},
-    {"keyword": "삼성epc", "reason": "2026.09.04 접수 마감 완료 (영구 배제)"},
-    {"keyword": "지하안전관리 우수사례", "reason": "2025년 과거 공모전 / 2026년 공고 미게재 (영구 배제)"},
-    {"keyword": "물 빅데이터", "reason": "2021년 과거 공모전 (영구 배제)"},
-    {"keyword": "물빅데이터", "reason": "2021년 과거 공모전 (영구 배제)"},
-    {"keyword": "ktx & 인프라", "reason": "2026.07.30 접수 마감 완료 (영구 배제)"},
-    {"keyword": "차세대 ktx", "reason": "2026.07.30 접수 마감 완료 (영구 배제)"},
-    {"keyword": "국토기술대전", "reason": "당해 연도 미개최 (영구 배제)"},
-    {"keyword": "토목의 날 경진대회", "reason": "당해 연도 미개최 (영구 배제)"},
-    {"keyword": "건설·교통신기술 창작", "reason": "당해 연도 미개최 (영구 배제)"},
-    {"keyword": "스마트건설 챌린지", "reason": "2026년 공식 신규 모집 요강 미발표 (공식 공고 확인 전 노출 금지)"},
-    {"keyword": "스마트건설챌린지", "reason": "2026년 공식 신규 모집 요강 미발표 (공식 공고 확인 전 노출 금지)"},
+    {"keyword": "삼성 epc", "until": "2026-12-31", "reason": "2026.09.04 접수 마감 완료"},
+    {"keyword": "삼성epc", "until": "2026-12-31", "reason": "2026.09.04 접수 마감 완료"},
+    {"keyword": "지하안전관리 우수사례", "until": "2026-12-31", "reason": "2025년 과거 공모전 / 2026년 공고 미게재"},
+    {"keyword": "물 빅데이터", "until": "2026-12-31", "reason": "2021년 과거 공모전"},
+    {"keyword": "물빅데이터", "until": "2026-12-31", "reason": "2021년 과거 공모전"},
+    {"keyword": "ktx & 인프라", "until": "2026-12-31", "reason": "2026.07.30 접수 마감 완료"},
+    {"keyword": "차세대 ktx", "until": "2026-12-31", "reason": "2026.07.30 접수 마감 완료"},
+    {"keyword": "국토기술대전", "until": "2026-12-31", "reason": "당해 연도 미개최"},
+    {"keyword": "토목의 날 경진대회", "until": "2026-12-31", "reason": "당해 연도 미개최"},
+    {"keyword": "건설·교통신기술 창작", "until": "2026-12-31", "reason": "당해 연도 미개최"},
+    {"keyword": "스마트건설 챌린지", "until": "2026-12-31", "reason": "2026년 공식 신규 모집 요강 미발표 (공식 공고 확인 전 노출 금지)"},
+    {"keyword": "스마트건설챌린지", "until": "2026-12-31", "reason": "2026년 공식 신규 모집 요강 미발표 (공식 공고 확인 전 노출 금지)"},
     # 위비티 D-day는 작품 제출일(12.02) 기준이라 접수중으로 보이지만 참가 신청은 마감, 참가자격도 건축 전공자 한정
-    {"keyword": "모듈러건축 공모전", "reason": "2026.10.19 참가 신청 마감 + 건축관련학과 전용(대표자 건축(공)학 전공) (영구 배제)"},
+    {"keyword": "모듈러건축 공모전", "until": "2026-12-31", "reason": "2026.10.19 참가 신청 마감 + 건축관련학과 전용(대표자 건축(공)학 전공)"},
     # 제목만으로는 영상 공모전인지 알 수 없는 것 (2026-12-19 사용자 결정: 영상 공모전 제외)
     {"keyword": "봄날엔 ai런", "reason": "AI 이미지·영상 제작 공모전 (영상 공모전 제외)"},
     {"keyword": "zenprep", "reason": "본선이 AI 숏폼 영상 제작 (영상 공모전 제외)"}
@@ -71,6 +72,8 @@ def validate_contest(contest: dict, current_time: datetime = None) -> tuple[bool
     # 1. 영구 배제 블랙리스트 검사
     title_lower = title.lower()
     for item in PERMANENT_BANNED_SIGNATURES:
+        if now_kst.date().isoformat() > item.get("until", "9999"):
+            continue
         if item["keyword"].lower() in title_lower:
             return False, f"BANNED_SIGNATURE: '{item['keyword']}' 포함됨 - {item['reason']}"
 

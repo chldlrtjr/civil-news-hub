@@ -30,6 +30,12 @@ window.CivilData = (() => {
     return 'general';
   }
 
+  // 기록 하나가 이상해도 그것만 빼고 나머지는 보여요
+  const eachSafe = (list, f) => list.flatMap((x, i) => {
+    try { return [f(x, i)]; } catch (e) { console.warn('이상한 기록을 건너뛰었어요:', e); return []; }
+  });
+  const known = (v) => (v && v !== '-' ? v : '');  // 수집기가 '-' 로 적은 것은 모르는 값: 화면에서 그 줄을 빼요
+
   // 원본 JSON 데이터셋들을 프론트엔드 포맷으로 일괄 변환
   function parseRawDatasets(raw) {
     if (!raw) return null;
@@ -47,7 +53,7 @@ window.CivilData = (() => {
     // 2. 뉴스 (실제 크롤링 기사)
     let NEWS = [];
     if (newsData && newsData.articles && newsData.articles.length) {
-      NEWS = newsData.articles.map((a, idx) => {
+      NEWS = eachSafe(newsData.articles, (a, idx) => {
         const related = (a.related_articles || []).map(r => ({
           publisher: r.publisher || '관련언론',
           title: r.title || a.title,
@@ -61,7 +67,7 @@ window.CivilData = (() => {
           ago: (window.CNHv2 && CNHv2.relTime(a.iso_date, Date.now())) || a.relative_date || (a.published_at ? a.published_at.slice(5, 10) : '최근'),
           n: related.length,
           title: a.title,
-          lede: (a.snippet && a.snippet.trim().length >= 10) ? a.snippet.trim() : a.title,
+          lede: (a.snippet && a.snippet.trim().length >= 10) ? a.snippet.trim() : '',
           image: a.is_curated_image ? '' : (a.image || a.og_image || a.thumbnail || ''),
           isCurated: false,
           link: a.link || '#',
@@ -73,19 +79,12 @@ window.CivilData = (() => {
     // 3. 공모전 (실제 검증된 공모전)
     let CONTESTS = [];
     if (contestsData && contestsData.contests && contestsData.contests.length) {
-      CONTESTS = contestsData.contests.map((c, idx) => {
+      CONTESTS = eachSafe(contestsData.contests, (c, idx) => {
         const isJbnu = c.category === '전북대' || (c.id && (c.id.includes('jbnu') || c.id.startsWith('campus-')));
         const campus = c.source === 'campus' || isJbnu;
-        // 상금을 알 수 없으면 0 → 카드에 '총 상금' 대신 '○○에서 모집'으로 표시 (임의 금액 표기 금지)
-        let prizeNum = 0;
-        if (c.prize) {
-          const pMatch = c.prize.replace(/,/g, '').match(/(\d+)\s*만/);
-          if (pMatch) prizeNum = parseInt(pMatch[1]);
-          else {
-            const pMatch2 = c.prize.replace(/,/g, '').match(/(\d+)\s*억/);
-            if (pMatch2) prizeNum = parseInt(pMatch2[1]) * 10000;
-          }
-        }
+        // 총 상금(만 원)은 공고가 '총 …'이라고 적은 것만, 아니면 0 ('각 20만원'을 총액으로 보이지 않게)
+        const [, eok, num, unit] = (c.prize || '').replace(/[,\s]/g, '').match(/총(?:상금|시상금)?(?:(\d+)억(?!\d+[천백십]))?(?:(\d+)(만|원))?/) || [];
+        const prizeNum = (eok || 0) * 10000 + (unit === '만' ? +num : unit === '원' ? num / 10000 : 0);
         let award = '';
         if (c.prize && c.prize.includes('장관상')) award = '장관상';
         else if (c.prize && c.prize.includes('사장상')) award = '사장상';
@@ -95,12 +94,6 @@ window.CivilData = (() => {
         else if (c.prize && c.prize.includes('총장상')) award = '총장상';
         else if (c.prize && c.prize.includes('도지사')) award = '도지사상';
         else if (c.prize && c.prize.includes('센터장상')) award = '센터장상';
-
-        let targetArr = ['대학생', '일반'];
-        if (Array.isArray(c.target)) targetArr = c.target;
-        else if (typeof c.target === 'string') {
-          targetArr = c.target.split(/[,/·\s]+/).filter(t => t.length >= 2).slice(0, 2);
-        }
 
         const daysLeft = (c.dday_info && typeof c.dday_info.days === 'number')
           ? c.dday_info.days
@@ -119,12 +112,12 @@ window.CivilData = (() => {
           title: c.title,
           category: category,
           org: c.organizer || (campus ? '전북대' : '공공기관'),
-          award: campus ? (((c.prize || '').match(/[가-힣]+상(?![가-힣])/) || [''])[0]) : award,
+          award: !prizeNum ? (c.prize || '') : campus ? ((c.prize.match(/[가-힣]+상(?![가-힣])/) || [''])[0]) : award,
           prize: prizeNum,
-          target: campus ? ['대학생'] : (targetArr.length ? targetArr : ['대학생', '일반']),
-          targetText: campus && typeof c.target === 'string' ? c.target : '',
+          targetText: Array.isArray(c.target) ? c.target.join(', ') : (c.target || ''),  // 공고에 없으면 비워 둬요 (자격을 지어내지 않게)
           campus: campus,
           image: c.image || c.poster || '',
+          imageBytes: c.image_bytes || 0,
           srcName: c.source_name || (isJbnu ? '전북대 공지' : '주최 측'),
           start: -7,
           end: daysLeft,
@@ -146,7 +139,7 @@ window.CivilData = (() => {
     const JOB_GRP = { public: 'public', builder: 'major', engineering: 'design' };
     const colors = ['#1F6FB2', '#2F7D4A', '#B5462E', '#34495E', '#7A4DB8', '#C07A12', '#157A7A'];
     if (jobsData && jobsData.jobs && jobsData.jobs.length) {
-      JOBS = jobsData.jobs.map((j, idx) => {
+      JOBS = eachSafe(jobsData.jobs, (j, idx) => {
         const daysLeft = calcDaysLeft(j.deadline_date || j.period);
 
         return {
@@ -176,7 +169,7 @@ window.CivilData = (() => {
     // 5. 전북대 알바 (실제 아르바이트 공고)
     let ALBA = [];
     if (albasData && albasData.jobs && albasData.jobs.length) {
-      ALBA = albasData.jobs.map((a, idx) => {
+      ALBA = eachSafe(albasData.jobs, (a, idx) => {
         // 급여 유형: hour(시급) · day(일급) · month(월급) · nego(협의·금액 불명확)
         // 공고에 금액이 없거나 해석이 안 되면 임의 시급을 넣지 않고 원문(wage_display)을 그대로 보여 줌
         const TYPE = { hourly: 'hour', daily: 'day', monthly: 'month' };
@@ -206,8 +199,8 @@ window.CivilData = (() => {
           end: daysLeft,
           tag: a.category_name || '교내',
           link: a.link || '#',
-          time: a.work_time || '협의',
-          person: a.person || '0명',
+          time: a.work_time || '',
+          person: a.person || '',
           reg_date: a.reg_date || '',
           deadline_date: a.deadline_date || '',
           wage_display: a.wage_display || '',
@@ -219,7 +212,7 @@ window.CivilData = (() => {
     // 6. 전북대 SW (실제 프로그램)
     let SW = [];
     if (swunivData && swunivData.programs && swunivData.programs.length) {
-      SW = swunivData.programs.map((s, idx) => {
+      SW = eachSafe(swunivData.programs, (s, idx) => {
         let daysLeft = s.days_left;
         if (daysLeft === undefined && s.deadline_date) {
           daysLeft = calcDaysLeft(s.deadline_date);
@@ -228,13 +221,14 @@ window.CivilData = (() => {
           id: s.id || ('s' + (idx + 1)),
           title: s.title,
           kind: s.category || '프로그램',
-          when: s.activity_period || s.apply_period || '상세 공고 참조',
-          end: daysLeft ?? 5,
-          seats: s.capacity || '정원 마감 시',
+          when: known(s.activity_period),
+          apply: known(s.apply_period),
+          end: daysLeft ?? 99,
+          seats: known(s.capacity),
           image: s.thumbnail || s.image || '',
           link: s.link || '#',
           deadline_date: s.deadline_date || '',
-          location: s.location || '-',
+          location: known(s.location),
           point: s.point || '-'
         };
       });
@@ -265,7 +259,7 @@ window.CivilData = (() => {
     if (window.CNH_STATIC_DATA && typeof window.CNH_STATIC_DATA === 'object') {
       try {
         const parsed = parseRawDatasets(window.CNH_STATIC_DATA);
-        if (parsed && parsed.NEWS && parsed.NEWS.length) return parsed;
+        if (parsed && [parsed.NEWS, parsed.CONTESTS, parsed.JOBS, parsed.ALBA, parsed.SW].some((l) => l.length)) return parsed;  // 한 종류가 비어도 나머지는 보여요
       } catch (e) {
         console.warn('Failed to parse CNH_STATIC_DATA:', e);
       }

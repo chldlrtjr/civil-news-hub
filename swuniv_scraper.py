@@ -128,6 +128,17 @@ def parse_period_from_string(text, ref=None):
     m = re.search(DATE + DOW + r'\s*~\s*' + DATE, text)
     if m:
         sy, sm, sd, ey, em, ed = m.groups()
+        if not sy and not ey:  # 연도가 둘 다 없으면 글 올린 날에서 가장 가까운 해의 기간
+            near = []
+            for y in (ref.year - 1, ref.year, ref.year + 1):
+                try:
+                    a = datetime(y, int(sm), int(sd), tzinfo=KST).date()
+                    b = datetime(y + ((int(em), int(ed)) < (int(sm), int(sd))), int(em), int(ed), tzinfo=KST).date()
+                except ValueError:
+                    continue
+                near.append((max((a - ref).days, (ref - b).days, 0), a, b))
+            if near:
+                return min(near)[1:]
         try:
             start = to_date(sy, sm, sd, ref)
             if ey:
@@ -442,8 +453,7 @@ def fetch_swuniv_notices(existing_programs=None, max_pages=2):
                 activity_period = manual["activity_period"]
                 clean_tit = manual["title"]
             else:
-                capacity = "상세 공고 참조"
-                location = "전북대학교 / 온라인"
+                capacity = location = "-"  # 모르는 칸은 지어내지 않아요
                 point = "-"
                 activity_period = "-"
                 clean_tit = re.sub(r'\s*\([0-9\.\/~월일\s\(\)가-힣]+까지?\)', '', raw_title).strip()
@@ -471,15 +481,14 @@ def fetch_swuniv_notices(existing_programs=None, max_pages=2):
                             # '상시' 단어가 아무 데나 있다고 상시접수로 보지 않고, 신청·접수·모집과 붙어 있을 때만 인정
                             if re.search(r'(?:신청|접수|모집)[^.\n]{0,15}상시|상시\s*(?:신청|접수|모집)', detail_text):
                                 is_sangsi = True
-                            p_candidate = parse_period_from_string(detail_text, ref=post_day)
+                            # 평점·버전 같은 숫자 범위와 지난 학기 '인정기간'은 모집 기간이 아니에요
+                            text = re.sub(r'(?:평점|학점|성적|실적|버전|인정\s*기간)[^~]{0,20}~\s*[\d.\s]+', ' ', detail_text)
+                            p_candidate = parse_period_from_string(text, ref=post_day)
                             if p_candidate:
                                 period = p_candidate
 
-            if not thumbnail:
-                thumbnail = "https://swuniv.jbnu.ac.kr/r/VYC1WL0cXcCA"
-
             # 3. D-Day 및 상태 판별
-            if is_sangsi:
+            if is_sangsi and not period:  # 끝 날짜가 적혀 있으면 '상시'라는 말보다 먼저
                 dday_badge = "상시접수"
                 final_status = "상시접수"
                 days_left = 999
@@ -506,8 +515,6 @@ def fetch_swuniv_notices(existing_programs=None, max_pages=2):
                 days_left = diff_days
                 deadline_str = end_d.strftime("%Y-%m-%d")
                 apply_period = f"{start_d.strftime('%Y.%m.%d')} ~ {end_d.strftime('%m.%d')}"
-                if activity_period == "-":
-                    activity_period = apply_period
             else:
                 continue
 

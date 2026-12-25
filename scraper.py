@@ -3,6 +3,7 @@ import sys
 import json
 import re
 import hashlib
+import html as html_lib
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -90,9 +91,29 @@ EXCLUDE_KEYWORDS = [
     "화재사고", "추돌사고", "교통사고", "단순사고", "시위", "집회", "시식", "맛집",
     # 노이즈 / 도박 / 단순 인사
     "토토", "사설토토", "바카라", "카지노", "불법도박", "승진인사", "정기인사", "부고", "동정", "화촉",
-    # 공기업 사회공헌·스포츠단 (예: '한국도로공사 ○○본부, 성금 기탁', 도로공사 배구단)
-    "기탁", "성금", "후원금", "봉사활동", "배구", "V리그", "축구대회"
+    # 공기업 사회공헌·스포츠단 (예: '한국도로공사 ○○본부, 성금 기탁'. 도로공사 배구단은 아래 is_volleyball)
+    "기탁", "성금", "후원금", "봉사활동", "축구대회"
 ]
+# 다른 말의 일부일 때는 걸리지 않게: 경부고속도로·정부고시, 노동정책·자동정지, 도시위원회, 검증시스템·실증시설, 조성금·기성금, 수주가·영주가
+_NOT_INSIDE = {"부고": r"(?<![가-힣])부고(?!속)", "동정": r"(?<![가-힣])동정(?!수장)", "시위": r"(?<!도)시위", "증시": r"(?<![검인실보])증시",
+               "성금": r"(?<![조기완강달구편])성금", "주가": r"(?:(?<![가-힣])|건설|관련|테마|수혜|대장)주가(?!뭄)"}
+# 영문은 낱말 단위로 (기사 주소 속 암호 같은 글자에 vnd·gpu 가 우연히 들어 있는 일이 많아요)
+EXCLUDE_RE = re.compile("|".join(
+    rf"(?<![A-Za-z0-9]){re.escape(k)}(?![A-Za-z0-9])" if k.isascii() else _NOT_INSIDE.get(k, re.escape(k))
+    for k in EXCLUDE_KEYWORDS), re.I)
+
+# 도로공사 여자 배구단 기사. '배구'라는 말이 없는 것이 많아서 도로공사 + 상대 팀·선수·경기 말로도 봐요
+# (2026-10~12월 기사 9,826건에서 67건을 더 잡고 잘못 잡은 건설 기사는 0건. '감독'은 공사 감독 때문에 쓰지 않음)
+_VOLLEY = re.compile(r"(?<!지)배구|V-?리그|KOVO", re.I)
+_VOLLEY_WITH_EX = re.compile(r"유망주|연승|연패|GS칼텍스|흥국생명|정관장|페퍼저축|SOOP|김영래|모마|강소휘|타나차|김세빈|셧아웃|챔프전|승점|선두 질주|"
+                             r"블로킹|리시브|홈경기|선수들|\d+득점|\d\s*-\s*\d\s*(?:완승|완파|승|패|셧아웃|제압)")
+
+
+def is_volleyball(text):
+    if _VOLLEY.search(text):
+        return True
+    return "도로공사" in text and bool(_VOLLEY_WITH_EX.search(text)) and not re.search("소송|주유소|충전소|협약|휴게소|매장|노사", text)
+
 
 # 이보다 오래된 기사는 수집하지 않음 (구글 RSS는 when:3d로 이미 제한, 네이버 직접 수집의 과거 기사 차단용)
 MAX_ARTICLE_AGE_DAYS = 7
@@ -112,10 +133,7 @@ def clean_html(raw_html):
     """HTML 태그 제거 및 특수문자 변환"""
     if not raw_html:
         return ""
-    clean_text = re.sub(r'<.*?>', '', raw_html)
-    clean_text = clean_text.replace("&quot;", '"').replace("&amp;", '&').replace("&lt;", '<').replace("&gt;", '>')
-    clean_text = clean_text.replace("&#39;", "'").replace("&nbsp;", ' ')
-    return clean_text.strip()
+    return html_lib.unescape(re.sub(r'<.*?>', '', raw_html)).replace("\xa0", " ").strip()
 
 def format_relative_time(dt_kst):
     """KST 기준 상대적 시간 표시"""
@@ -273,6 +291,9 @@ def scrape_naver_news_direct(term, max_items=10, now_kst=None):
         articles = []
         seen_links = set()
         
+        def text_of(el):  # 검색어 강조(<mark>) 앞뒤 공백을 살려요
+            return " ".join(el.get_text().replace("새 창 열림", "").split())
+
         def find_article_container(span):
             curr = span
             best = None
@@ -287,7 +308,7 @@ def scrape_naver_news_direct(term, max_items=10, now_kst=None):
 
         spans = soup.select("span[class*='headline1']")
         for span in spans:
-            title = span.get_text(strip=True).replace("새 창 열림", "").strip()
+            title = text_of(span)
             title_a = span.find_parent("a") or span.find_previous("a")
             if not title_a or not title_a.get("href"):
                 continue
@@ -306,14 +327,14 @@ def scrape_naver_news_direct(term, max_items=10, now_kst=None):
             if not press:
                 press_el = card.select_one("a[href*='media.naver.com/press'], span[class*='profile-info-title-text']")
                 if press_el:
-                    press = press_el.get_text(strip=True).replace("새 창 열림", "").strip()
+                    press = text_of(press_el)
             if not press or press == "네이버뉴스":
                 press = extract_naver_publisher(orig_link, orig_link, title)
 
             # 상대 시간 추출
             rel_date = "최근"
             for s in card.select("span[class*='profile-info-subtext']"):
-                txt = s.get_text(strip=True).replace("새 창 열림", "")
+                txt = text_of(s)
                 if any(u in txt for u in ["분 전", "시간 전", "일 전", "어제", "방금"]):
                     rel_date = txt
                     break
@@ -323,7 +344,7 @@ def scrape_naver_news_direct(term, max_items=10, now_kst=None):
 
             # 요약문 (스니펫)
             body = card.select_one("span[class*='body1']")
-            snippet = body.get_text(strip=True).replace("새 창 열림", "").strip() if body else ""
+            snippet = text_of(body) if body else ""
 
             # 네이버 인링크(n.news.naver.com) 우선 매핑
             nv_a = card.select_one("a[href*='n.news.naver.com/mnews/article'], a[href*='news.naver.com/main/read']")
@@ -381,9 +402,9 @@ def process_candidate_article(raw_title, raw_link, raw_pub_date, raw_desc, publi
     if not raw_link or "vietnam.vn" in raw_link.lower():
         return None
     
-    # 제외 키워드 필터링 (주식, IT, 코인, 번역 노이즈 등)
-    title_desc = (raw_title + " " + raw_desc).lower()
-    if any(bad.lower() in title_desc for bad in EXCLUDE_KEYWORDS):
+    # 제외 키워드 필터링 (주식, IT, 코인, 번역 노이즈 등). 태그 속 주소는 빼고 보이는 글자만
+    title_desc = clean_html(raw_title + " " + raw_desc)
+    if EXCLUDE_RE.search(title_desc) or is_volleyball(title_desc):
         return None
     
     # 필수 토목 연관 키워드 검증
@@ -428,9 +449,9 @@ def process_candidate_article(raw_title, raw_link, raw_pub_date, raw_desc, publi
     if publisher and snippet.endswith(publisher):
         snippet = snippet[:-len(publisher)].strip()
 
-    # 설명(스니펫) 정제: 비어있거나 무의미한 경우 기사 제목 기반 보완
-    if not snippet or snippet == title or "원문 기사를 확인하세요" in snippet or len(snippet) < 15:
-        snippet = f"{title}. {cat['name']} 분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요."
+    # 쓸 만한 요약이 없으면 비워 둬요: 구글 기사는 enrich_google_articles 가 원문 첫 문단으로 채워요
+    if snippet == title or "원문 기사를 확인하세요" in snippet or len(snippet) < 15:
+        snippet = ""
 
     return {
         # 링크 기반 고정 ID (내장 hash()는 실행마다 값이 바뀌어 북마크가 매시간 끊어졌음)
@@ -635,16 +656,11 @@ def is_similar_article(title_a, tokens_a, title_b, tokens_b):
         
     return False
 
-LEDE_FALLBACK_PHRASE = "분야 최신 인프라 동향 및 사업 세부 내용을 확인하세요"
-
-
 def lede_shingles(snippet):
     """
     요약문 → 글자 3-gram 집합. 같은 보도자료를 받아 쓴 기사는 제목은 언론사마다 바꿔도 첫 문단은 거의 같음.
-    요약이 짧거나 수집기가 제목으로 채운 대체 문구면 비교하지 않음(빈 집합)
+    요약이 없거나 짧으면 비교하지 않음(빈 집합)
     """
-    if not snippet or LEDE_FALLBACK_PHRASE in snippet:
-        return set()
     snippet = re.sub(r'^\s*[\[(【][^\])】]{0,30}[\])】]\s*(?:[가-힣]{2,4}\s*기자\s*=?)?', '', snippet)
     text = re.sub(r'[^0-9a-z가-힣]', '', snippet.lower())
     if len(text) < 40:
@@ -862,11 +878,11 @@ def _usable_og_image(img: str, page_url: str) -> str:
 
 def fetch_article_meta(link: str) -> dict:
     """
-    기사 원문 페이지 한 번 조회로 {"image": og:image, "description": og:description} 추출
+    기사 원문 페이지 한 번 조회로 {"image": og:image, "description": og:description, "published": 게시일 YYYY-MM-DD} 추출
     - 구글 뉴스 RSS 링크는 googlenewsdecoder로 원문 주소를 먼저 디코딩
     - 사진 파일은 내려받지 않고 URL만 저장, 실패한 항목은 빈 문자열
     """
-    meta = {"image": "", "description": ""}
+    meta = {"image": "", "description": "", "published": ""}
     if not link:
         return meta
     try:
@@ -892,6 +908,10 @@ def fetch_article_meta(link: str) -> dict:
         desc = soup.find("meta", property="og:description") or soup.find("meta", attrs={"name": "description"})
         if desc and desc.get("content"):
             meta["description"] = clean_html(desc["content"]).strip()
+        pub = soup.find("meta", property="article:published_time") or soup.find("meta", attrs={"name": "article:published_time"})
+        day = re.match(r"\s*(20\d{2})[-./ ]*(\d{1,2})[-./ ]*(\d{1,2})", (pub.get("content") or "")) if pub else None
+        if day:
+            meta["published"] = f"{day[1]}-{int(day[2]):02d}-{int(day[3]):02d}"
 
         og = soup.find("meta", property="og:image") or soup.find("meta", attrs={"name": "og:image"})
         # 사진을 안 쓰는 동안(NEWS_IMAGES=False)은 사진 주소 확인 요청(HEAD·GET)도 보내지 않아요
@@ -908,19 +928,21 @@ def extract_news_og_image(link: str) -> str:
 
 
 NEWS_META_CACHE = os.path.join(DATA_DIR, "news_meta_cache.json")
+MAX_META_REFRESH = 100  # 게시일 칸이 없는 예전 캐시를 한 회차에 다시 받는 수 (한꺼번에 받으면 구글·언론사가 막을 수 있어요)
 NEWS_META_CACHE_DAYS = 7  # 뉴스는 최근 3일 창이라 그보다 오래 받은 원문 요약은 지워요
 
 
 def enrich_google_articles(articles, max_workers=15, cache_path=None):
     """
-    구글 뉴스 RSS에는 요약문이 없어 제목으로 만든 대체 문구가 들어가 있음 →
+    구글 뉴스 RSS에는 요약문이 없어 snippet 이 비어 있음 →
     원문 og:description(첫 문단)으로 바꿔 같은 보도자료 묶기와 카드 요약에 사용. 같은 조회에서 사진도 채움
     cache_path 가 있으면 받은 원문 요약을 저장해 두고 다음 회차엔 다시 받지 않음
     (구글 주소 풀기 + 원문 조회가 매시간 수백 건이라 구글·언론사에서 429·차단을 받을 수 있어요)
+    원문 게시일이 오래됐거나(구글이 옛 기사를 새 기사로 줌) 첫 문단이 배구 기사면 articles 에서 빼요
     """
     from concurrent.futures import ThreadPoolExecutor
 
-    targets = [a for a in articles if "news.google.com" in a.get("link", "") and LEDE_FALLBACK_PHRASE in a.get("snippet", "")]
+    targets = [a for a in articles if "news.google.com" in a.get("link", "") and not a.get("snippet")]
     if not targets:
         return
     cache = {}
@@ -931,6 +953,7 @@ def enrich_google_articles(articles, max_workers=15, cache_path=None):
         except Exception:
             cache = {}
     todo = [a for a in targets if a["link"] not in cache]
+    todo += [a for a in targets if "published" not in cache.get(a["link"], {"published": ""})][:MAX_META_REFRESH]
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
         fetched = dict(zip((a["link"] for a in todo), executor.map(lambda a: fetch_article_meta(a["link"]), todo)))
     today = datetime.now(timezone(timedelta(hours=9))).date()
@@ -948,15 +971,21 @@ def enrich_google_articles(articles, max_workers=15, cache_path=None):
         except OSError as e:
             print(f"⚠️ [구글 뉴스 요약 보완] 캐시 저장 실패: {e}")
 
-    filled = 0
+    filled, drop = 0, set()
+    oldest = (today - timedelta(days=MAX_ARTICLE_AGE_DAYS)).isoformat()
     for a, meta in zip(targets, metas):
         desc = meta["description"]
-        # 요약이 너무 짧거나 제목을 그대로 반복하면 기존 대체 문구 유지
+        if (meta.get("published") or oldest) < oldest or is_volleyball(f"{a['title']} {desc}"):
+            drop.add(id(a))
+        # 요약이 너무 짧거나 제목을 그대로 반복하면 비워 둠
         if len(desc) >= 40 and re.sub(r'\W', '', desc) != re.sub(r'\W', '', a["title"]):
             a["snippet"] = desc[:180].strip()
             filled += 1
         if meta["image"] and not a.get("image"):
             a["image"] = meta["image"]
+    if drop:
+        print(f"  [-] 원문 게시일이 오래됐거나 배구 기사라 뺀 것 {len(drop)}건: " + " / ".join(a["title"][:30] for a in articles if id(a) in drop))
+        articles[:] = [a for a in articles if id(a) not in drop]
     print(f"📝 [구글 뉴스 요약 보완] {len(targets)}건 중 {filled}건 원문 첫 문단으로 교체 (새로 조회 {len(todo)}건), 사진 {sum(bool(m['image']) for m in metas)}건 확보")
 
 

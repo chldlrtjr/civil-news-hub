@@ -82,6 +82,14 @@ class FetchTest(unittest.TestCase):
             idea = ck.fetch_idea_contests()
         self.assertEqual([(c["id"], c["source"], c["track"]) for c in idea], [("contestkorea-1", "contestkorea_idea", "idea")])
 
+    def test_category_without_any_open_contest_raises(self):
+        # 분야 전체에 접수 중인 것이 하나도 없는 날은 없어요: 상태 글자가 바뀐 것
+        html = page(row(1, "도로 안전 아이디어 공모전", "12.01~12.20", "모집중", "D-10"))
+        with mock.patch.object(ck, "_get", side_effect=lambda code, p: html if p == 1 else page()), mock.patch.object(ck, "datetime") as dt:
+            dt.now.return_value.date.return_value = TODAY
+            with self.assertRaises(ck.ContestKoreaFetchError):
+                ck.fetch_civil_contests()
+
     def test_any_page_failure_raises(self):
         with mock.patch.object(ck.safe_http, "fetch", return_value=mock.Mock(status_code=503, text="")), \
                 mock.patch.dict(ck._pages, clear=True), self.assertRaises(ck.ContestKoreaFetchError):

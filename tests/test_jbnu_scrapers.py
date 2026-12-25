@@ -1,7 +1,7 @@
 import os
 import sys
 import unittest
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -87,6 +87,106 @@ class AlbaWeeklyHoursTest(unittest.TestCase):
         self.assertIsNone(jbnu_scraper.parse_weekly_hours("월급제 16:00-22:00"))
 
 
+class AlbaWageRealTextTest(unittest.TestCase):
+    """2026-12-25 게시판에 실제로 있던 급여 문구"""
+
+    def shown(self, wage, title="알바 구합니다"):
+        r = jbnu_scraper.parse_wage_and_work_condition("가게", title, wage, "평일")
+        return r["wage_type"], r["wage_display"], r["sort_wage"]
+
+    def test_yearly_pay_and_honorarium_are_not_hourly(self):
+        self.assertEqual(self.shown("연봉 3200~40000"), ("negotiable", "연봉 3200~40000", 0))
+        self.assertEqual(self.shown("30,000", "전북대학교병원)) 연구참여자 모집합니다./20분/사례비3만원"), ("negotiable", "사례비 30,000원", 0))
+        self.assertEqual(self.shown("건당 5000원")[0], "negotiable")
+
+    def test_meaningless_wage_is_not_shown_as_is_or_made_up(self):
+        # '22'·'.'·'0' 만 적힌 공고: 숫자만 덩그러니 보이거나, 공고에 없는 '면접 후 협의'로 바뀌었어요
+        for wage in ("22", ".", "-", "0", "111", ""):
+            self.assertEqual(self.shown(wage), ("negotiable", "급여 원문 확인", 0), wage)
+        self.assertEqual(self.shown("협의")[1], "급여 협의")
+        self.assertEqual(self.shown("2.800.000")[1], "2.800.000")
+        self.assertEqual(self.shown("350")[1], "350 (단위는 원문 확인)")  # 월 350만원일 듯하지만 공고엔 단위가 없어요
+
+    def test_monthly_range_shows_both_ends(self):
+        self.assertEqual(self.shown("월 200~350만원"), ("monthly", "월 2,000,000원 ~ 3,500,000원", 2000000))
+        self.assertEqual(self.shown("250만원 ~"), ("monthly", "월 2,500,000원 이상", 2500000))
+        self.assertEqual(self.shown("270만원"), ("monthly", "월 2,700,000원", 2700000))
+
+    def test_several_amounts_are_shown_as_written(self):
+        self.assertEqual(self.shown("전임,월 180만원 중등 파트 -월 120만원"), ("monthly", "전임,월 180만원 중등 파트 -월 120만원", 1200000))
+        self.assertEqual(self.shown("180만원, 220만원"), ("monthly", "월 180만원, 220만원", 1800000))
+        self.assertEqual(self.shown("2월까지 15000원 3월부터 17000원"), ("hourly", "2월까지 15000원 3월부터 17000원", 15000))
+
+    def test_hourly_range_and_floor(self):
+        self.assertEqual(self.shown("시급 15,000-20,000 협의"), ("hourly", "시급 15,000원 ~ 20,000원", 15000))
+        self.assertEqual(self.shown("시급 30,000~35,000"), ("hourly", "시급 30,000원 ~ 35,000원", 30000))
+        for raw in ("시급 14000이상 경력제 차등지급", "시급 14,000원~", "14000~추후협의", "시급제 14000원 시작"):
+            self.assertEqual(self.shown(raw), ("hourly", "시급 14,000원 이상", 14000), raw)
+        for raw in ("시급 11,000원 / (장기근무자 장학보조금 지급 월 10만원)", "11,000", "시급: 11,000원", "시급 [11,000원] (주휴수당 별도 지급)", "시간 당 11,000원"):
+            self.assertEqual(self.shown(raw), ("hourly", "시급 11,000원", 11000), raw)
+
+
+class AlbaUnclearAmountTest(unittest.TestCase):
+    """단위 없이 큰 금액만 적힌 글: '100,000'이 '시급 10,000원', 4시간 일의 '40,000'이 '시급 40,000원'으로 보였어요"""
+
+    def test_amount_without_a_unit(self):
+        shown = AlbaWageRealTextTest.shown
+        for raw in ("100,000", "40,000", "50,000원", "130000"):
+            amount = f"{int(raw.strip('원').replace(',', '')):,}원"
+            self.assertEqual(shown(self, raw), ("negotiable", f"{amount} (단위는 원문 확인)", 0), raw)
+        self.assertEqual(shown(self, "시급 40,000원"), ("hourly", "시급 40,000원", 40000))
+        self.assertEqual(shown(self, "30,000"), ("hourly", "시급 30,000원", 30000))
+        self.assertEqual(shown(self, "1회 100,000원")[:2], ("negotiable", "1회 100,000원"))
+
+
+def alba_row(pst_id, title, dday="D-5", wage="시급 11,000원", company="가게"):
+    return (f'<tr class="tr-normal"><td class="td-type-01">{company}</td><td><div class="dday">{dday}</div>'
+            f'<a href="javascript:;" class="title" onclick="pf_DetailMove(\'{pst_id}\')"><font style="display:inline-block;">{title}</font></a>'
+            f'<div class="type-01"><dt>매장</dt><dd>{wage}</dd></div><div class="deadline">2026-12-20</div></td></tr>')
+
+
+class AlbaBoardTest(unittest.TestCase):
+    def scrape(self, pages, **kw):
+        """pages: 쪽 번호 → HTML(또는 예외). 반환: 저장된 목록"""
+        import tempfile
+
+        def fake(req, timeout=0):
+            got = pages.get(int(req.full_url.rsplit("=", 1)[1]), alba_row(999, "지난 글", dday="접수마감"))
+            if isinstance(got, Exception):
+                raise got
+            resp = mock.MagicMock()
+            resp.__enter__.return_value.read.return_value = f"<table>{got}</table>".encode()
+            return resp
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(jbnu_scraper.urllib.request, "urlopen", side_effect=fake), \
+                mock.patch.object(jbnu_scraper, "DATA_DIR", tmp), mock.patch.object(jbnu_scraper, "JBNU_JSON_PATH", os.path.join(tmp, "a.json")):
+            return jbnu_scraper.scrape_jbnu_albas(**kw)["jobs"]
+
+    def test_reads_eight_pages(self):
+        jobs = self.scrape({p: alba_row(p, f"글 {p}") for p in range(1, 12)})
+        self.assertEqual([j["id"] for j in jobs], [str(p) for p in range(1, 9)])
+
+    def test_one_unreadable_page_keeps_the_old_list(self):
+        # 한 쪽만 못 읽어도 목록이 조용히 줄어들어요 → 실패로 보고 예전 파일을 둠
+        with self.assertRaises(jbnu_scraper.AlbaFetchError):
+            self.scrape({1: alba_row(1, "글"), 2: OSError("timeout"), 3: alba_row(3, "글")})
+        # 응답은 왔는데 글이 한 줄도 없는 쪽도 마찬가지 (이 게시판은 끝을 넘긴 쪽 번호에도 마지막 쪽 글을 줘요)
+        with self.assertRaises(jbnu_scraper.AlbaFetchError):
+            self.scrape({1: "", 2: alba_row(2, "글")})
+
+    def test_rows_without_a_readable_deadline(self):
+        rows = alba_row(1, "글") + alba_row(2, "글", dday="") + alba_row(3, "글", dday="D-day") + alba_row(4, "글", dday="접수마감")
+        self.assertEqual([j["id"] for j in self.scrape({1: rows}, max_pages=1)], ["1", "3"])
+        with self.assertRaises(jbnu_scraper.AlbaFetchError):  # 절반 넘게 못 읽으면 글자 깨짐·구조 변경
+            self.scrape({1: alba_row(1, "글") + alba_row(2, "글", dday="??") + alba_row(3, "글", dday="??")}, max_pages=1)
+
+    def test_title_letters_and_category(self):
+        jobs = self.scrape({1: alba_row(1, "&lt;에코시티&gt; 선생님 &#034;급히&#034; 구합니다") + alba_row(2, "[전주 아세안홀] 전시 현장 안내원")
+                            + alba_row(3, "주말 홀서빙 구합니다") + alba_row(4, "레스토랑에서 홀 아르바이트")})
+        self.assertEqual(jobs[0]["title"], '<에코시티> 선생님 "급히" 구합니다')
+        food = jbnu_scraper.CATEGORY_MAP["외식"]["name"]
+        self.assertEqual([j["category_name"] == food for j in jobs], [False, False, True, True])
+
+
 class AlbaFailureTest(unittest.TestCase):
     def test_unreachable_board_raises_and_keeps_file(self):
         with mock.patch.object(jbnu_scraper.urllib.request, "urlopen", side_effect=OSError("down")), \
@@ -123,6 +223,12 @@ class SwunivPeriodTest(unittest.TestCase):
         end = self.period("모집 (~1.15까지)", ref=date(2026, 12, 10))[1]
         self.assertEqual(end, date(2027, 1, 15))
         self.assertEqual(self.period("12.20 ~ 1.10 동계 캠프")[1], date(2027, 1, 10))
+
+    def test_range_without_years_is_the_one_nearest_to_the_post(self):
+        # 1월에 올라온 '12.20 ~ 1.10' 은 이번 겨울 (2028년 1월로 읽어 1년 내내 남았어요)
+        self.assertEqual(self.period("12.20 ~ 1.10", ref=date(2027, 1, 3)), (date(2026, 12, 20), date(2027, 1, 10)))
+        self.assertEqual(self.period("9.1 ~ 2.28", ref=date(2026, 9, 1)), (date(2026, 9, 1), date(2027, 2, 28)))
+        self.assertEqual(self.period("4.27 ~ 12.6", ref=date(2026, 5, 12)), (date(2026, 4, 27), date(2026, 12, 6)))
 
     def test_two_digit_year(self):
         self.assertEqual(self.period("26.10.27(화) ~ 26.11.08(일)"), (date(2026, 10, 27), date(2026, 11, 8)))
@@ -170,6 +276,42 @@ class SwunivFailureTest(unittest.TestCase):
             with self.assertRaises(swuniv_scraper.SwunivFetchError):
                 swuniv_scraper.save_swuniv_programs()
             replace.assert_not_called()
+
+
+class SwunivAlwaysOpenTest(unittest.TestCase):
+    """'상시'라는 말이 있어도 끝 날짜가 적혀 있으면 그 날짜를 따라요"""
+
+    def notices(self, body, title="J-Point 장학생 선발 안내"):
+        posted = datetime.now(swuniv_scraper.KST).date() - timedelta(days=24)
+        board = f'<table><tbody><tr><td>1</td><td><a href="https://swuniv.jbnu.ac.kr/main/jbnusw?gc=605XOAS&do=view&bwrite_id=T1">{title}</a></td><td>a</td><td>b</td><td>{posted:%Y.%m.%d}</td></tr></tbody></table>'
+        view = f'<div class="board_view"><div class="content_wrap">{body}</div></div>'
+        with mock.patch.object(swuniv_scraper, "safe_fetch", side_effect=lambda u: view if "do=view" in u else board):
+            return swuniv_scraper.fetch_swuniv_notices(max_pages=1)
+
+    def test_end_date_wins_over_the_word(self):
+        today = datetime.now(swuniv_scraper.KST).date()
+        past, future = today - timedelta(days=19), today + timedelta(days=9)
+        self.assertEqual(self.notices(f"포인트 신청: 상시 신청 (~{past.month}. {past.day}. 마감) 장학생 신청: {past.month}. 1. ~ {past.month}. {past.day}."), [])
+        self.assertEqual(self.notices(f"모집시기 : 상시 운영기간 : {past:%Y. %m. %d.} ~ {past:%Y. %m. %d.}"), [])
+        [n] = self.notices(f"상시 모집 (운영기간 {past:%Y. %m. %d.} ~ {future:%Y. %m. %d.})")
+        self.assertEqual((n["days_left"], n["deadline_date"]), (9, future.isoformat()))
+
+    def test_other_ranges_in_the_text_are_not_the_deadline(self):
+        # '평점 3.0 ~ 4.5'가 4월 5일 마감이 되고, 지난 학기 '인정기간'이 있으면 상시 모집 글이 사라졌어요
+        for text in ("평점 3.0 ~ 4.5 이상", "활동 인정기간 2026.3.2 ~ 2026.8.31", "활동 인정 기간: 2026. 3. 2. ~ 2026. 8. 31.", "학점 2.5 ~ 4.5 우대", "Python 버전 3.8 ~ 3.12"):
+            [n] = self.notices(f"상시 모집 중입니다. {text}")
+            self.assertEqual((n["status"], n["deadline_date"]), ("상시접수", "상시모집"), text)
+
+    def test_unknown_fields_are_not_made_up(self):
+        # 그림이 없는 공지에 다른 대회(자율주행 경진대회) 포스터가, 장소에는 '전북대학교 / 온라인'이 붙었어요
+        end = datetime.now(swuniv_scraper.KST).date() + timedelta(days=9)
+        [n] = self.notices(f"신청기간: ~ {end:%Y. %m. %d.}")
+        self.assertEqual((n["thumbnail"], n["location"], n["capacity"], n["activity_period"]), ("", "-", "-", "-"))
+        self.assertIn(f"{end:%m.%d}", n["apply_period"])
+
+    def test_really_always_open_stays(self):
+        [n] = self.notices("상시 모집 중입니다. 언제든 신청하세요")
+        self.assertEqual((n["status"], n["days_left"]), ("상시접수", 999))
 
 
 class SwunivThumbnailTest(unittest.TestCase):

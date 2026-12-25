@@ -63,8 +63,12 @@ class YooshinTest(unittest.TestCase):
         with self.assertRaises(career_sites.ParseError):  # 줄은 있는데 날짜를 하나도 못 읽으면 구조가 바뀐 것
             career_sites.parse_yooshin(ys_page(ys_row(1, "경력", "모집중", "도로부", "도로", "상시")), TODAY)
 
-    def test_empty_list_is_fine(self):
-        self.assertEqual(career_sites.parse_yooshin(ys_page(), TODAY), [])
+    def test_list_without_a_readable_row_raises(self):
+        # 마감된 공고까지 늘 보여 주는 게시판이라 한 줄도 없으면 구조 변경·글자 깨짐
+        for parse, page in ((career_sites.parse_yooshin, ys_page()), (career_sites.parse_kict, kict_page()),
+                            (career_sites.parse_kecc, kecc_page()), (career_sites.parse_saman, saman_page())):
+            with self.assertRaises(career_sites.ParseError):
+                parse(page, TODAY)
 
 
 class KictTest(unittest.TestCase):
@@ -92,7 +96,7 @@ class KictTest(unittest.TestCase):
 
 class CollectTest(unittest.TestCase):
     def test_fetch_uses_safe_http_with_host_lock(self):
-        r = mock.Mock(status_code=200, text=ys_page())
+        r = mock.Mock(status_code=200, text=ys_page(ys_row(148, "경력", "마감", "도로부", "도로 경력직", "2026.07.06 ~ 2026.10.30")))
         with mock.patch.object(career_sites.safe_http, "fetch", return_value=r) as f:
             self.assertEqual(career_sites.collect_yooshin(TODAY), [])
         self.assertEqual(f.call_args.kwargs["hosts"], {"www.yooshin.com"})
@@ -168,7 +172,7 @@ class SamanTest(unittest.TestCase):
             career_sites.parse_saman(saman_page(saman_row(1, "신입", "진행중", "")), TODAY)
 
     def test_collect_reads_utf8(self):
-        r = mock.Mock(status_code=200, text=saman_page())
+        r = mock.Mock(status_code=200, text=saman_page(saman_row(94, "경력사원 모집", "마감", "2019.07.18")))
         with mock.patch.object(career_sites.safe_http, "fetch", return_value=r) as f:
             self.assertEqual(career_sites.collect_saman(TODAY), [])
         self.assertEqual((f.call_args.kwargs["hosts"], r.encoding), ({"www.samaneng.com"}, "utf-8"))

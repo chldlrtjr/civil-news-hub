@@ -33,5 +33,20 @@ class NewYearTest(unittest.TestCase):
         self.assertIn("PAST_YEAR_DETECTED", check(NEW_YEAR, status="상시접수", period="2026.01.27 ~ 12.31 (상시접수)", deadline_date="2026-12-31")[1])
 
 
+class BannedListTest(unittest.TestCase):
+    def blocked(self, title, now):
+        return check(now, title=title, deadline_date="2027-06-30")[1].startswith("BANNED_SIGNATURE")
+
+    def test_ban_for_2026_ends_with_the_year(self):
+        # '2026년 공고 없음'이라서 막은 대회들: 2027년에 정말 열리면 나와야 해요
+        for title in ("2027 스마트건설 챌린지", "2027 LH 국토기술대전", "2027 건설·교통신기술 창작 공모전", "2027 지하안전관리 우수사례 공모전", "2027 삼성 EPC 콘테크 공모전"):
+            self.assertTrue(self.blocked(title, (2026, 12, 31, 23, 0)), title)
+            self.assertFalse(self.blocked(title, NEW_YEAR), title)
+
+    def test_video_contests_stay_blocked(self):
+        for title in ("봄날엔 ai런 공모전", "ZENprep Challenge"):
+            self.assertTrue(self.blocked(title, (2027, 6, 1, 0, 0)), title)
+
+
 if __name__ == "__main__":
     unittest.main()

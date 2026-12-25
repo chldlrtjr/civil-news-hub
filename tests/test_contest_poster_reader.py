@@ -123,6 +123,8 @@ class JbnuPosterFlowTest(unittest.TestCase):
         detail = mock.patch.object(jbnu, "fetch_jbnu_post_detail", return_value=("붙임 포스터 참조", "http://p/x"))
         with board, detail, \
                 mock.patch.object(jbnu, "VERIFIED_JBNU_FACTS", {}), \
+                mock.patch.object(jbnu, "_detail_cache", {}), mock.patch.object(jbnu, "save_detail_cache"), \
+                mock.patch.object(jbnu.safe_http, "size", return_value=2165177), \
                 mock.patch.object(jbnu.contest_poster_reader, "load_cache", return_value={}), \
                 mock.patch.object(jbnu.contest_poster_reader, "save_cache"), \
                 mock.patch.object(jbnu.contest_poster_reader, "load_api_key", return_value="k"), \
@@ -138,6 +140,7 @@ class JbnuPosterFlowTest(unittest.TestCase):
         self.assertEqual((c["deadline_date"], c["deadline_source"]), ("2026-10-25", "poster"))
         self.assertEqual(c["prize"], "장관상 외 총상금 1,300만원")
         self.assertIn("물환경", c["description"])
+        self.assertEqual(c["image_bytes"], 2165177)  # 휴대폰 화면이 1MB 넘는 포스터는 누를 때만 받아요
 
     def test_unverified_poster_is_not_shown(self):
         result, _ = self.run_fetch([item("1", "(기관) 어떤 공모전 안내")], lambda *a: None)

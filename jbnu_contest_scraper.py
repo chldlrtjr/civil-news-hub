@@ -440,8 +440,11 @@ def scrape_jbnu_board(base_url: str, menu_id: int, keywords: list, max_pages: in
             if not soup.select_one("table tbody"):
                 print(f"⚠️ [JBNU Scraper] {base_url} (menu={menu_id}, kw='{kw}') 페이지 {page}: 게시판 표 없음")
                 continue
-            ok_requests += 1
             rows = soup.select("table tbody tr")
+            if not any(tr.select_one("td.td-title a.title") for tr in rows):
+                print(f"⚠️ [JBNU Scraper] {base_url} (menu={menu_id}, kw='{kw}') 페이지 {page}: 제목 줄 없음")
+                continue
+            ok_requests += 1
             for tr in rows:
                 title_a = tr.select_one("td.td-title a.title")
                 if not title_a:
@@ -562,6 +565,18 @@ def fetch_jbnu_post_detail(pst_id: str, read=_read_post_detail) -> tuple:
 
 def extract_jbnu_poster_image(pst_id: str) -> str:
     return fetch_jbnu_post_detail(pst_id)[1]
+
+
+def poster_bytes(pst_id: str, url: str) -> int:
+    """포스터 파일 크기. 휴대폰 화면이 1MB 넘는 그림은 누를 때만 받게 카드에 적어요. 글마다 하루 한 번만 묻고, 모르면 0(다음 회차에 다시)"""
+    hit = _load_detail_cache().get(pst_id, {})
+    if not hit.get("poster_bytes"):
+        try:
+            hit["poster_bytes"] = safe_http.size(
+                url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}, timeout=8, hosts=safe_http.JBNU_HOSTS)
+        except Exception as e:
+            print(f"⚠️ [JBNU Poster] {pst_id} 포스터 크기 확인 실패: {e}")
+    return hit.get("poster_bytes", 0)
 
 
 # 날짜 표기: '2026년 11월 4일', '2026. 11. 4.', '2026-11-04', '11월 4일', '11/4', '11.4.' (+ 선택적 요일 괄호)
@@ -741,7 +756,7 @@ def build_poster_contest(item: dict, poster: str, info: dict) -> dict:
 def repost_key(title: str) -> str:
     """'(전주시도시재생센터) …' / '(전주시도시재생지원센터) …'처럼 머리말만 다른 재공지를 같은 글로 묶는 키"""
     t = re.sub(r"^\s*(?:[(\[][^)\]]*[)\]]\s*)+", "", title)
-    t = re.sub(r"\(?(?:재공고|기간\s*연장|마감\s*연장)\)?", "", t)
+    t = re.sub(r"\(?(?:재공고|기간\s*연장|마감\s*연장)\)?|재(?=안내)", "", t)
     return re.sub(r"[^0-9a-z가-힣]", "", t.lower())
 
 
@@ -804,6 +819,8 @@ def fetch_jbnu_contest_notices(max_pages: int = 1, previous: list = ()) -> list:
         all_discovered.extend(items)
     if total_ok == 0:
         raise JbnuFetchError("전북대 공지 게시판 검색 요청이 모두 실패했습니다")
+    if not all_discovered:
+        raise JbnuFetchError("공모전으로 검색했는데 공모전 제목이 하나도 없습니다 — 글자 깨짐·구조 변경 의심")
 
     valid_contests = []
     processed_ids = set()
@@ -883,6 +900,10 @@ def fetch_jbnu_contest_notices(max_pages: int = 1, previous: list = ()) -> list:
         if is_contest_title(c.get("title", "")) and contest_validator.validate_contest(c)[0]:
             print(f"  📌 [이어 싣기] {c['title']} (마감: {c['deadline_date']})")
             valid_contests.append(c)
+
+    for c in valid_contests:
+        if c.get("image"):
+            c["image_bytes"] = poster_bytes(c["id"].replace("campus-", ""), c["image"])
 
     try:
         contest_poster_reader.save_cache(poster_cache)

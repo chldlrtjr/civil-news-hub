@@ -7,6 +7,7 @@
 - 디자인 3: 핀터레스트형 워커스 매소너리 보드 및 스마트 월 수입 자동 계산기 지원
 """
 
+import html as html_lib
 import os
 import re
 import sys
@@ -32,7 +33,7 @@ CATEGORY_MAP = {
 def clean_text(text):
     if not text:
         return ""
-    text = re.sub(r'<[^>]+>', '', text)
+    text = html_lib.unescape(re.sub(r'<[^>]+>', '', text))
     text = re.sub(r'\s+', ' ', text)
     return text.strip()
 
@@ -159,6 +160,20 @@ def parse_wage_and_work_condition(company, title, wage_str, work_time_str):
     tm = clean_text(work_time_str)
     # hourly_wage: 공고에 시급이 적힌 경우에만 값이 있고, 일급·월급·협의는 0 (임의 환산 금지)
 
+    # 0. 시급·일급·월급이 아닌 돈(연봉·건당·사례비)은 바꾸지 않고 적힌 그대로
+    honorarium = "사례비" in t and re.fullmatch(r'([\d,]+)\s*원?', w)
+    if honorarium or re.search(r'연봉|건당|회당|사례비|총액', w):
+        shown = f"사례비 {honorarium.group(1)}원" if honorarium else w
+        return {
+            "wage_type": "negotiable",
+            "wage_display": shown,
+            "pay_badge": "급여 원문 확인",
+            "pay_highlight": shown,
+            "pay_subtext": f"근무시간: {tm}" if tm and tm not in [".", "0"] else "원문에서 확인",
+            "sort_wage": 0,
+            "hourly_wage": 0
+        }
+
     # 1. 명시적 일급/일당
     daily_m = re.search(r'(?:일급|일당)\s*([\d,]+)\s*(만)?원?', w + " " + t)
     if daily_m:
@@ -203,13 +218,33 @@ def parse_wage_and_work_condition(company, title, wage_str, work_time_str):
             "hourly_wage": 0
         }
 
+    # '월 200~350만원'은 양쪽을, '180만원, 220만원'처럼 여러 금액이면 적힌 그대로 (순서는 낮은 금액으로)
+    man_range = re.search(r'(\d{2,3})\s*(?:만\s*원?)?\s*[~\-]\s*(\d{2,3})\s*만', w)
+    man_all = [int(n.replace(',', '')) for n in re.findall(r'(\d[\d,]*)\s*만\s*원?', w)]
+    if man_range and 50 <= int(man_range.group(1)) < int(man_range.group(2)):
+        man_low, man_shown = int(man_range.group(1)), f"월 {int(man_range.group(1)) * 10000:,}원 ~ {int(man_range.group(2)) * 10000:,}원"
+    elif len(man_all) > 1 and min(man_all) >= 50:
+        man_low, man_shown = min(man_all), w if "월" in w else f"월 {w}"
+    else:
+        man_low = 0
+    if man_low:
+        return {
+            "wage_type": "monthly",
+            "wage_display": man_shown,
+            "pay_badge": "💼 전임·월급제",
+            "pay_highlight": man_shown,
+            "pay_subtext": f"근무시간: {tm}" if tm and tm not in [".", "0"] else "근무시간 협의",
+            "sort_wage": man_low * 10000,
+            "hourly_wage": 0
+        }
+
     monthly_man_m = re.search(r'(?:월\s*|월급\s*|전임\s*)?([\d,]+)\s*만\s*원?', w)
     if not monthly_man_m and any(k in w for k in ["월", "전임", "150만원", "120만원"]):
         monthly_man_m = re.search(r'([\d,]+)\s*만\s*원?', w)
 
     if monthly_man_m and int(monthly_man_m.group(1).replace(',', '')) >= 50:
         val = int(monthly_man_m.group(1).replace(',', '')) * 10000
-        suffix = " 이상" if "이상" in w else ""
+        suffix = " 이상" if "이상" in w or w.endswith("~") else ""
         return {
             "wage_type": "monthly",
             "wage_display": f"월 {val:,}원{suffix}",
@@ -237,10 +272,9 @@ def parse_wage_and_work_condition(company, title, wage_str, work_time_str):
 
     # 6. 시급제
     # 범위 시급: 10500~13000, 11000, 13000, 15000~17000
-    range_m = re.search(r'([\d,]{4,6})\s*[~,]\s*([\d,]{4,6})', w)
-    if range_m:
-        min_v = int(range_m.group(1).replace(',', ''))
-        max_v = int(range_m.group(2).replace(',', ''))
+    range_m = re.search(r'([\d,]{4,6})\s*원?\s*[~,\-]\s*([\d,]{4,6})', w)
+    min_v, max_v = (int(n.replace(',', '')) for n in range_m.groups()) if range_m else (0, 0)
+    if 9000 <= min_v < max_v <= 100000:
         sub = f"근무시간: {tm}" if tm and tm not in [".", "0"] else "파트타임 알바"
         return {
             "wage_type": "hourly",
@@ -253,7 +287,7 @@ def parse_wage_and_work_condition(company, title, wage_str, work_time_str):
         }
 
     # 점 표기 시급: 시급 13.000부터
-    dot_hourly_m = re.search(r'시급\s*([\d.]+)', w)
+    dot_hourly_m = re.search(r'시급\s*(\d+\.\d{3})', w)
     if dot_hourly_m:
         cleaned_num = dot_hourly_m.group(1).replace('.', '')
         if cleaned_num.isdigit() and 9000 <= int(cleaned_num) <= 50000:
@@ -270,28 +304,36 @@ def parse_wage_and_work_condition(company, title, wage_str, work_time_str):
                 "hourly_wage": val
             }
 
-    # 단일 시급: 시급 13000원, 10302 원, 10400, 12,000 등
-    hourly_m = re.search(r'(?:시급\s*)?([\d,]{4,6})\s*원?', w)
+    # 단일 시급: 시급 13000원, 10302 원, 10400, 12,000 등. 시급이라는 말 없이 3만 원이 넘으면 하루·한 번 값일 수 있어 시급으로 부르지 않아요
+    hourly_m = re.search(r'(?:시급\s*)?(?<![\d,])([\d,]{4,6})(?![\d,])\s*원?', w)
     if hourly_m:
         val = int(hourly_m.group(1).replace(',', ''))
-        if 9000 <= val <= 50000:
+        if 9000 <= val <= (50000 if re.search(r'시급|시간\s*당', w) else 30000):
             sub = f"근무시간: {tm}" if tm and tm not in [".", "0"] else "파트타임 알바"
             if "주25시간" in w:
                 sub = "주 25시간 근무 (주 375,000원)"
+            amounts = {int(n.replace(',', '')) for n in re.findall(r'(?<![\d,])\d[\d,]{3,5}(?![\d,])', w)}
+            if len({n for n in amounts if 9000 <= n <= 50000}) > 1:
+                shown = w  # '2월까지 15000원 3월부터 17000원'
+            else:
+                shown = f"시급 {val:,}원" + (" 이상" if re.match(r'\s*(?:이상|부터|~|시작|출발)', w[hourly_m.end():]) else "")
             return {
                 "wage_type": "hourly",
-                "wage_display": f"시급 {val:,}원",
+                "wage_display": shown,
                 "pay_badge": "⏱️ 시급제 알바",
-                "pay_highlight": f"시급 {val:,}원",
+                "pay_highlight": shown,
                 "pay_subtext": sub,
                 "sort_wage": val,
                 "hourly_wage": val
             }
 
     # 7. 협의 또는 면접 후 결정
-    clean_w = w if w and w not in [".", "-", "0", "111", "협의"] else "면접 후 협의"
-    if clean_w == "차등지급":
-        clean_w = "경력별 차등지급"
+    clean_w = {"협의": "급여 협의", "차등지급": "경력별 차등지급"}.get(w, w)
+    bare = re.fullmatch(r'\W*(\d{0,3})\W*', w)  # 비었거나 '.', '0', '22', '350' 처럼 단위가 없는 것
+    if bare:
+        clean_w = f"{w} (단위는 원문 확인)" if int(bare[1] or 0) >= 150 else "급여 원문 확인"
+    elif plain_m:
+        clean_w = f"{int(plain_m.group(1).replace(',', '')):,}원 (단위는 원문 확인)"
     return {
         "wage_type": "negotiable",
         "wage_display": clean_w,
@@ -303,7 +345,7 @@ def parse_wage_and_work_condition(company, title, wage_str, work_time_str):
     }
 
 class AlbaFetchError(Exception):
-    """아르바이트 게시판을 한 페이지도 읽지 못했을 때 (기존 데이터 유지)"""
+    """아르바이트 게시판을 읽지 못했을 때 (기존 데이터 유지)"""
 
 
 def deadline_from_dday(dday, today):
@@ -324,17 +366,16 @@ def infer_work_date(month, day, reg_dt):
     return d
 
 
-def scrape_jbnu_albas(max_pages=2):
-    """전북대 아르바이트 게시판 크롤링 및 데이터 정제 (한 페이지도 못 읽으면 AlbaFetchError)"""
+def scrape_jbnu_albas(max_pages=8):
+    """전북대 아르바이트 게시판 크롤링 및 데이터 정제 (한 쪽이라도 못 읽으면 AlbaFetchError: 그 쪽 글만 조용히 빠지지 않게).
+    8쪽은 최근 17일쯤 (2026-12-25: 열린 글 93건, 2쪽까지는 30건)"""
     base_url = "https://www.jbnu.ac.kr/web/unvrslife/square/sub02/1.do"
     kst = timezone(timedelta(hours=9))
     today = datetime.now(kst).date()
 
     all_jobs = []
     seen_ids = set()
-    ok_pages = 0
-    rows_seen = 0  # 마감 글까지 센 게시판 행 수: 열렸는데 0이면 사이트 구조가 바뀐 것
-    closed_count = 0
+    rows_seen = closed_count = unknown = 0  # rows_seen: 마감 글까지 센 게시판 줄 수
 
     for page in range(1, max_pages + 1):
         url = f"{base_url}?pageIndex={page}"
@@ -345,15 +386,12 @@ def scrape_jbnu_albas(max_pages=2):
             with urllib.request.urlopen(req, timeout=12) as resp:
                 html = resp.read().decode("utf-8", errors="ignore")
         except Exception as e:
-            print(f"⚠️ [JBNU Alba] 페이지 {page} 수집 실패: {e}")
-            break
-        ok_pages += 1
+            raise AlbaFetchError(f"전북대 아르바이트 게시판 {page}쪽을 읽지 못했습니다 — 기존 데이터를 유지합니다: {e}") from e
 
         table_m = re.findall(r'<table.*?</table>', html, re.DOTALL)
-        if not table_m:
-            continue
-
-        trs = re.findall(r'<tr class="tr-normal".*?</tr>', table_m[0], re.DOTALL)
+        trs = re.findall(r'<tr class="tr-normal".*?</tr>', table_m[0], re.DOTALL) if table_m else []
+        if not trs:  # 끝을 넘긴 쪽 번호에도 마지막 쪽 글을 주는 게시판이라, 빈 쪽은 점검이나 구조 변경이에요
+            raise AlbaFetchError(f"게시판 {page}쪽은 열렸지만 글이 하나도 없습니다(사이트 구조 변경·점검 의심) — 기존 데이터를 유지합니다")
         rows_seen += len(trs)
         for tr in trs:
             # 고유 번호
@@ -380,6 +418,9 @@ def scrape_jbnu_albas(max_pages=2):
             dday_m = re.search(r'<div class="dday">\s*(.*?)\s*</div>', tr, re.DOTALL)
             dday = clean_text(dday_m.group(1)) if dday_m else "접수중"
             dday = re.sub(r'\s+', '', dday)
+            if not re.fullmatch(r'D-?\d+|D-?day|.*마감.*', dday, re.I):
+                unknown += 1  # 마감 표시를 못 읽은 줄은 언제까지인지 몰라서 싣지 않아요
+                continue
 
             # 카테고리
             cat_m = re.search(r'<div class="type-01">\s*<dt>(.*?)</dt>', tr, re.DOTALL)
@@ -389,7 +430,7 @@ def scrape_jbnu_albas(max_pages=2):
             category_info = CATEGORY_MAP.get(raw_cat, CATEGORY_MAP["기타"])
             if "어학원" in company or "학원" in company or "과외" in title or "수학" in title or "영어" in title:
                 category_info = CATEGORY_MAP["교육"]
-            elif "카페" in company or "바리스타" in title or "홀" in title:
+            elif "카페" in company or "바리스타" in title or re.search(r"(?<![가-힣])홀", title):  # '아세안홀'은 아님
                 category_info = CATEGORY_MAP["외식"]
             elif "센터" in company or "산학" in company or "연구" in title or "행정" in title:
                 category_info = CATEGORY_MAP["사무"]
@@ -496,11 +537,8 @@ def scrape_jbnu_albas(max_pages=2):
             }
             all_jobs.append(job_entry)
 
-    # 게시판을 한 페이지도 못 읽었으면 기존 데이터 유지 + 실패 처리 (cron 알림)
-    if ok_pages == 0:
-        raise AlbaFetchError("전북대 아르바이트 게시판에 접속하지 못했습니다 — 기존 데이터를 유지합니다")
-    if rows_seen == 0:
-        raise AlbaFetchError("게시판은 열렸지만 글 목록을 하나도 찾지 못했습니다(사이트 구조 변경·점검 의심) — 기존 데이터를 유지합니다")
+    if unknown * 2 > rows_seen:
+        raise AlbaFetchError(f"글 {rows_seen}줄 중 {unknown}줄의 마감 표시를 못 읽었습니다(글자 깨짐·구조 변경 의심) — 기존 데이터를 유지합니다")
     if closed_count:
         print(f"  [-] 접수 마감 공고 {closed_count}건 제외")
 

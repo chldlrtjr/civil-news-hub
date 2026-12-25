@@ -188,6 +188,9 @@
   // 지난 일정은 숨기고 가까운 순. 예정은 그 달 어느 날일지 몰라 그 달 맨 앞에 둬요
   const isMonth = (s) => /^\d{4}-\d{2}$/.test(s || '');
   const examKey = (x) => (isDate(x.date) ? x.date : isMonth(x.month) ? x.month + '-00' : '');
+  // 접수 기간 글에 마감일이 이미 적혀 있는지: 공모전 기간은 끝 날짜에 연도가 없어서('… ~ 01.08') 월·일로도 봐요
+  const periodSaysDeadline = (period, date) => !!period && (!isDate(date) || period.includes(date.replace(/-/g, '.'))
+    || (period.includes('~') && period.split('~').pop().includes(date.slice(5).replace('-', '.'))));
   const examOpen = (x, today) => (isDate(x.date) ? (isDate(x.end) ? x.end : x.date) >= today : isMonth(x.month) && x.month >= today.slice(0, 7));
   const examList = (list, today) => (list || []).filter((x) => examOpen(x, today)).sort((a, b) => (examKey(a) < examKey(b) ? -1 : examKey(a) > examKey(b) ? 1 : 0));
   function examLabel(x, today) {
@@ -254,7 +257,7 @@
   }
 
   const API = { loginAllowed, relTime, ddayLabel, dateLabel, scheduleItems, urgentFallback, INTEREST_GROUPS, hasInterests, freshItems, rememberSeen, readJSON, isPhone, monthGrid, shiftMonth, weekdayOf,
-    isDate, ddayOf, contestList, jobList, examList, examLabel, albaList, newsList, countBy, searchAll, savedList,
+    isDate, periodSaysDeadline, ddayOf, contestList, jobList, examList, examLabel, albaList, newsList, countBy, searchAll, savedList,
     calEvent, calNextDay, calIcs, calGoogleUrl, inAppBrowser };
   if (typeof module !== 'undefined' && module.exports) module.exports = API;
   else window.CNHv2 = API;

@@ -127,7 +127,7 @@ def fetch_contestkorea(keep, label: str, source: str) -> list:
     today = datetime.now(KST).date()
     results, seen = [], set()
     for code, cat_label, max_pages in CATEGORIES:
-        empty_streak = 0
+        empty_streak = opened = 0
         for page in range(1, max_pages + 1):
             try:
                 html = _get(code, page)
@@ -144,6 +144,7 @@ def fetch_contestkorea(keep, label: str, source: str) -> list:
                 break  # 마지막 쪽 다음
             # shortcut: 열린 공모전이 없는 쪽이 두 번 이어지면 그만 읽음, 오래 열린 공모전이 더 뒤에 있으면 놓칠 수 있음
             empty_streak = 0 if items else empty_streak + 1
+            opened += len(items)
             for c in items:
                 if c["id"] in seen or not keep(c):
                     continue
@@ -152,6 +153,8 @@ def fetch_contestkorea(keep, label: str, source: str) -> list:
                 results.append(c)
             if empty_streak >= 2:
                 break
+        if not opened:  # 분야 전체에 접수 중인 것이 하나도 없는 날은 없어요
+            raise ContestKoreaFetchError(f"{cat_label}: 접수 중인 줄을 하나도 못 읽음 — 상태 글자·페이지 구조 변경 의심")
     print(f"🎯 [콘테스트코리아] {label} 접수중 공모전 {len(results)}건")
     return results
 

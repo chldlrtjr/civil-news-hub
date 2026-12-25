@@ -1,7 +1,7 @@
 import os
 import sys
 import unittest
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -28,6 +28,21 @@ class CollectSourceTest(unittest.TestCase):
         with mock.patch.object(job_scraper, "load_api_key", return_value=""), \
                 mock.patch.object(job_scraper, "load_previous_jobs", return_value=[]):
             self.assertTrue(job_scraper.collect_source("고용24 공채속보", "WORK24_API_KEY", lambda k: [])[1])
+
+    def test_open_postings_vanishing_at_once_is_a_failure(self):
+        # API 가 갑자기 0건을 주면(점검·형식 변경) 채용 화면이 조용히 비었어요
+        day = lambda n: (datetime.now(timezone(timedelta(hours=9))) + timedelta(days=n)).strftime("%Y-%m-%d")  # noqa: E731
+
+        def collect(open_count, ended=0, undated=0):
+            prev = [{"id": f"o{i}", "deadline_date": day(3)} for i in range(open_count)] + [{"id": f"e{i}", "deadline_date": day(-1)} for i in range(ended)]
+            prev += [{"id": f"u{i}", "deadline_date": ""} for i in range(undated)]
+            with mock.patch.object(job_scraper, "load_previous_jobs", return_value=prev), mock.patch.object(job_scraper.fail_alert, "report"):
+                jobs, failed = job_scraper.collect_source("기관 페이지", None, lambda k: [])
+            return len(jobs), failed
+        self.assertEqual(collect(3), (3, True))
+        self.assertEqual(collect(2), (0, False))
+        self.assertEqual(collect(1, ended=5), (0, False))
+        self.assertEqual(collect(0, undated=5), (0, False))  # 마감일 없는 공고는 정상으로 모두 닫혔을 수 있어요
 
     def test_failed_sources_in_result(self):
         results = {"고용24 공채속보": ([], True), "유신 채용 페이지": ([], True)}

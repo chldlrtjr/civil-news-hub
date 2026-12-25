@@ -98,8 +98,8 @@ def parse_yooshin(text, today):
         jobs.append(_job(YOOSHIN, f"yooshin-{sn}", "유신", "engineering", title, start, end,
                          f"https://www.yooshin.com/career/opportunities/{sn}", career,
                          fields=[dept] if dept else [], tags=[kind] if kind else [], company_type="설계·엔지니어링"))
-    if rows and not read:
-        raise ParseError("유신 공고 줄은 있는데 접수 기간을 하나도 못 읽었어요")
+    if not read:  # 마감된 공고까지 늘 보여 주는 게시판이라 한 줄도 못 읽으면 구조가 바뀐 것
+        raise ParseError("유신 공고 목록에서 접수 기간을 하나도 못 읽었어요")
     return jobs
 
 
@@ -127,8 +127,8 @@ def parse_kict(text, today):
         jobs.append(_job(KICT, f"kict-{sn.group(1)}", "한국건설기술연구원", "public", title, start, end,
                          KICT_VIEW.format(sn.group(1)), "인턴" if intern else "신입·경력",
                          tags=["연수직"] if "연수직" in title else [], company_type="정부출연연구기관"))
-    if rows and not read:
-        raise ParseError("한국건설기술연구원 공고 줄은 있는데 공고기간을 하나도 못 읽었어요")
+    if not read:  # 마감된 공고까지 늘 보여 주는 게시판이라 한 줄도 못 읽으면 구조가 바뀐 것
+        raise ParseError("한국건설기술연구원 공고 목록에서 공고기간을 하나도 못 읽었어요")
     return jobs
 
 
@@ -159,8 +159,8 @@ def parse_kecc(text, today):
                          f"https://recruit.kecc.co.kr/sub/apply/view.php?idx={sn}",
                          "인턴" if "인턴" in title else (kind or "신입·경력"), fields=civil,
                          tags=[kind] if kind else [], company_type="설계·엔지니어링"))
-    if rows and not read:
-        raise ParseError("한국종합기술 공고 줄은 있는데 공고기간을 하나도 못 읽었어요")
+    if not read:  # 마감된 공고까지 늘 보여 주는 게시판이라 한 줄도 못 읽으면 구조가 바뀐 것
+        raise ParseError("한국종합기술 공고 목록에서 공고기간을 하나도 못 읽었어요")
     return jobs
 
 
@@ -184,8 +184,8 @@ def parse_saman(text, today):
         career = "신입·경력" if "신입" in title and "경력" in title else ("경력" if "경력" in title else "신입")
         jobs.append(_job(SAMAN, f"saman-{sn}", "삼안", "engineering", title, "", end,
                          f"https://www.samaneng.com/board/recruit2/{sn}.html", career, company_type="설계·엔지니어링"))
-    if rows and not read:
-        raise ParseError("삼안 공고 줄은 있는데 마감일을 하나도 못 읽었어요")
+    if not read:  # 마감된 공고까지 늘 보여 주는 게시판이라 한 줄도 못 읽으면 구조가 바뀐 것
+        raise ParseError("삼안 공고 목록에서 마감일을 하나도 못 읽었어요")
     return jobs
 
 

@@ -158,11 +158,11 @@ def devevent_item(title, link, tags, organizer, apply_line, event_line, sec_year
 
 
 def parse_devevent_readme(text: str) -> list:
-    """README 마크다운 → 대회·해커톤 공모전 dict 목록. 월 섹션이 하나도 없으면 형식 변경으로 보고 None"""
+    """README 마크다운 → 대회·해커톤 공모전 dict 목록. 월 섹션이나 행사 줄이 하나도 없으면 형식 변경으로 보고 None"""
     items = []
     sec = None
     cur = None
-    found_section = False
+    found_section = seen_item = False
 
     def flush():
         if cur and sec:
@@ -181,6 +181,7 @@ def parse_devevent_readme(text: str) -> list:
             continue
         m = ITEM_RE.match(line.strip()) if line.startswith("- __[") else None
         if m:
+            seen_item = True
             flush()
             cur = {"title": m.group(1), "link": m.group(2), "tags": [], "organizer": "", "apply": "", "event": ""}
             continue
@@ -199,7 +200,7 @@ def parse_devevent_readme(text: str) -> list:
             flush()
             cur = None
     flush()
-    return items if found_section else None
+    return items if found_section and seen_item else None
 
 
 def fetch_devevent_contests() -> list:

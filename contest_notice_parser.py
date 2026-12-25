@@ -272,6 +272,7 @@ MANUAL_CONTESTS = [
         "is_active": True
     },
     # 국가철도공단 철도 유휴부지 활용사업 민간제안 공모
+    # 2026-12-25 내림: 응모 대상이 지방자치단체·민간 개발 제안자(기업)라 학생이 낼 수 없어요
     {
         "source": "manual",
         "source_name": "공식 홈페이지",
@@ -320,7 +321,7 @@ MANUAL_CONTESTS = [
         "contact": "국가철도공단 자산운영처 유휴부지개발부 (042-607-4235)",
         "description": "철도 폐선부지, 복합역사 하부공간 및 선로 유휴부지를 활용한 주민친화 공간 조성 및 스마트 인프라 개발 제안 공모",
         "link": "https://www.kr.or.kr/boardCnts/view.do?boardID=52&boardSeq=1122113",
-        "is_active": True
+        "is_active": False
     }
 ]
 

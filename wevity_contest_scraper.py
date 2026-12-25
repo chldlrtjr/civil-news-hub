@@ -38,7 +38,7 @@ CATEGORIES = [
 CIVIL_KEYWORDS = re.compile(
     r"토목|건설|(?<!도)시공|인프라|도로|교량|터널|철도|지하철|항만|수자원|하천|댐|상하수도|상수도|하수도|"
     r"지반|측량|교통|방재|재난|경관|BIM|스마트\s*(?:시티|도시)|도시\s*(?:계획|재생|설계)|국토|"
-    r"토지주택|주택도시|농어촌공사|K-?water|"
+    r"토지주택|주택도시|농어촌공사|K-?water|WATER\s*KOREA|"
     # 토목 취업에 도움되는 건설기술·건설안전·플랜트·공간정보 분야
     r"모듈러|탈현장|OSC|콘테크|스마트\s*건설|디지털\s*트윈|시설물|구조물|내진|플랜트|"
     r"공간정보|GIS|추락|붕괴|중대재해|도시\s*개발|정비사업",
@@ -48,7 +48,7 @@ CIVIL_KEYWORDS = re.compile(
 CIVIL_ORGANIZERS = re.compile(
     r"한국도로공사|국토안전관리원|국가철도공단|한국철도|코레일|수자원공사|K-?water|토지주택공사|\bLH\b|"
     r"국토교통부|국토연구원|건설기술연구원|철도기술연구원|대한토목학회|농어촌공사|건설기술인협회|대한건설협회|"
-    r"국토정보공사|\bLX\b|건설산업연구원|건설공제조합|"
+    r"국토정보공사|\bLX\b|건설산업연구원|건설공제조합|상하수도협회|"
     r"삼성물산|DL이앤씨|포스코이앤씨|SK에코플랜트|HDC현대산업개발",
     re.I,
 )
@@ -97,6 +97,9 @@ def is_idea(contest: dict) -> bool:
     return bool(IDEA_KEYWORDS.search(title) and CONTEST_WORDS.search(title)) and not NON_IDEA_KEYWORDS.search(title)
 
 
+KNOWN_STATES = ("접수중", "마감임박", "접수예정", "마감")
+
+
 class WevityFetchError(Exception):
     """위비티 목록을 하나도 읽지 못했을 때 (네트워크 오류 또는 페이지 구조 변경)"""
 
@@ -112,13 +115,13 @@ def parse_dday(text: str):
 
 
 def parse_list_page(html: str, today: datetime, cidx: int) -> list:
-    """목록 HTML → 공모전 dict 목록. 목록 영역(ul.list)이 없으면 구조 변경으로 보고 None 반환"""
+    """목록 HTML → 공모전 dict 목록. 목록 영역(ul.list)이 없거나 읽을 수 있는 줄이 하나도 없으면 구조 변경으로 보고 None 반환"""
     soup = BeautifulSoup(html, "html.parser")
     ul = soup.select_one("ul.list")
     if ul is None:
         return None
 
-    items = []
+    items, read = [], 0
     for li in ul.find_all("li", recursive=False):
         if "top" in (li.get("class") or []):
             continue  # 표 머리글
@@ -143,6 +146,7 @@ def parse_list_page(html: str, today: datetime, cidx: int) -> list:
         if sub:
             fields = [f.strip() for f in sub.get_text(strip=True).replace("분야 :", "").split(",") if f.strip()]
 
+        read += bool(title and status_text in KNOWN_STATES)
         if status_text not in ("접수중", "마감임박"):
             continue
         days = parse_dday(day_text)
@@ -172,15 +176,70 @@ def parse_list_page(html: str, today: datetime, cidx: int) -> list:
             "image": "",
             "is_active": True,
         })
-    return items
+    return items if read else None
 
 
 DETAIL_CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "wevity_detail_cache.json")
 MAX_DETAIL_FETCH = 15  # 한 회차에 새로 여는 상세 페이지 수 (나머지는 다음 정시 수집에)
 
 
+# 대학생이 낼 수 있는가: 응모대상 칸이 '기타'뿐이면 본문의 자격 문장까지 봐요 ('재학 중인 학·석·박사'처럼 칸에는 안 적힌 것이 있어서)
+OPEN_TARGET = re.compile(r"대학|일반|제한\s*없음|누구나|국민")
+OPEN_BODY = re.compile(r"대학\(?원?\)?생|재학생|휴학생|학\s*[·,]\s*석|일반인|전\s*국민|대한민국\s*국민|이수한\s*누구나")
+_WHO = r"(?:공모|응모|응시|참가|참여|지원|모집)\s*(?:자격|대상)"
+ELIGIBILITY = re.compile(_WHO + r"\s*[:：]\s*([^\n■□◆●○]{4,60})")
+# 자격 문장 안에서 학생도 된다는 말. '서울대학교 학생'은 그 학교만이라 낱말 첫머리의 '대학'만 봐요
+OPEN_WHO = re.compile(r"대학\(?원?\)?생|재\(?휴?\)?학|휴학|학부|일반인|국민|시민|누구나|제한\s*없|(?<![가-힣])대학")
+CLOSED_GROUP = re.compile(r"(?:선생님|교사|교원|초등학생|중학생|고등학생|청소년|임직원|공무원|소상공인|농업인)\s*누구나")
+_CLOCK = r"(?:(오전|오후|낮|밤)\s*)?(\d{1,2})\s*(?::\s*(\d{2})(?::\s*\d{2})?|시(?:\s*(\d{1,2})\s*분)?)"
+
+
+def read_target(cell: str, text: str) -> tuple:
+    """(참가 대상 글, 대학생이 낼 수 있는가). 칸이 비었거나 '기타'뿐이면 본문의 자격 문장으로 정하고, 그것도 없으면 모르는 것이라 빼지 않아요(빈 글 → 화면은 '원문에서 확인')"""
+    if OPEN_TARGET.search(cell):
+        return cell, True
+    flat = re.sub(r"\s+", " ", text)
+    written, only_etc = ELIGIBILITY.search(text), not cell.replace("기타", "").strip(" ,")
+    shown = written.group(1).strip() if written else "" if only_etc else cell
+    if OPEN_BODY.search(flat):
+        return shown, True
+    who = re.search(_WHO + r"([^■□◆●○]{0,80})", flat)
+    if only_etc and (not who or OPEN_WHO.search(CLOSED_GROUP.sub(" ", who.group(1)))):
+        return shown, True
+    return cell, False
+
+
+def _hour(half: str, hour: int):
+    """적힌 시각 → 0~24시. 오전인지 오후인지 모르면('6시까지') None"""
+    if (half == "오후" and hour < 12) or (half == "낮" and hour < 6) or (half == "밤" and 6 <= hour <= 12):
+        return hour + 12
+    if half == "밤" or (not half and 1 <= hour <= 8):
+        return None
+    return 0 if half == "오전" and hour == 12 else hour
+
+
+def find_deadline_time(text: str, end_date: str) -> str:
+    """본문에서 접수 마감 날짜 바로 뒤에 적힌 시각 → 'HH:MM'. 없거나, 값이 여럿이거나, 0시(그날의 시작인지 끝인지 모름)면 ''"""
+    try:
+        _, month, day = (int(x) for x in end_date.split("-"))
+    except ValueError:
+        return ""
+    when = rf"0?{month}\s*(?:월|[./-])\s*0?{day}\s*(?:일|\.)?\s*(?:\([^)]{{1,4}}\))?"
+    found = set()
+    for m in re.finditer(rf"(?<!\d){when}\s*(?:당일\s*)?,?\s*{_CLOCK}\s*(까지|마감|에\s*마감|이전|전까지|[)\]\n]|$)", text):
+        line = text[:m.start()].rsplit("\n", 1)[-1]
+        # 같은 날의 발표·설명회 시각은 마감이 아님. '까지'가 없으면 앞에 기간(~)이나 접수·마감 같은 말이 있어야 함
+        if re.search(r"발표|설명회|본선|예선|시상|행사|심사", line[-20:]) or (
+                not m.group(5).strip(")] \n") and not re.search(r"~|접수|신청|마감|기한|제출|응모|모집", line)):
+            continue
+        hour = _hour(m.group(1), int(m.group(2)))
+        if hour is not None and hour <= 24:
+            found.add("23:59" if hour == 24 else f"{hour:02d}:{int(m.group(3) or m.group(4) or 0):02d}")
+    return found.pop() if len(found) == 1 and "00:00" not in found else ""
+
+
 def parse_detail(html: str, today: date):
-    """상세 HTML → {start_date, end_date, target, prize_total, prize_first, homepage, result_date}. 정보 영역이 없으면 None"""
+    """상세 HTML → {start_date, end_date, deadline_time, target, students, prize_total, prize_first, homepage, result_date}. 정보 영역이 없으면 None"""
     soup = BeautifulSoup(html, "html.parser")
     ul = soup.select_one("ul.cd-info-list")
     if ul is None:
@@ -199,11 +258,15 @@ def parse_detail(html: str, today: date):
         info[key] = a.get("href", "") if key == "홈페이지" and a else li.get_text(" ", strip=True)
     m = re.search(r"(\d{4}-\d{2}-\d{2})\s*~\s*(\d{4}-\d{2}-\d{2})", info.get("접수기간", ""))
     body = soup.select_one("#viewContents")
-    result_date, result_label = find_result_info(body.get_text("\n", strip=True), today) if body else ("", "")
+    text = body.get_text("\n", strip=True) if body else ""
+    result_date, result_label = find_result_info(text, today) if body else ("", "")
+    target, students = read_target(info.get("응모대상", ""), text)
     return {
         "start_date": m.group(1) if m else "",
         "end_date": m.group(2) if m else "",
-        "target": info.get("응모대상", ""),
+        "deadline_time": find_deadline_time(text, m.group(2)) if m else "",
+        "target": target,
+        "students": students,
         "prize_total": info.get("총 상금", ""),
         "prize_first": info.get("1등 상금", ""),
         "homepage": info.get("홈페이지", "") if info.get("홈페이지", "").startswith("http") else "",
@@ -221,10 +284,15 @@ def apply_detail(item: dict, detail: dict) -> str:
         item["deadline_date"] = end
     if end:
         item["deadline_source"] = "wevity_detail"
+    if detail.get("deadline_time"):
+        item["deadline_time"] = detail["deadline_time"]
+    if detail.get("students") is False:
+        item["students"] = False  # contest_scraper 가 목록에서 뺌
     start = detail.get("start_date", "")
     item["start_date"] = start
     if start and item.get("deadline_date"):
-        item["period"] = f"{start.replace('-', '.')} ~ {item['deadline_date'][5:].replace('-', '.')} 마감"
+        end_text = item["deadline_date"][5:].replace("-", ".")
+        item["period"] = f"{start.replace('-', '.')} ~ {end_text} " + (f"({detail['deadline_time']} 마감)" if detail.get("deadline_time") else "마감")
     for key in ("target", "prize_total", "prize_first", "homepage", "result_date", "result_label"):
         if detail.get(key):
             item[key] = detail[key]
@@ -254,11 +322,11 @@ def _get_html(url: str) -> str:
 
 
 def enrich_with_details(items: list, cache: dict, today: date, get_html=_get_html, max_fetch: int = MAX_DETAIL_FETCH) -> list:
-    """오늘 읽은 상세는 캐시를 쓰고, 아니면 새로 연다(한 회차 max_fetch건까지). 반환: 교차 검증 불일치 메시지 목록"""
+    """오늘 읽은 상세는 캐시를 쓰고, 아니면(응모 자격 칸이 없는 예전 캐시도) 새로 연다(한 회차 max_fetch건까지). 반환: 교차 검증 불일치 메시지 목록"""
     notes, fetched = [], 0
     for c in items:
         hit = cache.get(c["id"])
-        if not (hit and hit.get("fetched") == today.isoformat()):
+        if not (hit and hit.get("fetched") == today.isoformat() and "students" in hit["detail"]):
             if fetched >= max_fetch:
                 if not hit:
                     continue

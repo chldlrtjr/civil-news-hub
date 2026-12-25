@@ -88,7 +88,7 @@
     const img = (src, title) => (isWeb(src) ? `<img class="dt-img poster" src="${esc(src)}" alt="${esc(title)} 포스터" loading="lazy" referrerpolicy="no-referrer">` : '');
     const due = (d) => (CNHv2.isDate(d) ? dayText(d) : '상시 모집');
     // 접수 기간 끝날이 마감일이면 '마감' 줄은 겹쳐서 빼요
-    const period = (p, d) => { dl('접수 기간', esc(p)); if (!(p && CNHv2.isDate(d) && p.includes(d.replace(/-/g, '.')))) dl('마감', due(d)); };
+    const period = (p, d) => { dl('접수 기간', esc(p)); if (!CNHv2.periodSaysDeadline(p, d)) dl('마감', due(d)); };
     let meta = '', media = '', lede = '';
     if (kind === 'news') {
       // 기사 사진은 언론사 허락이 없어 보여 주지 않아요(저작권): 제목·출처·원문 링크만
@@ -104,7 +104,7 @@
       period(x.period, x.deadline);
       dl('결과 발표', esc(x.resultLabel || dayText(x.resultDate)));
       dl('시상', [x.award && esc(x.award), x.prize ? `<b class="prize">총 ${x.prize.toLocaleString('ko-KR')}만 원</b>` : ''].filter(Boolean).join(' · '));
-      dl('대상', esc(x.targetText || (x.target || []).join(', '))); dl('출처', esc(x.srcName));
+      dl('대상', esc(x.targetText) || '원문에서 확인해 주세요'); dl('출처', esc(x.srcName));
       if (x.description) lede = `<p class="dt-p">${esc(x.description)}</p>`;
     } else if (kind === 'job') {
       meta = [x.co, x.loc, x.lvl].filter(Boolean).join(' · ');
@@ -127,8 +127,8 @@
       if (x.basis) lede = `<p class="dt-p">${esc(x.basis)}</p>`;
     } else {
       meta = x.kind; media = img(x.image, x.title);
-      dl('활동 기간', esc(x.when)); dl('정원', esc(x.seats));
-      dl('장소', x.location && x.location !== '-' ? esc(x.location) : ''); dl('마감', due(x.deadline_date));
+      period(x.apply, x.deadline_date);
+      dl('활동 기간', esc(x.when)); dl('정원', esc(x.seats)); dl('장소', esc(x.location));
     }
     // 누르는 것은 모두 아래 고정 줄에: 원문 → 도전 목록 → 캘린더
     const acts = [isWeb(x.link) ? `<a class="btn pri" href="${esc(x.link)}" target="_blank" rel="noopener noreferrer">${kind === 'exam' ? '출처 보기' : '원문 보기'}${I.out}</a>` : ''];
@@ -436,7 +436,7 @@
       return;
     }
     const sv = t.closest('[data-save]');
-    if (sv) { const id = sv.dataset.save; saved.has(id) ? saved.delete(id) : saved.add(id); persistSaved(); return; }
+    if (sv) { const id = sv.dataset.save; saved.has(id) ? saved.delete(id) : saved.add(id); persistSaved(id); return; }
     const tr = t.closest('[data-track]');
     if (tr) { const f = findItem(tr.dataset.track); if (f) trackAdd(f.kind, f.item); return; }
     const gc = t.closest('.dt-menu a');

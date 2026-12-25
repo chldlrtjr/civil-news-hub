@@ -133,6 +133,9 @@ class WevityParseTest(unittest.TestCase):
         self.assertTrue(civil("플랜트 엔지니어링 아이디어 경진대회", "OO협회"))
         self.assertTrue(civil("공간정보 활용 경진대회", "한국국토정보공사"))
         self.assertTrue(civil("대학생 아이디어 공모전", "포스코이앤씨"))
+        # 상하수도도 토목 전공 분야: 제목에 토목 단어가 없어서 놓쳤던 논문 공모전 (~2027.1.15, 대학생·대학원생)
+        self.assertTrue(civil("제2회 WATER KOREA 대학(원)생 논문 공모전"))
+        self.assertTrue(civil("대학생 논문 공모전", "한국상하수도협회"))
 
     def test_civil_filter_excludes_pure_design(self):
         """건축/건설 분야라도 순수 건축·공간 디자인 공모전은 제외"""
@@ -158,6 +161,17 @@ class WevityParseTest(unittest.TestCase):
 
     def test_missing_list_means_layout_changed(self):
         self.assertIsNone(wevity.parse_list_page("<html><body>점검중</body></html>", datetime.now(KST), 24))
+
+    def test_list_without_a_readable_row_means_layout_changed(self):
+        # 목록 자리는 그대로인데 상태 글자나 줄 이름만 바뀌면 조용히 0건이 됐어요
+        now = datetime(2026, 10, 28, 9, 0, tzinfo=KST)
+        renamed = WEVITY_HTML
+        for old in ("접수중", "마감임박", "접수예정", ">마감<"):
+            renamed = renamed.replace(old, old.replace("접수", "모집").replace("마감", "종료"))
+        self.assertIsNone(wevity.parse_list_page(renamed, now, 24))
+        self.assertIsNone(wevity.parse_list_page(WEVITY_HTML.replace('class="tit"', 'class="subject"'), now, 24))
+        closed_only = WEVITY_HTML.replace("접수중", "마감").replace("마감임박", "마감").replace("접수예정", "마감")
+        self.assertEqual(wevity.parse_list_page(closed_only, now, 24), [])  # 모두 마감된 쪽은 정상
 
     def test_one_category_failing_fails_whole_fetch(self):
         # 일부만 저장하면 그 분야 공모전이 한 시간 동안 사라졌다 돌아와요 → 실패로 보고 이전 회차 항목을 쓰게
@@ -241,6 +255,8 @@ class DevEventParseTest(unittest.TestCase):
 
     def test_missing_sections_means_format_changed(self):
         self.assertIsNone(it.parse_devevent_readme("# 점검 중"))
+        # 달 제목은 있는데 행사 줄을 하나도 못 읽음 (줄 앞 기호가 바뀐 경우)
+        self.assertIsNone(it.parse_devevent_readme(DEVEVENT_MD.replace("- __[", "* **[")))
 
     def test_it_filter(self):
         def keep(title):
@@ -280,6 +296,12 @@ class JbnuDetailCacheTest(unittest.TestCase):
         self.cache["4"] = {"fetched": "2026-01-01", "body": "정상 본문", "poster": "http://p/4"}
         self.assertEqual(jbnu.fetch_jbnu_post_detail("4", mock.Mock(return_value=("", ""))), ("정상 본문", "http://p/4"))
         self.assertEqual(self.cache["4"]["fetched"], "2026-01-01")  # 다음 회차에 다시 받아요
+
+    def test_poster_size_is_asked_once_a_day_and_again_when_unknown(self):
+        jbnu.fetch_jbnu_post_detail("1", mock.Mock(return_value=("본문", "http://p/1")))
+        with mock.patch.object(jbnu.safe_http, "size", side_effect=[TimeoutError("t"), 3212224]) as ask:
+            self.assertEqual([jbnu.poster_bytes("1", "http://p/1") for _ in range(3)], [0, 3212224, 3212224])
+        self.assertEqual(ask.call_count, 2)
 
     def test_save_drops_old_entries(self):
         import json
@@ -401,6 +423,114 @@ class SourceFallbackTest(unittest.TestCase):
         self.assertEqual(raw[0]["source"], "manual")
 
 
+class SuddenZeroTest(unittest.TestCase):
+    """접수 중인 것이 여러 건이던 곳이 갑자기 0건이면 사이트 구조가 바뀐 것으로 보고 예전 값을 둬요"""
+
+    def collect(self, open_count, ended_count=0, source="wevity"):
+        day = lambda n: (datetime.now(KST) + timedelta(days=n)).date().isoformat()  # noqa: E731
+        previous = [{"id": f"wevity-{i}", "source": source, "title": f"열린 {i}", "deadline_date": day(5)} for i in range(open_count)]
+        previous += [{"id": f"wevity-9{i}", "source": source, "title": f"끝난 {i}", "deadline_date": day(-1)} for i in range(ended_count)]
+        with mock.patch.object(contest_scraper, "SOURCES", [(source, "위비티", lambda: [])]), \
+                mock.patch.object(contest_scraper.fail_alert, "report"), \
+                mock.patch.object(contest_scraper, "load_previous_contests", return_value=previous):
+            raw, failed = contest_scraper.collect_raw_contests()
+        return len(raw), failed
+
+    def test_three_open_ones_vanishing_is_a_failure(self):
+        self.assertEqual(self.collect(3), (3, ["위비티"]))
+
+    def test_few_or_ended_ones_may_vanish(self):
+        self.assertEqual(self.collect(2), (0, []))
+        self.assertEqual(self.collect(1, ended_count=5), (0, []))
+        with mock.patch.object(contest_scraper, "SOURCES", [("wevity", "위비티", lambda: [])]), \
+                mock.patch.object(contest_scraper, "load_previous_contests", return_value=[{"source": "wevity", "deadline_date": None}] * 5):
+            self.assertEqual(contest_scraper.collect_raw_contests(), ([], []))  # 언제 끝나는지 모르는 것은 끝났을 수도 있어요
+
+    def test_hand_registered_ones_may_all_be_taken_down(self):
+        self.assertEqual(self.collect(4, source="manual"), (0, []))
+
+
+class EligibilityTest(unittest.TestCase):
+    """학생이 낼 수 없는 공모전은 뺀다 (문장은 2026-12-25 위비티 원문에서 그대로)"""
+
+    def detail(self, target, body):
+        info = f'<li><span class="tit">응모대상</span> {target} </li><li><span class="tit">접수기간</span> 2026-12-01 ~ 2027-01-08</li>'
+        return wevity.parse_detail(f'<ul class="cd-info-list">{info}</ul><div id="viewContents">{body}</div>', date(2026, 12, 25))
+
+    def test_students_cannot_enter(self):
+        for target, body in (("기타", "■ 참가 대상 : 서울대학교 학생"),
+                             ("기타", "■ 참가 자격 - AI 온이음 참여 고등학생 - 팀원 전원이 AI 온이음 참여 학생이어야 합니다."),
+                             ("기타", "□ 참가 자격은 건설엔지니어링업 등록자로서 도시계획 분야 엔지니어링사업자 또는 기술사사무소 등록자이다."),
+                             ("기타", "■ 참가 대상 - 전국 중·고등학교 선생님 누구나"), ("청소년, 기타", "")):
+            self.assertIs(self.detail(target, body)["students"], False, body)
+
+    def test_students_can_enter(self):
+        for target, body in (("대학생, 기타", ""), ("제한없음", ""), ("일반인, 기타", ""),
+                             ("기타", "- 국내외 대학에 재학 중인 학·석·박사 과정 학생"), ("기타", "대한민국 국민이면 누구나"),
+                             ("기타", "■ 공모 자격 : 중앙대학교 K-MOOC 강좌를 이수한 누구나")):
+            self.assertIs(self.detail(target, body)["students"], True, body)
+
+    def test_unknown_eligibility_is_kept(self):
+        # 칸이 비었거나 '기타'뿐이고 본문(포스터 그림)에도 자격이 없으면 못 낸다고 단정하지 않고, 화면은 '원문에서 확인'
+        for target, body, shown in (("기타", "", ""), ("", "", ""), ("기타", "■ 시상 : 최우수상 1명 100만원", ""), ("기타", "■ 참가자격: 제한 없음", "제한 없음"),
+                                    ("기타", "■ 참가 대상 - 전국 대학교 학생", ""), ("", "■ 응모자격 : 창업에 관심 있는 누구나", "창업에 관심 있는 누구나")):
+            d = self.detail(target, body)
+            self.assertEqual((d["students"], d["target"]), (True, shown), body)
+        self.assertIs(self.detail("기타", "■ 참가 대상 : 전국 고등학생 누구나 ■ 접수: 누구나 쉽게")["students"], False)
+
+    def test_condition_is_shown_instead_of_etc(self):
+        self.assertEqual(self.detail("기타", "<p>■ 공모 자격 : 중앙대학교 K-MOOC 강좌를 이수한 누구나</p><p>■ 모집 기간 : ~12. 31.</p>")["target"],
+                         "중앙대학교 K-MOOC 강좌를 이수한 누구나")
+
+    def test_cached_detail_without_eligibility_is_read_again(self):
+        # 예전 판이 저장한 상세에는 자격 칸이 없어요: 같은 날이어도 다시 읽어야 바로 걸러져요
+        item = {"id": "wevity-1", "title": "t", "deadline_date": "2026-11-29", "period": "", "target": "", "link": "https://www.wevity.com/?ix=1"}
+        cache = {"wevity-1": {"fetched": "2026-12-25", "detail": {"end_date": "2026-11-29", "target": "기타"}}}
+        wevity.enrich_with_details([item], cache, date(2026, 12, 25), get_html=lambda url: WEVITY_DETAIL)
+        self.assertIn("students", cache["wevity-1"]["detail"])
+
+    def test_ineligible_contest_is_not_saved(self):
+        end = (datetime.now(KST) + timedelta(days=9)).date()
+        raw = [{"id": f"wevity-{i}", "source": "wevity_idea", "track": "idea", "title": f"{n} 아이디어 공모전", "organizer": "", "status": "접수중", "link": "https://example.com/1",
+                "period": "", "deadline_date": end.isoformat(), "deadline_time": "23:59", **extra} for i, (n, extra) in enumerate((("선생님", {"students": False}), ("축제", {})))]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(contest_scraper, "collect_raw_contests", return_value=(raw, [])), \
+                mock.patch.object(contest_scraper, "DATA_DIR", tmp), mock.patch.object(contest_scraper, "CONTESTS_JSON_PATH", os.path.join(tmp, "contests.json")):
+            data, _ = contest_scraper.scrape_civil_contests()
+        self.assertEqual([c["id"] for c in data["contests"]], ["wevity-1"])
+
+    def test_rail_land_proposal_for_local_governments_is_off(self):
+        # 응모 대상이 지방자치단체·민간 개발 제안자라 학생이 낼 수 없어요
+        self.assertNotIn("fc-rail-idle2026", [c["id"] for c in contest_scraper.contest_notice_parser.get_manual_contests()])
+
+
+class DeadlineTimeTest(unittest.TestCase):
+    """위비티 본문에 적힌 마감 시각을 읽어서 마지막 날 저녁까지 남아 있지 않게"""
+
+    def test_time_right_after_the_deadline_day(self):
+        for text in ("접수: 2026. 12. 9(수) ~ 2027. 1. 8(금) 18:00까지", "~ 1월 8일(금) 오후 6시까지 제출", "2027년 1월 8일 당일 18시 마감", "기한 1/8(금) 18:00"):
+            self.assertEqual(wevity.find_deadline_time(text, "2027-01-08"), "18:00", text)
+        self.assertEqual(wevity.find_deadline_time("1월 8일(금) 24시까지", "2027-01-08"), "23:59")
+
+    def test_words_for_the_half_of_the_day(self):
+        for text, want in (("밤 12시까지", "23:59"), ("밤 11시까지", "23:00"), ("낮 2시까지", "14:00"), ("낮 12시까지", "12:00"), ("오전 10시까지", "10:00"),
+                           ("6시까지", ""), ("5:00까지", ""), ("오전 12시까지", ""), ("6시까지, 온라인은 1월 8일 18:00까지", "18:00")):
+            self.assertEqual(wevity.find_deadline_time(f"접수 1월 8일(금) {text}", "2027-01-08"), want, text)
+
+    def test_another_event_on_the_closing_day_is_not_the_deadline(self):
+        for text in ("■ 본선 발표: 2027.01.08(금) 10:00", "시상식 1월 8일 14:00까지", "■ 사전 모임\n1월 8일(금) 15:00\n장소: 온라인"):
+            self.assertEqual(wevity.find_deadline_time(text, "2027-01-08"), "", text)
+
+    def test_unclear_time_is_left_unknown(self):
+        # 다른 날의 시각, 서로 다른 두 시각, 시작 시각, 0시(그날의 시작인지 끝인지 모름)
+        for text in ("설명회 1월 5일 14:00", "1월 8일 17:00까지 신청, 1월 8일 18:00까지 제출", "1월 8일 10:00 ~ 1월 9일", "1월 8일 00:00까지", ""):
+            self.assertEqual(wevity.find_deadline_time(text, "2027-01-08"), "", text)
+
+    def test_time_reaches_the_card(self):
+        item = {"id": "wevity-1", "title": "t", "deadline_date": "2027-01-08", "deadline_time": "23:59", "period": "", "target": ""}
+        wevity.apply_detail(item, {"start_date": "2026-12-09", "end_date": "2027-01-08", "deadline_time": "18:00"})
+        self.assertEqual((item["deadline_time"], item["period"]), ("18:00", "2026.12.09 ~ 01.08 (18:00 마감)"))
+
+
 class VideoContestTest(unittest.TestCase):
     def test_video_contests_are_dropped_from_it(self):
         for title in ("2026 SCENE AI·실사 숏드라마 공모전", "제 1회 에임무비 AI 영화 공모전", "무신사 스튜디오 대학생 AI 브랜드 필름 공모전", "NEXMUSE AI Music Video Contest 2027"):
@@ -448,6 +578,18 @@ class JbnuBoardTitleFilterTest(unittest.TestCase):
         with mock.patch.object(jbnu.urllib.request, "urlopen", return_value=resp):
             found, _ = jbnu.scrape_jbnu_board("https://x", 1, ["공모"], max_pages=1)
         self.assertEqual([f["title"] for f in found], titles[:2])
+
+    def test_table_without_title_links_is_failure(self):
+        # 표는 있는데 제목 칸을 못 찾으면(구조 변경) 읽은 것으로 세지 않아요
+        resp = mock.MagicMock()
+        resp.__enter__.return_value.read.return_value = '<table><tbody><tr><td class="subject">공모전</td></tr></tbody></table>'.encode()
+        with mock.patch.object(jbnu.urllib.request, "urlopen", return_value=resp):
+            self.assertEqual(jbnu.scrape_jbnu_board("https://x", 1, ["공모"], max_pages=1), ([], 0))
+
+    def test_search_without_any_contest_title_is_failure(self):
+        # '공모전'으로 찾았는데 공모전 제목이 하나도 없으면 글자가 깨진 것
+        with mock.patch.object(jbnu, "scrape_jbnu_board", return_value=([], 3)), self.assertRaises(jbnu.JbnuFetchError):
+            jbnu.fetch_jbnu_contest_notices()
 
     def test_maintenance_page_without_board_table_is_failure(self):
         # 200으로 온 점검 페이지를 성공으로 세면 전북대 공모전이 조용히 0건이 돼요 → JbnuFetchError 로 이전 항목 유지
@@ -518,7 +660,9 @@ class MoreSourceInfoTest(unittest.TestCase):
     def test_parse_wevity_detail(self):
         d = wevity.parse_detail(WEVITY_DETAIL, date(2026, 11, 19))
         self.assertEqual((d["start_date"], d["end_date"]), ("2026-11-02", "2026-11-29"))
-        self.assertEqual(d["target"], "기타")
+        # 응모대상 칸은 '기타'뿐이라 본문의 참가대상 줄을 써요
+        self.assertEqual((d["target"], d["students"]), ("대전광역시 소재 대학 재학생 및 휴학생(2~5인 팀 구성)", True))
+        self.assertEqual(d["deadline_time"], "23:59")
         self.assertEqual((d["prize_total"], d["prize_first"]), ("1천만원이하", "50만원"))
         self.assertTrue(d["homepage"].startswith("https://www.djtc.kr/"))
         self.assertEqual(d["result_date"], "")  # '발표평가 및 시상'은 결과 발표가 아님
@@ -541,7 +685,7 @@ class MoreSourceInfoTest(unittest.TestCase):
         items = [{"id": f"wevity-{i}", "title": "t", "deadline_date": "2026-11-29", "period": "", "target": "",
                   "link": f"https://www.wevity.com/?ix={i}"} for i in range(4)]
         cache = {"wevity-0": {"fetched": "2026-11-19", "detail": {"start_date": "2026-11-01", "end_date": "2026-11-29",
-                 "target": "", "prize_total": "", "prize_first": "", "homepage": "", "result_date": ""}}}
+                 "target": "", "students": True, "prize_total": "", "prize_first": "", "homepage": "", "result_date": ""}}}
         fetched = []
         def fake_get(url):
             fetched.append(url)
@@ -567,6 +711,63 @@ class MoreSourceInfoTest(unittest.TestCase):
         self.assertIn("2026-12-03", notes[0])
         same = dict(dev, deadline_date="2026-12-02")
         self.assertEqual(contest_scraper.merge_duplicates([same, wev])[1], [])
+
+    def test_merging_keeps_the_known_closing_time(self):
+        def merged(a, b):
+            base = {"title": "대학생 PR 아이디어 공모전", "deadline_date": "2027-01-05", "deadline_time": "23:59", "start_date": "2026-11-02", "period": "2026.11.02 ~ 01.05 마감"}
+            [c], _ = contest_scraper.merge_duplicates([{**base, "id": "1", **a}, {**base, "id": "2", **b}])
+            return c["deadline_time"], c["period"]
+        dev, wev = {"source": "devevent"}, {"source": "wevity_idea", "deadline_time": "17:59", "period": "2026.11.02 ~ 01.05 (17:59 마감)"}
+        for pair in ((dev, wev), (wev, dev)):
+            self.assertEqual(merged(*pair), ("17:59", "2026.11.02 ~ 01.05 (17:59 마감)"))
+        # 사람이 등록한 시각은 그대로
+        hand = {"source": "manual", "period": "2026.11.02 ~ 01.05 (23:59 마감)"}
+        self.assertEqual(merged(hand, wev), ("23:59", "2026.11.02 ~ 01.05 (23:59 마감)"))
+
+    def test_slightly_different_titles_are_the_same_contest(self):
+        def merged(a, b, end="2026-12-27"):
+            cards = [{"id": i, "source": s, "title": t, "deadline_date": d} for i, s, t, d in (("wevity-1", "wevity", a, "2026-12-27"), ("ck-2", "contestkorea", b, end))]
+            return len(contest_scraper.merge_duplicates(cards)[0])
+        jst = ("2026 JST공유대학(원) 드림업(Dream Up) 기업분석 & 창업아이디어 경진대회", "2026학년도 JST공유대학 드림업(Dream-Up) 기업분석 & 창업아이디어 경진대회")
+        self.assertEqual(merged(*jst), 1)
+        self.assertEqual(merged(*jst, end="2026-12-28"), 2)  # 마감일이 다르면 다른 공모전
+        self.assertEqual(merged("AI Co-Scientist Challenge Korea Track 1", "AI Co-Scientist Challenge Korea Track 2"), 2)
+
+    def test_only_notes_in_brackets_may_differ(self):
+        def left(*cards):
+            return [c["title"] for c in contest_scraper.merge_duplicates(
+                [{"id": f"{s}-{i}", "source": s, "deadline_date": "2027-01-08", "title": t, **x} for i, (s, t, x) in enumerate(cards)])[0]]
+        # 2026-10~12월에 실제로 두 번 실렸던 같은 공모전
+        for a, b in (("AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 (한전KPS)", "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전"),
+                     ("[한국체육산업개발] 공공데이터 활용 경진대회", "[한국체육산업개발(주)] 공공데이터 활용 경진대회")):
+            self.assertEqual(left(("devevent", a, {}), ("wevity_it", b, {})), [a])
+        # 이름이 비슷한 다른 공모전은 둘 다 남아요 (하나로 합쳐지면 한쪽이 사라져요)
+        school = "제5회 전국 교량모형 아이디어 경진대회 "
+        for a, b in (("전북대학교 창업 아이디어 경진대회", "충북대학교 창업 아이디어 경진대회"), (school + "고등부", school + "대학부"), (school + "(고등부)", school + "(대학부)")):
+            self.assertEqual(left(("wevity", a, {}), ("contestkorea", b, {})), [a, b])
+        self.assertEqual(len(left(("devevent", "지역 문제 해결 해커톤 대회 (서울)", {}), ("devevent", "지역 문제 해결 해커톤 대회 (부산)", {}))), 2)
+        # 교내 게시판은 같은 공지를 문구만 바꿔 다시 올려요 (2026-11 실제 글)
+        repost = "[SW중심대학사업단] 2026년 SW융합 포트폴리오 공모전 안내 "
+        self.assertEqual(len(left(("campus", repost + "(접수기한: ~11.15.(일))", {}), ("campus", repost + "(~11.15.까지 접수)", {}), ("campus", repost, {}))), 1)
+        self.assertEqual(jbnu.repost_key("(교육혁신본부) 학습지원 리디자인 공모전 재안내"), jbnu.repost_key("학습지원 리디자인 공모전 안내"))
+        # 학생이 못 내는 부문에 전체 공모전이 딸려 빠지지 않게
+        self.assertEqual(left(("wevity", school + "고등부", {"students": False}), ("contestkorea", school, {})), [school + "고등부", school])
+
+    def test_ineligible_mark_survives_merging(self):
+        base = {"title": "중·고등학교 선생님 아이디어 공모전", "deadline_date": "2027-02-05"}
+        for marked in (0, 1):
+            pair = [{**base, "id": "ck-1", "source": "contestkorea_idea"}, {**base, "id": "wevity-1", "source": "wevity_idea"}]
+            pair[marked]["students"] = False
+            self.assertIs(contest_scraper.merge_duplicates(pair)[0][0].get("students"), False)
+            pair[0] = {**pair[0], "title": pair[0]["title"] + " 참가자 모집"}  # 제목 끝말만 달라도 같은 공모전
+            [c] = contest_scraper.merge_duplicates(pair)[0]
+            self.assertIs(c.get("students"), False)
+
+    def test_midnight_is_not_a_known_closing_time(self):
+        # 데브이벤트가 시각을 모를 때 넣는 00:00 이 '(00:00 마감)'으로 보이면 하루 일찍 끝난 것처럼 보여요
+        base = {"title": "대학생 PR 아이디어 공모전", "deadline_date": "2027-01-05", "start_date": "2026-11-02"}
+        [c], _ = contest_scraper.merge_duplicates([{**base, "id": "1", "source": "wevity", "deadline_time": "23:59"}, {**base, "id": "2", "source": "devevent", "deadline_time": "00:00"}])
+        self.assertEqual((c["deadline_time"], c["period"]), ("23:59", "2026.11.02 ~ 01.05 마감"))
 
     def test_hand_registered_deadline_wins_over_wevity_detail(self):
         # 위비티가 준 날짜가 틀려서 사람이 주최 측 누리집을 보고 등록한 경우 (2026-12 창업경진대회: 신청 1.8 18:00, 위비티 1.10)

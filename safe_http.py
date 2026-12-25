@@ -65,6 +65,14 @@ def _check(url, hosts):
             raise BlockedError(f"내부 주소로 가는 요청 거부: {p.hostname} → {ip}")
 
 
+def size(url, headers=None, timeout=4, hosts=None) -> int:
+    """본문은 받지 않고(HEAD) 서버가 알려 주는 크기(바이트)만. 모르면 0. 주소 규칙은 fetch 와 같고 리다이렉트는 따라가지 않아요"""
+    _check(url, hosts)
+    r = requests.head(url, headers=headers, timeout=timeout, allow_redirects=False)
+    length = r.headers.get("Content-Length", "")
+    return int(length) if r.status_code == 200 and length.isdigit() else 0
+
+
 def fetch(url, headers=None, timeout=4, deadline=10, image=False, hosts=None, json_body=None) -> requests.Response:
     """
     GET 후 본문을 다 읽고 닫은 requests.Response (r.status_code, r.content, r.text, r.encoding 그대로 사용).

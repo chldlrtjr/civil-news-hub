@@ -456,3 +456,12 @@ test('v2_exams.js: 토목기사 필기·실기 접수일은 고용노동부 공�
   ]);
   for (const x of cv) assert.match(x.link, /^https:\/\/www\.moel\.go\.kr\//, x.id);
 });
+
+test('periodSaysDeadline: 접수 기간 글에 마감일이 있으면 마감 줄을 또 쓰지 않아요', () => {
+  assert.equal(V.periodSaysDeadline('2026.12.25 ~ 01.08 (18:00 마감)', '2027-01-08'), true);
+  assert.equal(V.periodSaysDeadline('2026.10.29 ~ 2027.01.28', '2027-01-28'), true);
+  assert.equal(V.periodSaysDeadline('2026.01.08 ~ 02.10', '2027-01-08'), false);  // 시작 날짜가 우연히 같은 것
+  assert.equal(V.periodSaysDeadline('', '2027-01-08'), false);
+  assert.equal(V.periodSaysDeadline('2026.09.29 ~ 채용 시 마감', ''), true);  // 날짜가 없으면 적힌 글이 곧 마감 안내
+  assert.equal(V.periodSaysDeadline('', ''), false);
+});

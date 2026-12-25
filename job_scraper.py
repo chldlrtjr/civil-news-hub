@@ -481,7 +481,7 @@ def load_previous_jobs(source):
 
 
 def collect_source(name, key_name, collector):
-    """출처별 수집 → (공고 목록, 실패 여부). 키가 없거나 실패하면 해당 출처의 이전 수집 결과를 유지.
+    """출처별 수집 → (공고 목록, 실패 여부). 키가 없거나 실패하면(접수 중인 것이 3건 넘던 곳이 갑자기 0건인 것도) 해당 출처의 이전 수집 결과를 유지.
     key_name 이 None 이면 키 없이 도는 출처(기관 채용 페이지 직접 수집)"""
     api_key = load_api_key(key_name) if key_name else None
     if key_name and not api_key:
@@ -489,7 +489,13 @@ def collect_source(name, key_name, collector):
         fail_alert.report(name, f"{key_name} 없음")
     else:
         try:
-            return collector(api_key), False
+            jobs = collector(api_key)
+            if not jobs:
+                today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+                before = sum((j.get("deadline_date") or "") >= today for j in load_previous_jobs(name))
+                if before >= 3:
+                    raise RuntimeError(f"접수 중이던 {before}건이 갑자기 0건 — 응답 형식·사이트 구조 변경 의심")
+            return jobs, False
         except Exception as e:
             print(f"  [!] {name} 수집 실패, 이전 수집 결과를 유지합니다: {e}")
             fail_alert.report(name, e)

@@ -88,7 +88,7 @@ python test_contests_integrity.py
 
 ## 뉴스 키워드 바꾸기
 
-`scraper.py` 위쪽의 `CATEGORIES`에서 분류별 검색어를 고치면 다음 정시 수집부터 반영돼요.
+`scraper.py` 위쪽의 `CATEGORIES`에서 분류별 검색어를 고쳐 push하고, 서버에서 그 커밋을 승인하면(`approve_deploy.sh`, 위 "서버 운영" 참고) 다음 정시 수집부터 반영돼요. 승인 전에는 서버가 코드를 받지 않아요.
 
 ```python
 CATEGORIES = [

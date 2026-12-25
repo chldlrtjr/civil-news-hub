@@ -45,9 +45,7 @@ def build_bundle():
                     items = data.get("articles") or data.get("contests") or data.get("jobs") or data.get("programs") or []
                     stats[key] = len(items)
             except Exception as e:
-                print(f"⚠️ [{key}] JSON 로드 실패 ({e}), 빈 데이터 할당")
-                bundle_data[key] = {}
-                stats[key] = 0
+                raise SystemExit(f"❌ [{key}] JSON 로드 실패 ({e}) — 예전 번들을 그대로 둡니다")
         else:
             print(f"⚠️ [{key}] 파일 미발견: {path}")
             bundle_data[key] = {}
@@ -59,8 +57,10 @@ def build_bundle():
         f"window.CNH_STATIC_DATA = {json.dumps(bundle_data, ensure_ascii=False, separators=(',', ':'))};\n"
     )
 
-    with open(OUTPUT_BUNDLE_PATH, "w", encoding="utf-8") as f:
+    # 쓰다 멈춰도(디스크 가득 등) 반쪽 번들이 올라가지 않게 다 쓴 뒤에 바꿔치기
+    with open(OUTPUT_BUNDLE_PATH + ".tmp", "w", encoding="utf-8") as f:
         f.write(js_content)
+    os.replace(OUTPUT_BUNDLE_PATH + ".tmp", OUTPUT_BUNDLE_PATH)
 
     file_size_kb = len(js_content.encode("utf-8")) / 1024
     print(f"✅ 번들 생성 완료: {OUTPUT_BUNDLE_PATH} ({file_size_kb:.1f} KB)")

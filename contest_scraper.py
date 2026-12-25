@@ -138,15 +138,41 @@ def is_duplicate_title(ntitle: str, seen_titles: set) -> bool:
 FILL_FIELDS = ("start_date", "target", "prize", "prize_total", "prize_first", "homepage", "result_date", "result_label", "image")
 
 
+def _groups(c: dict) -> list:
+    """제목에 적힌 부문·대상 낱말 ('고등부'와 '대학부'는 다른 공모전)"""
+    return sorted(re.findall(r"초등|중등|고등|대학|일반|청소년", str(c.get("title", ""))))
+
+
+def is_same_contest(a: dict, b: dict) -> bool:
+    """다른 사이트에 실렸고, 마감일이 같고, 제목이 괄호 속 말과 '학년도'만 다르면 같은 공모전 ('… 공모전 (한전KPS)' = '한전KPS … 공모전').
+    비슷한 정도로 합치면 '전북대학교/충북대학교 창업 경진대회', '고등부/대학부'가 하나로 합쳐져 한쪽이 사라져요"""
+    site = source_of(a).split("_")[0]
+    if site == source_of(b).split("_")[0] and site != "campus":  # 교내 게시판만 같은 공지를 문구를 바꿔 다시 올려요
+        return False
+    if not a.get("deadline_date") or a["deadline_date"] != b.get("deadline_date"):
+        return False
+    numbers = [sorted(re.findall(r"\d+", str(c.get("title", "")))) for c in (a, b)]
+    x, y = (normalize_title(re.sub(r"\([^)]*\)|학년도", "", str(c.get("title", "")))) for c in (a, b))
+    return _groups(a) == _groups(b) and numbers[0] == numbers[1] and len(x) >= 8 and is_duplicate_title(x, {y})
+
+
 def _find_same(c: dict, kept: list):
-    """id가 같거나 제목이 같은(포함 관계 포함) 이미 받은 공모전"""
+    """id가 같거나 제목이 같은(포함 관계·괄호 속 말만 다른 것 포함) 이미 받은 공모전"""
     nt = normalize_title(c.get("title", ""))
     for k in kept:
-        if c.get("id") and c.get("id") == k.get("id"):
+        t = normalize_title(k.get("title", ""))
+        if (c.get("id") and c.get("id") == k.get("id")) or (nt and nt == t):
             return k
-        if nt and is_duplicate_title(nt, {normalize_title(k.get("title", ""))}):
+        if (c.get("students") is False) != (k.get("students") is False) and _groups(c) != _groups(k):
+            continue  # 학생이 못 내는 '… 고등부' 때문에 전체 공모전이 빠지지 않게
+        if (nt and is_duplicate_title(nt, {t})) or is_same_contest(c, k):
             return k
     return None
+
+
+def period_text(start: str, end: str, time: str = "") -> str:
+    """'2026.12.09 ~ 01.08 (18:00 마감)'. 시각을 모르거나 그날 끝(23:59)이면 '마감'만"""
+    return f"{start.replace('-', '.')} ~ {end[5:].replace('-', '.')} " + (f"({time} 마감)" if time and time != "23:59" else "마감")
 
 
 def merge_duplicates(collected: list) -> tuple:
@@ -171,11 +197,15 @@ def merge_duplicates(collected: list) -> tuple:
                 for key in ("deadline_date", "deadline_time", "deadline_source"):
                     if c.get(key):
                         same[key] = c[key]
+        elif same.get("source") != "manual" and same.get("deadline_time") == "23:59" and c.get("deadline_time") not in (None, "", "00:00"):
+            same["deadline_time"] = c["deadline_time"]  # 날짜는 같고 한쪽만 마감 시각을 앎 (00:00 은 모른다는 뜻)
         for key in FILL_FIELDS:
             if not same.get(key) and c.get(key):
                 same[key] = c[key]
+        if c.get("students") is False and same.get("source") not in ("manual", "campus"):
+            same["students"] = False  # 사람이 등록했거나 학교가 학생에게 알린 것은 그대로
         if same.get("start_date") and same.get("deadline_date") and same.get("source") != "manual":
-            same["period"] = f"{same['start_date'].replace('-', '.')} ~ {same['deadline_date'][5:].replace('-', '.')} 마감"
+            same["period"] = period_text(same["start_date"], same["deadline_date"], same.get("deadline_time", ""))
     return kept, notes
 
 
@@ -189,7 +219,7 @@ def load_previous_contests() -> list:
 
 def collect_raw_contests() -> tuple:
     """
-    수집원별로 공모전을 모은다. 수집원이 실패하면 이전 데이터에서 그 수집원 항목을 이어 쓴다.
+    수집원별로 공모전을 모은다. 수집원이 실패하면(접수 중인 것이 3건 넘던 곳이 갑자기 0건인 것도) 이전 데이터에서 그 수집원 항목을 이어 쓴다.
     반환: (raw_contests, failed_source_names)
     """
     previous = None
@@ -198,6 +228,12 @@ def collect_raw_contests() -> tuple:
     for key, name, fetch in SOURCES:
         try:
             items = fetch()
+            if not items and key != "manual":
+                previous = load_previous_contests() if previous is None else previous
+                today = datetime.now(KST).strftime("%Y-%m-%d")
+                before = sum(source_of(c) == key and (c.get("deadline_date") or "") >= today for c in previous)
+                if before >= 3:
+                    raise RuntimeError(f"접수 중이던 {before}건이 갑자기 0건 — 사이트 구조 변경 의심")
         except Exception as e:
             print(f"❌ [{name}] 수집 실패: {e} → 이전 데이터 유지")
             failed.append(name)
@@ -264,6 +300,10 @@ def scrape_civil_contests():
             c["category"] = "전북대"
             c["track"] = "campus"
             c["badge_color"] = "teal"
+
+        if c.pop("students", True) is False:
+            print(f"⛔ [대상 아님] {c.get('title')} -> 대학생이 낼 수 없음 (응모대상: {c.get('target')})")
+            continue
 
         is_valid, reason = contest_validator.validate_contest(c)
         if not is_valid:

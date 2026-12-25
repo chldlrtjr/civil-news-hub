@@ -127,6 +127,19 @@ class SafeFetchTest(unittest.TestCase):
             safe_http.fetch("https://news.example.com/p.png", image=True)
         self.assertEqual(big.raw.buf.tell(), 0)
 
+    def test_size_is_asked_without_downloading_the_body(self):
+        poster = "https://www.jbnu.ac.kr/common/file.do?file=a"
+        with mock.patch.object(safe_http.requests, "head", return_value=resp(headers={"Content-Length": "14051517"})) as head, self.get() as get:
+            self.assertEqual(safe_http.size(poster, hosts=safe_http.JBNU_HOSTS), 14051517)
+            self.assertFalse(head.call_args.kwargs["allow_redirects"])
+            for unknown in (resp(404, headers={"Content-Length": "9"}), resp(), resp(headers={"Content-Length": "10, 10"})):
+                head.return_value = unknown
+                self.assertEqual(safe_http.size(poster), 0)
+            for refused in ("http://intranet.example.com/a", "file:///etc/passwd"):
+                with self.assertRaises(safe_http.BlockedError):
+                    safe_http.size(refused)
+        self.assertEqual((head.call_count, get.call_count), (4, 0))
+
     def test_html_declared_over_limit_is_read_and_cut(self):
         n = safe_http.HTML_MAX + 5000
         with self.get(resp(body=b"a" * n, headers={"Content-Type": "text/html", "Content-Length": str(n)})):
@@ -221,7 +234,7 @@ class CallerTest(unittest.TestCase):
                                return_value=resp(302, headers={"Location": "http://127.0.0.1:43829/"})) as get:
             meta = scraper.fetch_article_meta("https://news.example.com/1")
             self.assertEqual(scraper.fetch_site_name("https://news.example.com/1"), "")
-        self.assertEqual(meta, {"image": "", "description": ""})
+        self.assertEqual(meta, {"image": "", "description": "", "published": ""})
         self.assertEqual(get.call_count, 2)
 
     def test_article_euc_kr_still_decoded(self):
