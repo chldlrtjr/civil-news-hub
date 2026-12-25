@@ -124,6 +124,7 @@ window.CivilData = (() => {
           added: idx,
           link: c.link || '#',
           period: c.period || '',
+          periodName: c.source === 'campus' ? '공지일 ~ 마감' : '접수 기간',  // 교내 공모전의 앞 날짜는 접수 시작일이 아니라 공지가 올라온 날이에요
           startDate: c.start_date || '',
           deadline: c.deadline_date || '',
           resultDate: c.result_date || '',
@@ -154,6 +155,7 @@ window.CivilData = (() => {
           end: daysLeft,
           deadline: j.deadline_date || '',
           period: j.period || '',
+          periodName: '공고 기간',  // 채용 사이트들이 주는 앞 날짜는 공고일이에요 (접수는 더 늦게 시작할 수 있어요)
           loc: j.location || '공고 원문 참조',
           welfare: j.tags || [],
           link: j.link || '#',

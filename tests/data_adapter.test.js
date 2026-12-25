@@ -31,6 +31,12 @@ test('참가대상은 출처와 상관없이 원문 전체를 보여 줘요 (앞
   assert.equal(contest({ target: '일반인, 대학생, 청소년, 기타' }).targetText, '일반인, 대학생, 청소년, 기타');
 });
 
+test('시작일이 공지일인 교내 공모전과 공고일인 채용은 "접수 기간"이라고 부르지 않아요', () => {
+  assert.equal(contest({ id: 'campus-1', source: 'campus' }).periodName, '공지일 ~ 마감');  // 본문 접수 기간은 12.4 부터인데 공지일 12.8 을 보여 줬어요
+  assert.equal(contest({ source: 'wevity' }).periodName, '접수 기간');
+  assert.equal(load({ jobs: { jobs: [{ id: 'j1', title: '토목직' }] } }).JOBS[0].periodName, '공고 기간');
+});
+
 test('총 상금은 공고가 총액이라고 적은 것만, 아니면 적힌 글 그대로', () => {
   const shown = (prize) => { const c = contest({ id: 'campus-1', source: 'campus', prize }); return [c.award, c.prize]; };
   assert.deepEqual(shown('우수상 6명·각 20만원 (공동교육혁신센터장 상장 및 상금)'), ['우수상 6명·각 20만원 (공동교육혁신센터장 상장 및 상금)', 0]);

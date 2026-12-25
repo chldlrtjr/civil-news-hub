@@ -92,7 +92,7 @@
       : `<img class="dt-img poster" src="${esc(src)}" alt="${esc(title)} 포스터" loading="lazy" referrerpolicy="no-referrer">`);
     const due = (d) => (CNHv2.isDate(d) ? dayText(d) : '상시 모집');
     // 접수 기간 끝날이 마감일이면 '마감' 줄은 겹쳐서 빼요
-    const period = (p, d) => { dl('접수 기간', esc(p)); if (!CNHv2.periodSaysDeadline(p, d)) dl('마감', due(d)); };
+    const period = (p, d, name = '접수 기간') => { dl(name, esc(p)); if (!CNHv2.periodSaysDeadline(p, d)) dl('마감', due(d)); };
     let meta = '', media = '', lede = '';
     if (kind === 'news') {
       // 기사 사진은 언론사 허락이 없어 보여 주지 않아요(저작권): 제목·출처·원문 링크만
@@ -105,14 +105,14 @@
     } else if (kind === 'contest') {
       meta = x.org; media = img(x.image, x.title, x.imageBytes);
       dl('분야', `<i class="dot" style="--dot:var(--c-${COLOR[x.category] || 'general'})"></i>${esc(x.category)}`);
-      period(x.period, x.deadline);
+      period(x.period, x.deadline, x.periodName);
       dl('결과 발표', esc(x.resultLabel || dayText(x.resultDate)));
       dl('시상', [x.award && esc(x.award), x.prize ? `<b class="prize">총 ${x.prize.toLocaleString('ko-KR')}만 원</b>` : ''].filter(Boolean).join(' · '));
       dl('대상', esc(x.targetText) || '원문에서 확인해 주세요'); dl('출처', esc(x.srcName));
       if (x.description) lede = `<p class="dt-p">${esc(x.description)}</p>`;
     } else if (kind === 'job') {
       meta = [x.co, x.loc, x.lvl].filter(Boolean).join(' · ');
-      dl('구분', GRP_NAME[x.grp] || ''); period(x.period, x.deadline);
+      dl('구분', GRP_NAME[x.grp] || ''); period(x.period, x.deadline, x.periodName);
       const steps = (x.steps || []).filter((s) => s && s !== '공고 원문 참조');
       dl('전형 단계', steps.map((s, i) => `${i + 1}. ${esc(s)}`).join(' → '));
       dl('참고', (x.welfare || []).map(esc).join(' · '));
