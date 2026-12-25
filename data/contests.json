@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-25 19:01:58",
-  "last_updated_display": "12월 25일 19:01",
-  "total_count": 46,
-  "featured_count": 46,
+  "last_updated": "2026-12-25 20:02:09",
+  "last_updated_display": "12월 25일 20:02",
+  "total_count": 42,
+  "featured_count": 42,
   "categories": [
     "ALL",
     "토목",
@@ -33,6 +33,7 @@
       "image": "https://www.jbnu.ac.kr/common/file.do?file=ZgA9HnrFs/NOOlYhKmPuw0Jy/5SlbOp/Vyb5GMSyJwtjNilJgPZzUojvRAlogxKo",
       "is_active": true,
       "deadline_source": "poster",
+      "image_bytes": 686848,
       "track": "campus",
       "dday_info": {
         "text": "오늘마감",
@@ -62,42 +63,8 @@
       "link": "https://www.jbnu.ac.kr/web/Board/219676/detailView.do",
       "image": "https://www.jbnu.ac.kr/common/file.do?file=RwA8nBAUwGeborDiMgYrwRbA73cf1/UORVTHL6+zfC1qEteHBIHaWPr8G0LNzEBZ",
       "is_active": true,
+      "image_bytes": 3212224,
       "track": "campus",
-      "dday_info": {
-        "text": "D-2",
-        "days": 2,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112810",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "BAGELJAM : CAMPUS - 서울대학교 AI 게임잼 (기간연장)",
-      "organizer": "베이글코드",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "기타",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.07 ~ 12.27 마감",
-      "deadline_date": "2026-12-27",
-      "deadline_time": "23:59",
-      "fields": [
-        "게임/소프트웨어"
-      ],
-      "description": "베이글코드 주최 · 분야: 게임/소프트웨어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&ix=112810",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-07",
-      "prize_total": "3천만원~1천만원",
-      "prize_first": "500만원",
-      "homepage": "https://bageljam-campus.bagelcode.ai/snu-2027",
-      "track": "it",
       "dday_info": {
         "text": "D-2",
         "days": 2,
@@ -175,35 +142,6 @@
       }
     },
     {
-      "id": "contestkorea-202612160007",
-      "source_name": "콘테스트코리아",
-      "title": "2026학년도 JST공유대학 드림업(Dream-Up) 기업분석 & 창업아이디어 경진대회",
-      "organizer": "JST공유대학",
-      "category": "아이디어·AI",
-      "badge_color": "amber",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "start_date": "2026-12-14",
-      "period": "2026.12.14 ~ 12.27 마감",
-      "deadline_date": "2026-12-27",
-      "deadline_time": "23:59",
-      "fields": [],
-      "description": "JST공유대학 주최",
-      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612160007",
-      "image": "",
-      "is_active": true,
-      "source": "contestkorea_idea",
-      "track": "idea",
-      "dday_info": {
-        "text": "D-2",
-        "days": 2,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
       "id": "campus-221037",
       "source": "campus",
       "source_name": "교내공지",
@@ -224,6 +162,7 @@
       "link": "https://www.jbnu.ac.kr/web/Board/221037/detailView.do",
       "image": "https://www.jbnu.ac.kr/common/file.do?file=L2bY/w/xTi5qz6oAy09YdW2ibuDe5+mUL4uZEn1g3YY1I6FRTD9PN8N55+ZSnWYw",
       "is_active": true,
+      "image_bytes": 14051517,
       "track": "campus",
       "dday_info": {
         "text": "D-3",
@@ -244,9 +183,9 @@
       "target": "제한없음",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.12.15 ~ 12.28 마감",
+      "period": "2026.12.15 ~ 12.28 (18:00 마감)",
       "deadline_date": "2026-12-28",
-      "deadline_time": "23:59",
+      "deadline_time": "18:00",
       "fields": [
         "기획/아이디어"
       ],
@@ -389,6 +328,7 @@
       "link": "https://www.jbnu.ac.kr/web/Board/220380/detailView.do",
       "is_active": true,
       "image": "https://www.jbnu.ac.kr/common/file.do?file=5VWGtgZFlrU8GU01RXC+Y8Ps8Ynycjtvg/STGzsnrDabogArox7F3zTHPRWuKQj7",
+      "image_bytes": 209316,
       "track": "campus",
       "dday_info": {
         "text": "D-6",
@@ -422,41 +362,6 @@
       "link": "https://www.codetree.ai/ko/sheep-sheep-sheep",
       "image": "",
       "is_active": true,
-      "dday_info": {
-        "text": "D-6",
-        "days": 6,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112818",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "AI 온이음 DREAM 챌린지 - AI 경진대회",
-      "organizer": "교육부, 한국장학재단",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "기타",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.24 ~ 12.31 마감",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "fields": [
-        "게임/소프트웨어"
-      ],
-      "description": "교육부, 한국장학재단 주최 · 분야: 게임/소프트웨어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&ix=112818",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-24",
-      "prize_total": "3천만원~1천만원",
-      "prize_first": "500만원",
-      "homepage": "https://dream-challenge.baze.cloud/",
-      "track": "it",
       "dday_info": {
         "text": "D-6",
         "days": 6,
@@ -508,7 +413,7 @@
       "category": "아이디어·AI",
       "badge_color": "amber",
       "prize": "",
-      "target": "기타",
+      "target": "중앙대학교 K-MOOC 강좌를 이수한 누구나",
       "status": "접수중",
       "status_color": "emerald",
       "period": "2026.10.20 ~ 12.31 마감",
@@ -546,9 +451,9 @@
       "target": "대학생",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.11.02 ~ 12.31 마감",
+      "period": "2026.11.02 ~ 12.31 (17:00 마감)",
       "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
+      "deadline_time": "17:00",
       "fields": [
         "건축/건설/인테리어"
       ],
@@ -685,7 +590,7 @@
       "target": "",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.12.02 ~ 01.04 마감",
+      "period": "2026.12.02 ~ 01.04 (10:00 마감)",
       "start_date": "2026-12-02",
       "deadline_date": "2027-01-04",
       "deadline_time": "10:00",
@@ -750,9 +655,9 @@
       "target": "대학생, 기타",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.11.09 ~ 01.05 마감",
+      "period": "2026.11.09 ~ 01.05 (17:59 마감)",
       "deadline_date": "2027-01-05",
-      "deadline_time": "23:59",
+      "deadline_time": "17:59",
       "fields": [
         "광고/마케팅"
       ],
@@ -795,6 +700,7 @@
       "image": "https://www.jbnu.ac.kr/common/file.do?file=eNEzIkfZi/JrSOIPfxBjmUtTLO4P6oW8h3H4e/ViXgXUJ+/5j/Y8gExVae5WJIBC",
       "is_active": true,
       "deadline_source": "poster",
+      "image_bytes": 252081,
       "track": "campus",
       "dday_info": {
         "text": "D-12",
@@ -849,7 +755,7 @@
       "target": "",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.12.11 ~ 01.07 마감",
+      "period": "2026.12.11 ~ 01.07 (18:00 마감)",
       "start_date": "2026-12-11",
       "deadline_date": "2027-01-07",
       "deadline_time": "18:00",
@@ -957,6 +863,7 @@
       "image": "https://www.jbnu.ac.kr/common/file.do?file=pxg8fhy76W8r1CCCPu4y7G8IqQ0fgHE/THhlz3EHOKU5AAKsYYRy4vb0T+MjakOtRYgpzc2GuOBGZrsxV49gag==",
       "is_active": true,
       "deadline_source": "poster",
+      "image_bytes": 1818091,
       "track": "campus",
       "dday_info": {
         "text": "D-14",
@@ -1054,10 +961,71 @@
       "image": "https://www.jbnu.ac.kr/common/file.do?file=t4CXt1TAANF2e1xuldDrd2lhjz0bEXwi29jhCpPrl3iUOg0/dfIl7FZsqKVurKUH",
       "is_active": true,
       "deadline_source": "poster",
+      "image_bytes": 2165177,
       "track": "campus",
       "dday_info": {
         "text": "D-19",
         "days": 19,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-221205",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "[취업진로지원과] 하반기 취업성공수기 공모전 참여 안내(우수자 시상금 지급)",
+      "organizer": "취업진로지원과",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "대상 1명 500,000원, 최우수상 2명 각 300,000원, 우수상 4명 각 200,000원, 장려상 6명 각 100,000원, 도전상(수기형) 12명 각 50,000원, 도…",
+      "target": "2027년 2월 학부 졸업예정자 중 취업(확정)자",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.18 ~ 01.15 (17:00 마감)",
+      "deadline_date": "2027-01-15",
+      "deadline_time": "17:00",
+      "result_date": "",
+      "result_label": "",
+      "description": "2026년 하반기 취업 성공수기 공모전 CONTENTS 참여대상 2027년 2월 학부 졸업예정자 중 취업(확정)자 ※ 제외대상 : 수료생, 졸업생, 대학원생 및 체험형 인턴, 이미 고용이 종료된 경우 공모주제 나의 취업성공 이야기 공모유형 수기형 · 기업(관) 취업준비 과정 및 입사지원 경험 · 채용과정별 준비방법 및 합격스토리 등 A4 4매 이상 노하우형…",
+      "link": "https://www.jbnu.ac.kr/web/Board/221205/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=t4CXt1TAANF2e1xuldDrdybr2pWMcSibWVQwiZBnm+FJJwi2tgfUCaCuywMmFhf8YJEKVNaLZgOEKzFvpSWEBQ==",
+      "is_active": true,
+      "deadline_source": "poster",
+      "image_bytes": 264719,
+      "track": "campus",
+      "dday_info": {
+        "text": "D-21",
+        "days": 21,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "contestkorea-202611200016",
+      "source_name": "콘테스트코리아",
+      "title": "제2회 WATER KOREA 대학(원)생 논문 공모전",
+      "organizer": "한국상하수도협회",
+      "category": "토목",
+      "badge_color": "emerald",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "start_date": "2026-09-01",
+      "period": "2026.09.01 ~ 01.15 마감",
+      "deadline_date": "2027-01-15",
+      "deadline_time": "23:59",
+      "fields": [],
+      "description": "한국상하수도협회 주최",
+      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611200016",
+      "image": "",
+      "is_active": true,
+      "source": "contestkorea",
+      "track": "civil",
+      "dday_info": {
+        "text": "D-21",
+        "days": 21,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1074,9 +1042,9 @@
       "target": "일반인, 대학생, 기타",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.10.01 ~ 01.15 마감",
+      "period": "2026.10.01 ~ 01.15 (18:00 마감)",
       "deadline_date": "2027-01-15",
-      "deadline_time": "23:59",
+      "deadline_time": "18:00",
       "fields": [
         "기획/아이디어"
       ],
@@ -1127,35 +1095,32 @@
       }
     },
     {
-      "id": "wevity-112819",
-      "source": "wevity",
-      "source_name": "위비티",
-      "title": "한국토지주택공사(LH) 신도시 혁신 아이디어 공모전",
-      "organizer": "한국토지주택공사(LH)",
-      "category": "토목",
-      "badge_color": "emerald",
+      "id": "campus-221189",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "[교육혁신본부] 2026학년도 동계 JBNU AIX-PBL 워크숍·성과공유회 개최 및 우수사례 공모 안내",
+      "organizer": "교육혁신본부",
+      "category": "전북대",
+      "badge_color": "teal",
       "prize": "",
-      "target": "기타",
+      "target": "2026-2학기 AIX-PBL 운영 교수자 및 수강생",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.12.14 ~ 01.22 마감",
-      "deadline_date": "2027-01-22",
+      "period": "2026.12.18 ~ 01.18 (23:59 마감)",
+      "deadline_date": "2027-01-18",
       "deadline_time": "23:59",
-      "fields": [
-        "건축/건설/인테리어"
-      ],
-      "description": "한국토지주택공사(LH) 주최 · 분야: 건축/건설/인테리어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&ix=112819",
-      "image": "",
+      "result_date": "",
+      "result_label": "",
+      "description": "2026학년도 동계 JBNU AIX-PBL 워크숍 및 성과공유회 AI 기반 산업연계 교육, 혁신을 넘어 확산으로 2027. 1. 22. (금) 14:00~17:00 진수당 3층 김광수홀(352호) 프로그램 1부 수업 운영 성과 공유: 사업 주요 성과·교수자 및 학생 우수사례 발표 2부 역량강화 워크숍: AIX-PBL 모형 및 교과목 설계·운영 특강 우수사례…",
+      "link": "https://www.jbnu.ac.kr/web/Board/221189/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=Yud6tmCyOINfQmNEiFXP5a6mzMukhIF0iS/UvKbKVqH7yEUirw3qBKbisDF453y1MYz5EEPXJfAma3c+ykOSxQ==",
       "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-14",
-      "prize_total": "5억 원",
-      "homepage": "https://www.lh.or.kr",
-      "track": "civil",
+      "deadline_source": "poster",
+      "image_bytes": 1318841,
+      "track": "campus",
       "dday_info": {
-        "text": "D-28",
-        "days": 28,
+        "text": "D-24",
+        "days": 24,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1189,40 +1154,6 @@
       "dday_info": {
         "text": "D-28",
         "days": 28,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112714",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "한국인공지능올림피아드 (KOAI) 2027",
-      "organizer": "한국정보기술진흥원",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "청소년, 기타",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.14 ~ 01.24 마감",
-      "deadline_date": "2027-01-24",
-      "deadline_time": "23:59",
-      "fields": [
-        "웹/모바일/IT"
-      ],
-      "description": "한국정보기술진흥원 주최 · 분야: 웹/모바일/IT",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=112714",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-14",
-      "prize_total": "다양한 혜택",
-      "homepage": "https://kitpa.org/notice/89",
-      "track": "it",
-      "dday_info": {
-        "text": "D-30",
-        "days": 30,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1327,42 +1258,6 @@
       }
     },
     {
-      "id": "wevity-112905",
-      "source": "wevity_idea",
-      "source_name": "위비티",
-      "title": "아이스크림 중·고등학교 선생님 아이디어 공모전",
-      "organizer": "아이스크림미디어",
-      "category": "아이디어·AI",
-      "badge_color": "amber",
-      "prize": "",
-      "target": "기타",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.16 ~ 02.05 마감",
-      "deadline_date": "2027-02-05",
-      "deadline_time": "23:59",
-      "fields": [
-        "기획/아이디어"
-      ],
-      "description": "아이스크림미디어 주최 · 분야: 기획/아이디어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112905",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-16",
-      "prize_total": "1억",
-      "prize_first": "3,000만원",
-      "homepage": "https://i-screammedia-platform.github.io/competition/",
-      "result_date": "2027-02-19",
-      "track": "idea",
-      "dday_info": {
-        "text": "D-42",
-        "days": 42,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
       "id": "campus-221432",
       "source": "campus",
       "source_name": "교내공지",
@@ -1383,6 +1278,7 @@
       "link": "https://www.jbnu.ac.kr/web/Board/221432/detailView.do",
       "image": "https://www.jbnu.ac.kr/common/file.do?file=Sywch0SmeE99tHL1Xg6qui2nCkMAa3Jg2Wus29rEbJ7lnZIQkeIQw6kml5sMAgy1",
       "is_active": true,
+      "image_bytes": 790481,
       "track": "campus",
       "dday_info": {
         "text": "D-44",
@@ -1403,7 +1299,7 @@
       "target": "일반인, 대학생, 청소년, 기타",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.12.23 ~ 02.25 마감",
+      "period": "2026.12.23 ~ 02.25 (23:59 마감)",
       "deadline_date": "2027-02-25",
       "deadline_time": "23:59",
       "fields": [
@@ -1480,6 +1376,7 @@
       "link": "https://www.jbnu.ac.kr/web/Board/220621/detailView.do",
       "is_active": true,
       "image": "https://www.jbnu.ac.kr/common/file.do?file=Sd/OLs4P2+DfAldYQVcKEXNy3XFh7DtMgbI2slqaKim9KTjvXH19m8DG2257oYbDgH0BNoWXhjfncIReh9NoAA==",
+      "image_bytes": 778906,
       "track": "campus",
       "dday_info": {
         "text": "D-65",
@@ -1487,64 +1384,6 @@
         "is_urgent": false,
         "is_closed": false
       }
-    },
-    {
-      "source": "manual",
-      "source_name": "공식 홈페이지",
-      "id": "fc-rail-idle2026",
-      "title": "국가철도공단 철도 유휴부지 활용사업 공모",
-      "organizer": "국가철도공단",
-      "category": "토목",
-      "badge_color": "emerald",
-      "prize": "최장 20년간 국유재산 부지 무상/저리 사용 및 독점 개발권",
-      "prize_details": [
-        {
-          "rank": "선정 제안자",
-          "award": "국가철도공단 협약 체결",
-          "prize": "최장 20년간 국유철도 유휴부지 장기 개발·운영권 허가"
-        },
-        {
-          "rank": "우수 사업",
-          "award": "행정 인허가 인큐베이팅",
-          "prize": "철도공단-지자체-민간 3자 협약 및 인허가 원스톱 행정 지원"
-        }
-      ],
-      "benefits": [
-        "최장 20년간 안정적인 국유재산 장기 사용권 보장",
-        "철도공단 공식 개발 파트너십 구축 및 민관 거버넌스 지원"
-      ],
-      "target": "지방자치단체 및 민간 개발 제안자",
-      "target_details": "지방자치단체, 민간 디벨로퍼, 토목 엔지니어링 및 도시설계 전문기업 컨소시엄",
-      "status": "상시접수",
-      "status_color": "purple",
-      "period": "2026.01.27 ~ 12.31 (상시접수)",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "18:00",
-      "fields": [
-        "철도 폐선부지 및 폐터널 재생 인프라 개발",
-        "고가철도 교량 하부 주민친화 복합공간",
-        "환승 복합역사 입체개발",
-        "스마트 친환경 물류 인프라"
-      ],
-      "submission_info": "민간제안서, 토목/배치 기본구상도면, 재원조달계획서 및 사업타당성 분석 보고서",
-      "evaluation_steps": [
-        "제안서 수시 접수",
-        "철도공단 유휴부지 실무평가",
-        "철도유휴부지 활용심의위원회 최종 의결",
-        "사업 협약 체결"
-      ],
-      "contact": "국가철도공단 자산운영처 유휴부지개발부 (042-607-4235)",
-      "description": "철도 폐선부지, 복합역사 하부공간 및 선로 유휴부지를 활용한 주민친화 공간 조성 및 스마트 인프라 개발 제안 공모",
-      "link": "https://www.kr.or.kr/boardCnts/view.do?boardID=52&boardSeq=1122113",
-      "is_active": true,
-      "track": "civil",
-      "dday_info": {
-        "text": "D-6",
-        "days": 6,
-        "is_urgent": false,
-        "is_closed": false
-      },
-      "image": ""
     }
   ]
 }
