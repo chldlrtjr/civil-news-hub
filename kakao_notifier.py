@@ -19,6 +19,7 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 load_dotenv(os.path.join(BASE_DIR, ".env"))
 
 TOKEN_FILE = os.path.join(BASE_DIR, "kakao_token.json")
+REFRESH_FAILED_FILE = os.path.join(BASE_DIR, ".kakao_refresh_failed")
 SITE_URL = "https://civil-news-hub.vercel.app/"
 LAST_URL_FILE = os.path.join(BASE_DIR, "data", "last_tunnel_url.txt")
 TUNNEL_LOG_FILE = os.environ.get("TUNNEL_LOG_PATH", "/var/log/civil-tunnel.log")
@@ -46,6 +47,19 @@ def save_tokens(tokens):
     os.replace(temp_file, TOKEN_FILE)
 
 def refresh_access_token(tokens):
+    """토큰 갱신. 실패는 표시 파일로 남겨요: 카카오가 안 되면 카카오로 알릴 수 없어서 cron_scrape.sh 가 이 파일을 보고 다시 해 보거나 알려요"""
+    new_tokens = request_new_token(tokens) if tokens else None
+    try:
+        if new_tokens:
+            if os.path.exists(REFRESH_FAILED_FILE):
+                os.remove(REFRESH_FAILED_FILE)
+        else:
+            open(REFRESH_FAILED_FILE, "w").close()
+    except OSError as e:
+        print(f"[-] 갱신 실패 표시를 바꾸지 못했어요: {e}")
+    return new_tokens
+
+def request_new_token(tokens):
     """refresh_token을 사용하여 access_token을 새로 갱신 (영구 자동 연장)"""
     if not REST_API_KEY or not CLIENT_SECRET:
         print("[-] KAKAO_REST_API_KEY 또는 KAKAO_CLIENT_SECRET 환경변수가 설정되지 않아 토큰을 갱신할 수 없습니다.")
@@ -208,8 +222,7 @@ def main():
         sys.exit(0 if send_text_message(args.message) else 1)
 
     if args.refresh:
-        tokens = load_tokens()
-        sys.exit(0 if tokens and refresh_access_token(tokens) else 1)
+        sys.exit(0 if refresh_access_token(load_tokens()) else 1)
 
     if args.url:
         send_kakao_notice(args.url, force=True)

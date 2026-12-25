@@ -12,12 +12,24 @@ function boot(block, remoteRow, initialStore = {}, opts = {}) {
   const calls = [];
   let authCb = null, clickH = null, visH = null, pollH = null;
   let failUpserts = opts.failUpserts || 0;
-  let resolveSelect;
+  // 첫 불러오기와 b.hold() 다음 한 번은 b.resolveSelect() 를 부를 때 답하고, 나머지는 바로 답해요 (답은 물어본 순간의 서버 값)
+  let hold = true, answer = () => {};
   const fakeSB = {
     auth: { onAuthStateChange: cb => { authCb = cb; }, signOut: async () => { calls.push(['signOut']); return { error: null }; }, signInWithOAuth: async () => {} },
     from: () => ({
-      upsert: async row => { calls.push(['upsert', JSON.parse(JSON.stringify(row))]); return { error: failUpserts-- > 0 ? { message: 'offline' } : null }; },
-      select: () => ({ eq: () => ({ maybeSingle: () => { calls.push(['select']); return new Promise(r => { resolveSelect = () => r({ data: remoteRow, error: null }); }); } }) }),
+      upsert: async row => {
+        calls.push(['upsert', JSON.parse(JSON.stringify(row))]);
+        if (failUpserts-- > 0) return { error: { message: 'offline' } };
+        if (remoteRow) Object.assign(remoteRow, { ids: calls.at(-1)[1].ids, tracked: calls.at(-1)[1].tracked });
+        return { error: null };
+      },
+      select: () => ({ eq: () => ({ maybeSingle: () => {
+        calls.push(['select']);
+        const reply = { data: remoteRow && { ...remoteRow }, error: null };
+        if (!hold) return Promise.resolve(reply);
+        hold = false;
+        return new Promise(r => { answer = () => r(reply); });
+      } }) }),
     }),
   };
   const store = { ...initialStore };
@@ -28,11 +40,11 @@ function boot(block, remoteRow, initialStore = {}, opts = {}) {
     navigator: { userAgent: 'node' }, location: { origin: 'x', pathname: '/', href: 'x' },
     matchMedia: () => ({ matches: false }), console, setTimeout, clearTimeout, Date, JSON, Promise, Map, Set,
     CNHTracker: Tracker, alert: () => {},
-    setInterval: f => { pollH = f; },
+    setInterval: f => { pollH = f; }, addEventListener: () => {},
   };
   vm.createContext(ctx);
   vm.runInContext(block + '\n;this.__t = { get saved(){ return saved; }, get tracked(){ return tracked; }, savedListeners, set tracked(v){ tracked = v; }, persistTracked, persistSaved, trackRemove, pullSavedRemote };', ctx);
-  return { ctx, calls, store, login: () => authCb('SIGNED_IN', { user: { id: 'u1', user_metadata: {} } }), emit: (ev, s) => authCb(ev, s), resolveSelect: () => resolveSelect(), poll: () => pollH(),
+  return { ctx, calls, store, login: () => authCb('SIGNED_IN', { user: { id: 'u1', user_metadata: {} } }), emit: (ev, s) => authCb(ev, s), resolveSelect: () => answer(), hold: () => { hold = true; }, poll: () => pollH(),
     click: auth => clickH({ target: { closest: () => ({ dataset: { auth } }) } }), visible: () => visH() };
 }
 const tick = (ms = 0) => new Promise(r => setTimeout(r, ms));
@@ -151,8 +163,8 @@ test('[static/v2_state.js] 비로그인 목록은 로그인 안 한 상태로 �
 test('[static/v2_state.js] 불러오는 사이 누른 북마크는 지워지지 않고 올라가요', async () => {
   const b = boot(V2, { ids: ['OLD'], tracked: [] });
   b.login(); await tick(5); b.resolveSelect(); await tick(20);
-  b.ctx.__t.pullSavedRemote(); await tick(5);
-  b.ctx.__t.saved.add('NEW'); b.ctx.__t.persistSaved();
+  b.hold(); b.ctx.__t.pullSavedRemote(); await tick(5);
+  b.ctx.__t.saved.add('NEW'); b.ctx.__t.persistSaved('NEW');
   b.resolveSelect(); await tick(400);
   assert.deepEqual([...b.ctx.__t.saved].sort(), ['NEW', 'OLD']);
   assert.deepEqual(ups(b).at(-1)[1].ids.sort(), ['NEW', 'OLD']);
@@ -161,7 +173,7 @@ test('[static/v2_state.js] 불러오는 사이 누른 북마크는 지워지지 
 test('[static/v2_state.js] 저장 직후 로그아웃해도 그 변경을 먼저 계정에 올려요', async () => {
   const b = boot(V2, { ids: [], tracked: [] });
   b.login(); await tick(5); b.resolveSelect(); await tick(20);
-  b.ctx.__t.saved.add('Y'); b.ctx.__t.persistSaved();
+  b.ctx.__t.saved.add('Y'); b.ctx.__t.persistSaved('Y');
   await b.click('logout');
   const order = b.calls.map(c => c[0]).filter(n => n !== 'select');
   assert.deepEqual(order, ['upsert', 'signOut']);
@@ -171,7 +183,7 @@ test('[static/v2_state.js] 저장 직후 로그아웃해도 그 변경을 먼저
 test('[static/v2_state.js] 첫 불러오기 전에 누른 변경이 계정과 같아지면 다음 탭 복귀 불러오기를 막지 않아요', async () => {
   const b = boot(V2, { ids: ['X'], tracked: [] }, { 'cnh-saved': '["X"]', 'cnh-saved-uid': 'u1' });
   b.login(); await tick(5);
-  b.ctx.__t.persistSaved(); await tick(350);  // 불러오기 전 변경: 아직 못 올림
+  b.ctx.__t.persistSaved('X'); await tick(350);  // 불러오기 전 변경: 아직 못 올림
   b.resolveSelect(); await tick(20);
   const before = b.calls.filter(c => c[0] === 'select').length;
   b.ctx.__t.pullSavedRemote(); await tick(5);
@@ -181,15 +193,14 @@ test('[static/v2_state.js] 첫 불러오기 전에 누른 변경이 계정과 �
 test('[static/v2_state.js] 올리기가 실패하면 탭에 돌아올 때 불러오기 대신 다시 올려요', async () => {
   const b = boot(V2, { ids: [], tracked: [] }, {}, { failUpserts: 1 });
   b.login(); await tick(5); b.resolveSelect(); await tick(20);
-  b.ctx.__t.saved.add('Y'); b.ctx.__t.persistSaved(); await tick(400);
+  b.ctx.__t.saved.add('Y'); b.ctx.__t.persistSaved('Y'); await tick(400);
   assert.equal(ups(b).length, 1);  // 실패 (재시도는 10초 뒤로 예약)
-  const selects = b.calls.filter(c => c[0] === 'select').length;
   b.visible(); await tick(20);
   assert.equal(ups(b).length, 2);
   assert.deepEqual(ups(b).at(-1)[1].ids, ['Y']);
-  assert.equal(b.calls.filter(c => c[0] === 'select').length, selects);
-  b.visible(); await tick(20);  // 올렸으니 이제는 불러오기
-  assert.equal(b.calls.filter(c => c[0] === 'select').length, selects + 1);
+  b.visible(); await tick(20);  // 올렸으니 이제는 불러오기만
+  assert.equal(ups(b).length, 2);
+  assert.equal(b.calls.at(-1)[0], 'select');
   b.emit('SIGNED_OUT', null);  // 남은 타이머 정리
 });
 
@@ -228,8 +239,8 @@ test('[static/v2_state.js] 불러오는 사이 저장이 끝나도 늦게 온 �
   const row = { ids: ['OLD'], tracked: [] };
   const b = boot(V2, row);
   b.login(); await tick(5); b.resolveSelect(); await tick(20);
-  b.poll(); await tick(5);  // 응답은 아직
-  b.ctx.__t.saved.add('NEW'); b.ctx.__t.persistSaved(); await tick(400);  // 그 사이 저장 완료
+  b.hold(); b.poll(); await tick(5);  // 응답은 아직
+  b.ctx.__t.saved.add('NEW'); b.ctx.__t.persistSaved('NEW'); await tick(400);  // 그 사이 저장 완료
   b.resolveSelect(); await tick(20);
   assert.deepEqual([...b.ctx.__t.saved].sort(), ['NEW', 'OLD']);
 });

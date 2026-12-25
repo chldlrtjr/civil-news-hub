@@ -17,6 +17,8 @@ data/last_tunnel_url.txt
 screenshot_*.png
 scratch/
 .cron_fail_state
+.kakao_refresh_failed
+static/cnh_data_bundle.js.tmp
 backup.log
 data/poster_ocr_cache.json
 data/poster_ocr_cache.json.tmp

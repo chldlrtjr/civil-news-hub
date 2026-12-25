@@ -18,6 +18,7 @@ import sys
 
 HARD_RUNS = 2
 TRANSIENT_RUNS = 6  # 매시 수집이라 약 6시간
+REPEAT_RUNS = {"git push": 24, "git add": 24}  # 사이트 전체가 멈추는 실패는 알린 뒤에도 하루마다 다시 알려요
 
 TRANSIENT = re.compile(
     r"timed? ?out|시간 한도|NameResolution|No address associated|Name or service not known|name resolution"
@@ -49,7 +50,9 @@ def _load(path):
     try:
         with open(path, encoding="utf-8") as f:
             state = json.load(f)
-        return {"fails": dict(state["fails"]), "alerted": dict(state["alerted"])}
+        # alerted: {수집원: 마지막으로 알렸을 때의 연속 실패 수} (예전 파일에는 단계 이름이 적혀 있어요)
+        return {"fails": dict(state["fails"]),
+                "alerted": {n: c if isinstance(c, int) else 0 for n, c in state["alerted"].items()}}
     except (OSError, ValueError, KeyError, TypeError):  # 없음·예전 두 줄 형식
         return {"fails": {}, "alerted": {}}
 
@@ -85,11 +88,11 @@ def check(path, records):
         fails[name] = {"step": step, "count": prev["count"] + 1,
                        "hard": 0 if is_transient(error) else prev["hard"] + 1, "error": error}
 
-    new = [n for n in records if n not in alerted
+    new = [n for n in records if (n not in alerted or fails[n]["count"] - alerted[n] >= REPEAT_RUNS.get(n, 10**9))
            and (fails[n]["hard"] >= HARD_RUNS or fails[n]["count"] >= TRANSIENT_RUNS)]
     recovered = [n for n in alerted if n not in fails]
     pending = {n: s for n, s in alerted.items() if n not in recovered}
-    pending.update({n: fails[n]["step"] for n in new})
+    pending.update({n: fails[n]["count"] for n in new})
     _save(path, {"fails": fails, "alerted": alerted, "pending": pending})
 
     parts = []

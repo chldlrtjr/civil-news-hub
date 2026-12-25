@@ -5,6 +5,9 @@ const V2 = {
   today: kstToday(),
   render(){}
 };
+// 자료를 하나도 못 받았으면 '0개'가 아니라 못 받았다고 알려요
+if (!V2.data.meta) for (const id of ['pc-home', 'm-home'])
+  document.getElementById(id).insertAdjacentHTML('beforebegin', '<p class="data-fail" role="alert">자료를 불러오지 못했어요. 잠시 후 <a href="./">다시 열어</a> 주세요</p>');
 
 (() => {
   const pc = document.getElementById('v2pc'), m = document.getElementById('v2m');
@@ -48,6 +51,8 @@ const stored = CNHv2.readJSON(LS, 'cnh-v2-interests', NO_INTERESTS);
 let interests = Object.fromEntries(Object.keys(NO_INTERESTS).map(k => [k, Array.isArray(stored[k]) ? stored[k] : []]));
 let editingInterests = false;
 
+// 저장한 것 가운데 지금 자료에 있는 항목. 나머지는 마감됐거나 오래돼 목록에서 빠진 것
+const savedNow = () => CNHv2.savedList(saved, { news: V2.data.NEWS, contests: V2.data.CONTESTS, jobs: V2.data.JOBS, albas: V2.data.ALBA, sw: V2.data.SW });
 // 원문 링크: 수집 데이터에서 id로 찾고, 없으면(사라진 공고) 진행 카드에 저장된 링크
 function linkOf(id){
   const d = V2.data;
@@ -177,7 +182,7 @@ function pcHomeHtml(){
   const acct = `<section class="card acct"><div>${authUser
     ? `<div class="acct-name">${esc(meta.full_name || meta.name || '내 계정')}님</div><p class="acct-hint">저장 목록이 PC와 휴대폰에서 같이 보여요</p>`
     : `<h2>내 저장함</h2><p class="acct-hint">${SB ? '로그인하면 PC와 휴대폰에서 같은 목록을 봐요' : '저장한 항목은 이 브라우저에 보관돼요'}</p>`}</div>
-    <div class="acct-stats"><a href="#my"><span>저장한 공고</span><b>${saved.size}</b></a><a href="#my"><span>진행 중인 도전</span><b>${CNHTracker.visible(tracked).length}</b></a></div>
+    <div class="acct-stats"><a href="#my"><span>저장한 항목</span><b>${savedNow().length}</b></a><a href="#my"><span>진행 중인 도전</span><b>${CNHTracker.sortActive(tracked, today).length}</b></a></div>
     ${!authUser && SB ? '<button type="button" class="btn-full" data-auth="login">구글 로그인</button>' : ''}</section>`;
 
   // 사이드 2: 이번 달 달력, 저장한 일정이 있는 날에 점
@@ -246,7 +251,7 @@ document.addEventListener('click', e => {
 savedListeners.push(() => { renderAuth(); V2.render(); });
 renderAuth();
 // 탭을 열어 둔 채 오래 두면 뉴스 'N분 전'이, 자정을 넘기면 D-day·오늘 일정이 틀려요: 돌아올 때 다시 계산해 그려요
-document.addEventListener('visibilitychange', () => {
+function refreshTimes(){
   if (document.hidden) return;
   const now = Date.now(), t = kstToday();
   let changed = false;
@@ -261,4 +266,6 @@ document.addEventListener('visibilitychange', () => {
     });
   }
   if (changed) V2.render();
-});
+}
+document.addEventListener('visibilitychange', refreshTimes);
+setInterval(() => { if (kstToday() !== V2.today) refreshTimes(); }, 60000);  // 화면을 켜 둔 채 자정을 넘길 때

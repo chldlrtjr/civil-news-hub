@@ -19,7 +19,12 @@ create policy "본인 북마크만" on public.user_saved
 alter table public.user_saved add column if not exists tracked jsonb not null default '[]'::jsonb;
 
 -- 2026-11-24 보안 경고 정리: 새 표에 RLS를 자동으로 켜는 이벤트 트리거 함수는 API(rpc)로 부를 필요가 없어요
-revoke execute on function public.rls_auto_enable() from public, anon, authenticated;
+-- (Supabase 가 만들어 준 함수라 새 프로젝트에는 없을 수 있어요. 없으면 넘어가요: 하나라도 실패하면 이 파일 전체가 취소돼서)
+do $$ begin
+  if to_regprocedure('public.rls_auto_enable()') is not null then
+    revoke execute on function public.rls_auto_enable() from public, anon, authenticated;
+  end if;
+end $$;
 
 -- 2026-11-24 마이페이지 "계정 삭제": 로그인한 본인 계정만 지워요. auth.users를 지우면 user_saved·세션·연동 정보가 함께 지워져요(on delete cascade)
 create or replace function public.delete_my_account() returns void

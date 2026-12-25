@@ -81,11 +81,15 @@
   /* ---------- 상세 (PC 오른쪽 칸과 모바일 시트가 같은 내용) ---------- */
   // 못 불러온 포스터(주소 오류·CSP img-src 밖 주소)는 빈 칸 대신 지워요. CSP 가 인라인 onerror 를 막아서 문서에서 가로채요(error 는 거품이 안 올라와 캡처로)
   document.addEventListener('error', (e) => { if (e.target instanceof HTMLImageElement && e.target.classList.contains('poster')) e.target.remove(); }, true);
+  const openedPosters = new Set();
   function detailHtml(kind, x, titleId) {
     const t = V2.today, rows = [], blocks = [];
     const dl = (k, v) => { if (v) rows.push(`<div><dt>${k}</dt><dd>${v}</dd></div>`); };
     // 상세 사진은 이제 포스터만: 무엇의 포스터인지 대체 텍스트로 알려요 (내용은 아래 글로도 제공)
-    const img = (src, title) => (isWeb(src) ? `<img class="dt-img poster" src="${esc(src)}" alt="${esc(title)} 포스터" loading="lazy" referrerpolicy="no-referrer">` : '');
+    // 1MB 넘는 포스터(교내 공지에 14MB짜리도 있어요)는 휴대폰에서 누를 때만 받아요. 크기는 수집할 때 적어 둔 값
+    const img = (src, title, bytes) => (!isWeb(src) ? '' : bytes > 1e6 && isPhoneView() && !openedPosters.has(src)
+      ? `<button type="button" class="btn dt-poster" data-poster="${esc(src)}">포스터 보기 (${Math.round(bytes / 1e6)}MB)</button>`
+      : `<img class="dt-img poster" src="${esc(src)}" alt="${esc(title)} 포스터" loading="lazy" referrerpolicy="no-referrer">`);
     const due = (d) => (CNHv2.isDate(d) ? dayText(d) : '상시 모집');
     // 접수 기간 끝날이 마감일이면 '마감' 줄은 겹쳐서 빼요
     const period = (p, d) => { dl('접수 기간', esc(p)); if (!CNHv2.periodSaysDeadline(p, d)) dl('마감', due(d)); };
@@ -99,7 +103,7 @@
       if (rel.length) blocks.push(`<h3 class="dt-h">같은 소식을 다룬 기사 ${rel.length}</h3><ul class="dt-links">${rel.map((r) =>
         `<li><a href="${esc(r.link)}" target="_blank" rel="noopener noreferrer"><b>${esc(r.publisher)}</b>${esc(r.title)}</a></li>`).join('')}</ul>`);
     } else if (kind === 'contest') {
-      meta = x.org; media = img(x.image, x.title);
+      meta = x.org; media = img(x.image, x.title, x.imageBytes);
       dl('분야', `<i class="dot" style="--dot:var(--c-${COLOR[x.category] || 'general'})"></i>${esc(x.category)}`);
       period(x.period, x.deadline);
       dl('결과 발표', esc(x.resultLabel || dayText(x.resultDate)));
@@ -147,6 +151,9 @@
     return `<article class="dt">${kindTag}<h2 class="dt-t"${titleId ? ` id="${titleId}"` : ''}>${esc(kind === 'job' ? x.role : x.title)}</h2>${meta ? `<p class="dt-meta">${esc(meta)}</p>` : ''}`
       + `${rows.length ? `<dl class="dt-dl">${rows.join('')}</dl>` : ''}${media}${lede}${blocks.join('')}${bar ? `<div class="dt-bar">${bar}</div>` : ''}</article>`;
   }
+
+  // 저장해 둔 것 가운데 지금 자료에 없는 수. 자료를 못 받은 날에는 세지 않아요
+  const goneText = (entries) => (D().meta && saved.size > entries.length ? `마감됐거나 오래된 ${saved.size - entries.length}개는 목록에서 빠졌어요` : '');
 
   /* ---------- 탭마다 무엇을 보여 줄지 (두 화면이 같이 써요) ---------- */
   function model(route) {
@@ -204,7 +211,7 @@
     }
     if (route === 'saved') {
       const entries = CNHv2.savedList(saved, { news: d.NEWS, contests: d.CONTESTS, jobs: d.JOBS, albas: d.ALBA, sw: d.SW });
-      return { title: '저장', sub: entries.length ? `저장한 항목 ${entries.length}개 · 최근에 저장한 순` : '', groups: [{ key: 'saved', entries, empty: '목록의 책갈피 버튼을 누르면 여기에 모여요' }] };
+      return { title: '저장', sub: [entries.length ? `저장한 항목 ${entries.length}개 · 최근에 저장한 순` : '', goneText(entries)].filter(Boolean).join(' · '), groups: [{ key: 'saved', entries, empty: '목록의 책갈피 버튼을 누르면 여기에 모여요' }] };
     }
     if (route === 'search') {
       const r = CNHv2.searchAll({ news: d.NEWS, contests: d.CONTESTS, jobs: d.JOBS, albas: d.ALBA, exams: d.EXAMS, sw: d.SW }, ui.q, t);
@@ -252,11 +259,11 @@
   const STEPS = ['todo', 'submitted', 'review', 'result'];
   const tkBtn = (act, id, label, cls = '') => `<button type="button" class="btn sm ${cls}" data-trk="${act}" data-id="${esc(id)}">${label}</button>`;
   function trkHtml(c, t) {
-    const T = CNHTracker, s = T.stageOf(c, t), win = tkBtn('win', c.id, '수상·합격', 'pri') + tkBtn('lose', c.id, '미선정');
+    const T = CNHTracker, s = T.stageOf(c, t), due = CNHv2.isDate(c.deadline) ? c.deadline : '', win = tkBtn('win', c.id, '수상·합격', 'pri') + tkBtn('lose', c.id, '미선정');
     let sub = '', btns = '';
-    if (s === 'todo') { const d = c.deadline ? T.daysBetween(t, c.deadline) : null; sub = d == null ? '상시 모집' : d === 0 ? '오늘 마감' : `마감까지 ${d}일`; btns = tkBtn('submit', c.id, '제출했어요', 'pri'); }
+    if (s === 'todo') { const d = due ? T.daysBetween(t, due) : null; sub = d == null ? '상시 모집' : d === 0 ? '오늘 마감' : `마감까지 ${d}일`; btns = tkBtn('submit', c.id, '제출했어요', 'pri'); }
     if (s === 'missed') { sub = `${mmdd(c.deadline)} 마감, 제출 기록 없음`; btns = tkBtn('submit', c.id, '제출했어요'); }
-    if (s === 'submitted') { sub = `${mmdd(c.submittedAt)} 제출` + (c.deadline ? ` · ${mmdd(c.deadline)} 마감` : ''); btns = (c.deadline ? '' : win) + tkBtn('unsubmit', c.id, '되돌리기'); }
+    if (s === 'submitted') { sub = `${mmdd(c.submittedAt)} 제출` + (due ? ` · ${mmdd(due)} 마감` : ''); btns = (due ? '' : win) + tkBtn('unsubmit', c.id, '되돌리기'); }
     if (s === 'review') {
       sub = `심사 ${Math.max(0, T.daysBetween(c.deadline, t))}일째` + (c.resultDate || c.resultLabel ? ` · 발표 예정 ${esc(c.resultLabel || mmdd(c.resultDate))}` : '');
       if (c.resultDate && t > c.resultDate) sub += '<b>결과가 나왔을 거예요. 확인해 보세요</b>';
@@ -276,6 +283,8 @@
       <span>${c.kind === 'job' ? '채용' : '공모전'} · ${esc(c.org)} · ${c.submittedAt ? mmdd(c.submittedAt) + ' 제출 · ' : ''}${mmdd(c.resultAt)} 결과</span></div>
       <div class="tk-acts">${conf ? `${tkBtn('del-no', c.id, '취소')}${tkBtn('del-yes', c.id, '삭제', 'danger')}` : `${tkBtn('undo', c.id, '되돌리기')}<button type="button" class="tk-del" data-trk="del" data-id="${esc(c.id)}" aria-label="${esc(c.title)} 삭제">${I.trash}</button>`}</div></li>`;
   }
+  const savedBody = (screen, entries) => (goneText(entries) ? `<p class="l-note">${goneText(entries)}</p>` : '')
+    + listHtml(screen, 'my-saved', entries, screen === 'pc' ? ui.sel.my : null, '목록의 책갈피 버튼을 누르면 여기에 모여요');
   function myModel(screen) {
     const d = D(), t = V2.today;
     const src = new Map([...(d.CONTESTS || []), ...(d.JOBS || [])].map((x) => [String(x.id), x]));
@@ -286,7 +295,7 @@
     let body;
     if (ui.mySeg === 'active') body = active.length ? `<ul class="tks">${active.map((c) => trkHtml(c, t)).join('')}</ul>`
       : '<div class="l-empty">진행 중인 도전이 없어요. 공모전·채용 상세에서 "도전 목록에 추가"를 누르면 마감과 발표를 챙겨 드려요<div class="empty-go"><a class="btn" href="#contests">공모전 보기</a><a class="btn" href="#jobs">채용 보기</a></div></div>';
-    else if (ui.mySeg === 'saved') body = listHtml(screen, 'my-saved', savedEntries, screen === 'pc' ? ui.sel.my : null, '목록의 책갈피 버튼을 누르면 여기에 모여요');
+    else if (ui.mySeg === 'saved') body = savedBody(screen, savedEntries);
     else body = recs.length ? `<ul class="tks">${recs.map(recHtml).join('')}</ul>` : '<p class="l-empty">결과가 나온 도전이 여기에 모여요</p>';
     const meta = (authUser && authUser.user_metadata) || {};
     // 로그인 영역에도 처리방침을 둬요(작성지침: 첫 화면에서 찾기 어려우면 메뉴·로그인 영역에 추가 공개)
@@ -306,7 +315,7 @@
       const first = m.savedEntries.slice(0, ui.shown['pc:my-saved'] || PER.pc);
       if (!first.some((e) => keyOf(e.kind, e.item) === ui.sel.my)) ui.sel.my = first.length ? keyOf(first[0].kind, first[0].item) : null;
       const sel = findItem(ui.sel.my);
-      if (sel) { m.body = listHtml('pc', 'my-saved', m.savedEntries, ui.sel.my); detail = detailHtml(sel.kind, sel.item); }
+      if (sel) { m.body = savedBody('pc', m.savedEntries); detail = detailHtml(sel.kind, sel.item); }
     }
     const main = `<section class="md-list" aria-label="마이페이지 목록"><div class="fbar">${m.segs}</div>${m.body}</section>`;
     return `<div class="pg-head"><h1>마이페이지</h1><p class="sub">진행 중인 도전 ${m.active.length}개 · 저장한 항목 ${m.savedEntries.length}개</p></div>
@@ -377,17 +386,26 @@
       scrollTo(0, 0);
     }
     V2.render();
+    syncSheet();
   }
 
   /* ---------- 모바일 상세 시트 ---------- */
-  let sheetFrom = null;
+  // 연 상세는 방문 기록(history.state.sheet)에 남겨요: 뒤로 가기는 탭을 떠나지 않고 상세만 닫고, 다른 화면에서 돌아오거나 새로고침하면 보던 상세를 다시 열어요
+  let sheetFrom = null, goingBack = false;
+  function openSheet(key) { history.pushState({ sheet: key }, ''); syncSheet(); }
+  // 빨리 두 번 눌러도 한 번만 뒤로 가요 (두 번 가면 이전 탭으로 나가 버려요)
+  function backSheet() { if (ui.sheet && !goingBack) { goingBack = true; history.back(); } }
+  function syncSheet() {
+    const key = isPhoneView() && history.state && history.state.sheet;
+    if (key && findItem(key)) showSheet(key); else closeSheet();
+  }
   function renderSheet() {
     if (!ui.sheet) return;
     const e = findItem(ui.sheet);
     if (!e) { closeSheet(); return; }
     $('m-sheet-body').innerHTML = detailHtml(e.kind, e.item, 'm-sheet-t');
   }
-  function openSheet(key) {
+  function showSheet(key) {
     ui.sheet = key; sheetFrom = key;
     renderSheet();
     $('m-sheet').hidden = false; document.body.style.overflow = 'hidden';
@@ -428,6 +446,10 @@
     const t = e.target;
     // 캘린더 메뉴: 항목을 고르거나 바깥을 누르면 닫아요
     document.querySelectorAll('details.dt-calm[open]').forEach((d) => { if (!d.contains(t) || t.closest('.dt-menu a, .dt-menu button')) d.open = false; });
+    if (t.closest('.dt-bar a[href="#my"]')) {  // "마이에서 보기": 어디서 눌러도 진행 중인 도전이 보이게
+      if (location.hash !== '#my') { ui.mySeg = 'active'; return; }
+      e.preventDefault(); setFilter('mySeg', 'active'); backSheet(); return;  // 이미 마이면 주소가 안 바뀌어 상세가 그대로 남아요
+    }
     const open = t.closest('[data-open]');
     if (open) {
       if (isPhoneView()) { openSheet(open.dataset.open); return; }
@@ -447,7 +469,14 @@
     if (more) { const k = more.dataset.more; ui.shown[k] = (ui.shown[k] || PER[k.split(':')[0]]) + PER[k.split(':')[0]]; V2.render(); return; }
     const f = t.closest('button[data-f]');
     if (f) { setFilter(f.dataset.f, f.dataset.v); return; }
-    if (t.closest('[data-sheet-close]')) { closeSheet(); return; }
+    if (t.closest('[data-sheet-close]')) { backSheet(); return; }
+    const po = t.closest('[data-poster]');
+    if (po) {
+      openedPosters.add(po.dataset.poster); V2.render();
+      const shown = $('m-sheet-body').querySelector('img.poster');  // 누른 버튼이 사라지니 포커스는 그림으로
+      if (shown) { shown.tabIndex = -1; shown.focus({ preventScroll: true }); }
+      return;
+    }
     const b = t.closest('[data-trk]');
     if (b) {
       const id = b.dataset.id, act = b.dataset.trk;
@@ -468,7 +497,17 @@
     const q = (form.querySelector('input[name="q"]').value || '').trim();
     location.hash = 'search' + (q ? '=' + encodeURIComponent(q) : '');
   });
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && ui.sheet) closeSheet(); });
+  // Esc: 열린 캘린더 메뉴가 있으면 그것만, 없으면 상세를 닫아요
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    const menu = document.querySelector('details.dt-calm[open]');
+    if (menu) { menu.open = false; menu.querySelector('summary').focus(); } else backSheet();
+  });
+  addEventListener('popstate', () => {
+    goingBack = false;
+    const { route, q } = parseHash();
+    if (route === ui.route && q === ui.q) syncSheet();  // 주소까지 바뀌는 이동은 hashchange(onRoute)가 맡아요
+  });
   // 화면이 PC↔모바일로 바뀌면 열린 시트는 닫아요
   addEventListener('resize', () => { if (ui.sheet && !isPhoneView()) closeSheet(false); });
   addEventListener('hashchange', onRoute);

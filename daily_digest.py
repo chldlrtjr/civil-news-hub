@@ -29,6 +29,7 @@ import re
 import sys
 import json
 import argparse
+import hashlib
 import subprocess
 import tempfile
 import unicodedata
@@ -75,12 +76,22 @@ def coverage_count(article):
     return max(1, len(publishers))
 
 
-def select_top_articles(articles, target_date, top_n=TOP_N):
-    """target_date(KST) 기사 중 보도량 → 최신순으로 정렬해 top_n 선정 (분야 제한 없음)"""
-    pool = [
-        a for a in articles
-        if article_date_kst(a) == target_date and not a.get("is_opinion") and a.get("title")
-    ]
+def group_links(article):
+    """묶음에 든 기사 주소들 (digest.json 이 커지지 않게 짧은 해시로)"""
+    links = {m.get("link") for m in [article, *(article.get("related_articles") or [])]} - {None, ""}
+    return {hashlib.sha1(x.encode("utf-8")).hexdigest()[:12] for x in links}
+
+
+def select_top_articles(articles, target_date, top_n=TOP_N, sent_links=()):
+    """target_date(KST)에 보도된 소식을 보도량 → 최신순으로 top_n 선정 (분야 제한 없음). sent_links: 요 며칠 보낸 기사(group_links)는 빼요.
+    묶음 대표는 가장 최신 기사라 오늘 새벽 것일 수 있어서, 대표가 그날 기사가 아니어도 그날 두 곳 이상 썼으면 그날 소식으로 봐요"""
+    sent, pool = set(sent_links), []
+    for a in articles:
+        if a.get("is_opinion") or not a.get("title") or group_links(a) & sent:
+            continue
+        that_day = {m.get("publisher") or m.get("link") for m in [a, *(a.get("related_articles") or [])] if article_date_kst(m) == target_date}
+        if article_date_kst(a) == target_date or len(that_day) >= 2:
+            pool.append(a)
     pool.sort(key=lambda a: (coverage_count(a), a.get("iso_date") or ""), reverse=True)
     return pool[:top_n]
 
@@ -126,7 +137,7 @@ def build_prompt(articles):
         related = "; ".join(r.get("title", "") for r in (a.get("related_articles") or [])[:4])
         lines.append(
             f"[{i}] 제목: {a.get('title')}\n언론사: {a.get('publisher')}\n분야: {a.get('category_name')}\n"
-            f"본문 일부: {clean_text(a.get('snippet'))}\n관련 보도 제목: {related or '없음'}"
+            f"본문 일부: {clean_text(a.get('snippet')) or '없음'}\n관련 보도 제목: {related or '없음'}"
         )
     return (
         "너는 토목·건설 분야 카드뉴스 에디터야. 아래 기사 각각을 요약해.\n"
@@ -522,6 +533,20 @@ def print_chat_ids(token):
 # ---------------------------------------------------------------------------
 # main
 # ---------------------------------------------------------------------------
+RECENT_DAYS = 4  # 이만큼 앞서 보낸 소식은 다시 보내지 않아요
+
+
+def load_recent_links(target_date):
+    """최근 RECENT_DAYS 일 안에 고른 소식의 기사들 {날짜: [group_links]} (data/digest.json 에 함께 보관)"""
+    try:
+        with open(BUILT_FILE, encoding="utf-8") as f:
+            recent = json.load(f).get("recent") or {}
+    except (OSError, ValueError):
+        return {}
+    oldest = (target_date - timedelta(days=RECENT_DAYS)).isoformat()
+    return {d: links for d, links in recent.items() if oldest <= d < target_date.isoformat()}
+
+
 def main():
     p = argparse.ArgumentParser(description="아침 토목 뉴스 Top 5 카드뉴스 (텔레그램)")
     p.add_argument("--date", help="대상 날짜 YYYY-MM-DD (기본: KST 기준 어제)")
@@ -561,15 +586,17 @@ def main():
     else:
         with open(NEWS_FILE, encoding="utf-8") as f:
             articles = json.load(f).get("articles", [])
-        top = select_top_articles(articles, target_date)
+        recent = load_recent_links(target_date)
+        top = select_top_articles(articles, target_date, sent_links=[x for links in recent.values() for x in links])
         if not top:
             print(f"[-] {target_date} 기사가 없어 발송하지 않아요.")
             return
         items = build_items(top, use_ai=not args.no_ai)
 
     if args.build:
+        recent[target_date.isoformat()] = sorted(x for a in top for x in group_links(a))
         with open(BUILT_FILE, "w", encoding="utf-8") as f:
-            json.dump({"date": target_date.isoformat(), "items": items}, f, ensure_ascii=False, indent=1)
+            json.dump({"date": target_date.isoformat(), "items": items, "recent": recent}, f, ensure_ascii=False, indent=1)
         print(f"[+] {target_date} 요약 저장: {BUILT_FILE}")
         return
 

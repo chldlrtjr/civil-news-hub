@@ -43,7 +43,7 @@ jcloud 서버 (cron)                    GitHub                         방문자
 
 ### 서버 운영 (보안)
 
-- **코드 배포는 사람이 직접 해요.** 서버 감시기(`auto_deploy_watcher.sh`)는 데이터만 바뀐 커밋(`data/**`, `static/cnh_data_bundle.js`)만 자동으로 받아요. 코드가 바뀐 커밋이 main 에 올라오면 받지 않고 카카오로 알려요(그동안 수집 push 도 멈춰요). 판정 규칙은 `server/deploy_guard.sh`에 있어요. PC 에서 push 한 뒤 이 한 줄로 배포해요:
+- **코드 배포는 사람이 직접 해요.** 서버 감시기(`auto_deploy_watcher.sh`)는 데이터만 바뀐 커밋(`data/**`, `static/cnh_data_bundle.js`)만 자동으로 받아요. 코드가 바뀐 커밋이 main 에 올라오면 받지 않고 카카오로 알려요. 그동안에도 수집은 옛 코드로 돌고, 자료만 그 커밋 위에 얹어 올려요(`push_data_on_top`). 코드와 함께 올린 수집 자료(`data/*.json`)는 승인 전에 정시 수집이 돌면 옛 코드의 자료로 덮이고, 승인한 뒤 다음 정시에 새 코드로 다시 만들어져요. 판정 규칙은 `server/deploy_guard.sh`에 있어요. PC 에서 push 한 뒤 이 한 줄로 배포해요:
   `ssh jcloud ~/workspace/server/approve_deploy.sh $(git rev-parse HEAD)`
 - **아침 요약 Codex 는 도구(셸·웹검색 등)를 모두 끄고 빈 임시 폴더에서 돌아요.** 기사에 숨긴 지시가 서버 파일을 읽거나 명령을 돌리지 못하게 하고, 결과는 비밀값 대조·영숫자·주소 검사를 거쳐요. jcloud 는 학교에서 빌린 서버라 계정·sudo 같은 서버 설정은 바꾸지 않아요. Codex 로그인이 풀리면:
   `ssh -t jcloud codex login --device-auth`

@@ -9,5 +9,8 @@ if ('caches' in window) caches.keys().then(keys => keys.forEach(k => { if (k.inc
 ['cnh-live-cache-v1', 'cnh-live-cache-v2'].forEach(k => { try { localStorage.removeItem(k); } catch(e){} });
 // 방문 통계(Vercel Web Analytics): 처리방침 개정 시행일(7일 전 공고 약속)부터만 켜요
 if (Date.now() >= Date.parse('2026-12-14T00:00:00+09:00')) {
+  // 주소에서 ? 와 # 뒤는 빼고 보내요: 로그인 코드(?code=)와 검색어(#search=)가 함께 나가요
+  window.va = window.va || function(){ (window.vaq = window.vaq || []).push(arguments); };
+  window.va('beforeSend', e => ({ ...e, url: e.url.split(/[?#]/)[0] }));
   const va = document.createElement('script'); va.defer = true; va.src = '/_vercel/insights/script.js'; document.head.appendChild(va);
 }

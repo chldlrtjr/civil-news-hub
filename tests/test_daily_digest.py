@@ -22,6 +22,51 @@ def test_only_target_date_and_no_opinion():
     assert [a["id"] for a in picked] == ["1"]
 
 
+def linked(i, day, others):
+    """대표 기사 i(day일) + 묶인 기사 [(주소, 날짜)…]"""
+    return {**art(i, day, hour=7), "related_articles": [
+        {"publisher": f"타사{link}", "title": "t", "link": link, "iso_date": f"2026-11-{d:02d}T10:00:00+09:00"} for link, d in others]}
+
+
+def test_cluster_led_by_this_mornings_article_still_counts_for_yesterday():
+    # 묶음 대표는 가장 최신 기사: 오늘 새벽에 한 곳이 더 쓰면 어제 가장 크게 보도된 소식이 통째로 빠졌어요 (27일치 1~3위 81개 중 46개)
+    big = linked(1, 6, [("a", 5), ("b", 5), ("c", 5)])
+    new_today = linked(2, 6, [("d", 6), ("e", 5)])  # 어제는 한 곳뿐: 내일 요약 몫
+    small = art(3, 5)
+    assert [a["id"] for a in dd.select_top_articles([big, new_today, small], date(2026, 11, 5))] == ["1", "3"]
+
+
+def test_news_sent_on_recent_days_is_not_sent_again():
+    big, other = linked(1, 5, [("a", 4), ("b", 5)]), art(2, 5)
+    sent = dd.group_links(linked(9, 4, [("a", 4), ("z", 4)]))
+    assert [a["id"] for a in dd.select_top_articles([big, other], date(2026, 11, 5), sent_links=sent)] == ["2"]
+
+
+def test_build_remembers_what_was_sent_for_a_few_days(monkeypatch, tmp_path):
+    import json as _json
+    built, news = tmp_path / "digest.json", tmp_path / "news.json"
+    monkeypatch.setattr(dd, "BUILT_FILE", str(built))
+    monkeypatch.setattr(dd, "NEWS_FILE", str(news))
+
+    def build(day, articles):
+        news.write_text(_json.dumps({"articles": articles}), encoding="utf-8")
+        monkeypatch.setattr(sys, "argv", ["dd", "--build", "--no-ai", "--date", f"2026-11-{day:02d}"])
+        dd.main()
+        return _json.loads(built.read_text(encoding="utf-8"))
+    assert [x["title"] for x in build(5, [linked(1, 5, [("a", 5)])])["items"]] == ["기사 1"]
+    assert [x["title"] for x in build(5, [linked(1, 5, [("a", 5)])])["items"]] == ["기사 1"]  # 같은 날 다시 만들어도 그대로
+    again = build(6, [linked(3, 6, [("a", 5), ("c", 6)]), art(4, 6)])  # 같은 소식의 뒷이야기 + 새 소식
+    assert [x["title"] for x in again["items"]] == ["기사 4"]
+    assert sorted(again["recent"]) == ["2026-11-05", "2026-11-06"]
+    assert sorted(build(10, [art(5, 10)])["recent"]) == ["2026-11-06", "2026-11-10"]  # 나흘 지난 기록은 지워요
+
+
+def test_article_without_summary_uses_only_its_title():
+    a = {**art(1, 5), "snippet": ""}
+    assert dd.fallback_summary(a)["summary"] == "기사 1"
+    assert "본문 일부: 없음" in dd.build_prompt([a])
+
+
 def test_kst_date_boundary():
     a = art(1, 5)
     a["iso_date"] = "2026-11-04T16:00:00+00:00"  # = 11-05 01:00 KST

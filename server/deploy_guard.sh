@@ -35,18 +35,38 @@ notify() {
   if [ -n "$CNH_NOTIFY_CMD" ]; then "$CNH_NOTIFY_CMD" "$1"; else venv/bin/python3 kakao_notifier.py --message "$1"; fi
 }
 
+# 원격에 우리에게 없는 커밋(승인 전 코드, 비상 수집)이 있어 push 가 막힐 때: 그 커밋은 받지 않고, 지금 HEAD 의 <파일>들만 원격 위에 얹어 올려요
+# 사용: push_data_on_top <커밋 메시지> <파일...>  (작업 폴더와 HEAD 는 그대로)
+push_data_on_top() {
+  local msg="$1" base tree idx commit; shift
+  git fetch -q origin main && base="$(git rev-parse FETCH_HEAD)" || return 1
+  idx="$(mktemp -u)"
+  tree="$(export GIT_INDEX_FILE="$idx"
+    git read-tree "$base" && git ls-tree HEAD -- "$@" | git update-index --index-info && git write-tree)" || { rm -f "$idx"; return 1; }
+  rm -f "$idx"
+  [ "$tree" = "$(git rev-parse "$base^{tree}")" ] && return 0  # 이미 같은 자료
+  commit="$(git commit-tree "$tree" -p "$base" -m "$msg")" || return 1  # 빈칸인 채 push 하면 main 을 지우라는 뜻이 돼요
+  git push -q origin "$commit:refs/heads/main"
+}
+
 # 감시기 한 회차(cnh_git.lock 을 쥔 채로 불러요): 원격 main 을 받아 보고 배포하거나, 막고 카카오로 알려요
 check_remote() {
-  local target changed
+  local target changed known
   git fetch -q origin main || return 1
   target="$(git rev-parse FETCH_HEAD)" || return 1
   # 이미 있거나 로컬이 앞섬(수집 커밋 push 대기·재시도 중): reset 하면 못 올린 수집 커밋이 지워져요
   git merge-base --is-ancestor "$target" HEAD && return 0
   if may_deploy "$target"; then
+    rm -f "$BLOCK_STATE_FILE"  # 막았던 코드가 풀렸거나 되돌려졌어요: 같은 코드가 다시 올라오면 다시 알려요
     bash ./deploy.sh "$target"
     return
   fi
-  [ "$(cat "$BLOCK_STATE_FILE" 2>/dev/null)" = "$target" ] && return 0
+  known="$(cat "$BLOCK_STATE_FILE" 2>/dev/null)"
+  # 이미 알린 코드이거나 그 위에 자료만 더 올라온 것이면(push_data_on_top) 다시 알리지 않아요
+  if [ -n "$known" ] && only_data_changed "$known" "$target"; then
+    (umask 077; echo "$target" > "$BLOCK_STATE_FILE")
+    return 0
+  fi
   changed="$(git diff-tree -r --no-renames --name-only HEAD "$target" | grep -v '^data/' | head -5 | tr '\n' ' ')"
   echo "[$(date '+%F %T')] 코드가 바뀐 커밋 ${target}: 승인 전이라 배포하지 않아요 (${changed})"
   if notify "[Civil News Hub] main 에 코드가 바뀐 커밋이 올라왔어요. 서버는 받지 않았어요.
@@ -56,7 +76,7 @@ check_remote() {
 
 직접 올린 게 맞으면 PC 에서:
 ssh jcloud ~/workspace/server/approve_deploy.sh ${target}
-모르는 커밋이면 GitHub 에서 바로 확인하세요. 그동안 수집 데이터 push 도 멈춰요."; then
+모르는 커밋이면 GitHub 에서 바로 확인하세요. 수집 자료는 계속 올라가고, 서버는 옛 코드로 돌아요."; then
     (umask 077; echo "$target" > "$BLOCK_STATE_FILE")  # 보내기에 성공했을 때만: 실패하면 다음 회차에 다시 보내요
   fi
   return 0

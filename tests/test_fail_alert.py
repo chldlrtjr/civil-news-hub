@@ -45,6 +45,16 @@ class FailAlertTest(unittest.TestCase):
         self.assertEqual(self.run_once(위비티=LAYOUT), "")
         self.assertIn("위비티: 확인 필요", self.run_once(위비티=LAYOUT))
 
+    def test_site_wide_failure_is_alerted_again_every_day(self):
+        # push 가 이틀 넘게(62회) 막혀 있는데 알림은 첫날 한 번뿐이었어요
+        sent = [i for i in range(1, 63) if self.run_once(step="git push", **{"git push": "3회 연속 실패"})]
+        self.assertEqual(sent, [2, 26, 50])
+        self.assertEqual([i for i in range(1, 63) if self.run_once(위비티=LAYOUT)], [1, 2])  # 1 은 git push 복구 알림
+
+    def test_daily_repeat_is_retried_when_it_cannot_be_sent(self):
+        sent = [i for i in range(1, 60) if self.run_once(sent_ok=i != 26, step="git push", **{"git push": "3회 연속 실패"})]
+        self.assertEqual(sent, [2, 26, 27, 51])
+
     def test_different_sources_are_not_consecutive(self):
         self.run_once(위비티=LAYOUT)
         self.assertEqual(self.run_once(콘테스트코리아=LAYOUT), "")
