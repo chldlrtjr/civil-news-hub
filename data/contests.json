@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-25 18:01:47",
-  "last_updated_display": "12월 25일 18:01",
-  "total_count": 42,
-  "featured_count": 42,
+  "last_updated": "2026-12-25 19:01:58",
+  "last_updated_display": "12월 25일 19:01",
+  "total_count": 46,
+  "featured_count": 46,
   "categories": [
     "ALL",
     "토목",
@@ -11,6 +11,36 @@
     "아이디어·AI"
   ],
   "contests": [
+    {
+      "id": "campus-220847",
+      "source": "campus",
+      "source_name": "학생공지",
+      "title": "[영진사이버대학교] YCU 숏폼 공모전 안내",
+      "organizer": "영진사이버대학교",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "총 상금 425만원 / 대상(1점) 2,000,000원, 최우수상(1점) 1,000,000원, 우수상(2점) 500,000원, 특별상(5점) 올리브영 상품권 50,000원",
+      "target": "전 국민 누구나 (성별·연령 제한 없음)",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.08 ~ 12.25 (23:59 마감)",
+      "deadline_date": "2026-12-25",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "짧게 찍고 길게 남자! YCU 숏폼 공모전 26. 12. 04.(금) - 12. 25.(금) 참여대상 전 국민 누구나 (성별·연령 제한 없음) 접수기간 2026. 12. 4.(금) - 12.25.(금) 공모주제 영진사이버대학교를 소재로 한 숏폼 영상 - 장르·형식·주제 제한 없음 (학습 노하우, 우리 대학 장점, n행시, 패러디 등) 시상내역 총 상금 42…",
+      "link": "https://www.jbnu.ac.kr/web/Board/220847/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=ZgA9HnrFs/NOOlYhKmPuw0Jy/5SlbOp/Vyb5GMSyJwtjNilJgPZzUojvRAlogxKo",
+      "is_active": true,
+      "deadline_source": "poster",
+      "track": "campus",
+      "dday_info": {
+        "text": "오늘마감",
+        "days": 0,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
     {
       "id": "campus-219676",
       "source": "campus",
@@ -335,6 +365,34 @@
       "dday_info": {
         "text": "D-5",
         "days": 5,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-220380",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "2026학년도 J-ABLE 활용 학습 수기 공모전",
+      "organizer": "교육혁신본부 교육혁신부",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "총 상금 280만원 (최우수상 30만원 등 20명)",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.27 ~ 12.31 (23:59 마감)",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "result_date": "2027-01-15",
+      "description": "J-ABLE 프로그램에 참여한 계기와 과정, AI 맞춤형 보완 학습을 활용한 방법, 참여 전후의 변화를 수기로 써서 LMS 레포트로 제출",
+      "link": "https://www.jbnu.ac.kr/web/Board/220380/detailView.do",
+      "is_active": true,
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=5VWGtgZFlrU8GU01RXC+Y8Ps8Ynycjtvg/STGzsnrDabogArox7F3zTHPRWuKQj7",
+      "track": "campus",
+      "dday_info": {
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -845,6 +903,69 @@
       }
     },
     {
+      "source": "manual",
+      "source_name": "공식 신청 포털",
+      "id": "wevity-112862",
+      "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+      "organizer": "청년장애인 창업공유대학(12개 국립대학)",
+      "category": "아이디어·AI",
+      "track": "idea",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "대학생, 대학원생",
+      "status": "접수중",
+      "status_color": "emerald",
+      "start_date": "2026-12-09",
+      "period": "2026.12.09 ~ 01.08 (18:00 마감)",
+      "deadline_date": "2027-01-08",
+      "deadline_time": "18:00",
+      "fields": [
+        "취업/창업"
+      ],
+      "description": "장애·비장애 대학(원)생 5명이 한 팀으로 3박 4일 합숙(2027.2.1~2.4)하며 창업 아이템을 만드는 대회. 팀마다 장애학생이 1명 이상 있어야 해요. 팀이 없어도 1월 8일 18시까지 개별 신청할 수 있고, 사업계획서는 1월 10일 24시까지 내요",
+      "link": "https://inclusive-startup.ai.studio",
+      "is_active": true,
+      "prize_total": "3천만원~1천만원",
+      "homepage": "https://inclusive-startup.ai.studio",
+      "dday_info": {
+        "text": "D-14",
+        "days": 14,
+        "is_urgent": false,
+        "is_closed": false
+      },
+      "image": ""
+    },
+    {
+      "id": "campus-221278",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "(교육혁신본부) 2026학년도 학습지원 리디자인 공모전 재안내",
+      "organizer": "교육혁신본부 교육혁신부",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "우수상 4명 각 200,000원 (800,000원), 장려상 12명 각 100,000원 (1,200,000원), 총 상금 2,000,000원 및 증서(교육혁신본부장상)",
+      "target": "학부 재학생 (초과학기 재학생, 휴학생, 대학원생 제외)",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.21 ~ 01.08 (23:59 마감)",
+      "deadline_date": "2027-01-08",
+      "deadline_time": "23:59",
+      "result_date": "",
+      "result_label": "",
+      "description": "미래를 이끄는 전북대 Global TOP 100 전북대학교 JEONBUK NATIONAL UNIVERSITY 2026학년도 - 리디자인 - 학습지원 리디자인 공모전 다시 디자인하고, 새롭게 제안하다! 학생의 아이디어로 더 좋은 학습지원을 만들기 위해 기존 프로그램을 리디자인하고, 새로운 프로그램을 제안하는 『학습지원 리디자인 공모전』에 여러분의 많은 참여를…",
+      "link": "https://www.jbnu.ac.kr/web/Board/221278/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=pxg8fhy76W8r1CCCPu4y7G8IqQ0fgHE/THhlz3EHOKU5AAKsYYRy4vb0T+MjakOtRYgpzc2GuOBGZrsxV49gag==",
+      "is_active": true,
+      "deadline_source": "poster",
+      "track": "campus",
+      "dday_info": {
+        "text": "D-14",
+        "days": 14,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "devevent-da9070ff68",
       "source": "devevent",
       "source_name": "데브이벤트",
@@ -904,40 +1025,6 @@
       "link": "https://bdai.co.kr/lectures/contest/18/",
       "image": "",
       "is_active": true,
-      "dday_info": {
-        "text": "D-16",
-        "days": 16,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112862",
-      "source": "wevity_idea",
-      "source_name": "위비티",
-      "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
-      "organizer": "청년장애인 창업공유대학(12개 대학)",
-      "category": "아이디어·AI",
-      "badge_color": "amber",
-      "prize": "",
-      "target": "대학생",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.14 ~ 01.10 마감",
-      "deadline_date": "2027-01-10",
-      "deadline_time": "23:59",
-      "fields": [
-        "취업/창업"
-      ],
-      "description": "청년장애인 창업공유대학(12개 대학) 주최 · 분야: 취업/창업",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=88&gbn=view&ix=112862",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-14",
-      "prize_total": "3천만원~1천만원",
-      "homepage": "https://inclusive-startup.ai.studio",
-      "track": "idea",
       "dday_info": {
         "text": "D-16",
         "days": 16,
@@ -1370,6 +1457,33 @@
       "dday_info": {
         "text": "D-62",
         "days": 62,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-220621",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "제17회 DB보험금융공모전(IFC)",
+      "organizer": "DB김준기문화재단",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "",
+      "target": "국내 또는 외국 대학 학부생, 석사 또는 석박통합 4학기(2026 가을학기 기준)",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.01 ~ 02.28 (23:59 마감)",
+      "deadline_date": "2027-02-28",
+      "deadline_time": "23:59",
+      "description": "보험·증권·경제 분야 공모전. 수상 특전은 월스트리트 금융사 본사와 학술세미나(ASSA) 탐방, 장려상 이상 입상하면 DB손해보험·DB증권 입사 지원 때 우대",
+      "link": "https://www.jbnu.ac.kr/web/Board/220621/detailView.do",
+      "is_active": true,
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=Sd/OLs4P2+DfAldYQVcKEXNy3XFh7DtMgbI2slqaKim9KTjvXH19m8DG2257oYbDgH0BNoWXhjfncIReh9NoAA==",
+      "track": "campus",
+      "dday_info": {
+        "text": "D-65",
+        "days": 65,
         "is_urgent": false,
         "is_closed": false
       }
