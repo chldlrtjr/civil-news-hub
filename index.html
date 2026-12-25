@@ -237,6 +237,7 @@ a.h-row:hover .h-t{text-decoration:underline}
 .chip span{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums}
 .chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .chip[aria-pressed="true"] span{color:inherit;opacity:.7}
+.sel{position:relative}  /* 숨김 글자(.sr)를 이 칸 안에 가둬요: 없으면 칩이 길어질 때 문서가 옆으로 넓어져 아래 메뉴가 화면 밖으로 나가요 */
 .sel select{height:36px;padding:0 8px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;height:40px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--surface);font-size:14px;font-weight:600;white-space:nowrap;transition:background-color .3s,border-color .3s,color .3s}
 .btn:hover{border-color:var(--ink)}

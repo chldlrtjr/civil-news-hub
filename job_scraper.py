@@ -393,10 +393,14 @@ def parse_jobalio_job(item):
     hire_types = [t for t in (item.get("hireTypeNmLst") or "").split(",") if t]
     is_intern = any("청년인턴" in t for t in hire_types) or "인턴" in title
     is_construction = JOBALIO_NCS_CONSTRUCTION in (item.get("ncsCdLst") or "")
+    # 정규직 신입 공채: 토목 인원이 첨부 공고문 표에만 있고 제목은 '신입사원 채용공고'뿐인 일이 많아요 (2027년 한국남동발전 토목 6명)
+    is_open_recruit = "정규직" in hire_types and "신입" in (item.get("recrutSeNm") or "")
+    # 기관 이름은 빼고 봐요: '한국토지주택공사'의 '토지' 때문에 사무 보조 공고까지 들어왔어요
+    own_title = title.replace(clean_text(item.get("instNm")), "").replace("한국토지주택공사", "")
 
     if CIVIL_KEYWORD in title + body:
         match_tag = "토목 명시"
-    elif is_construction and (JOBALIO_CIVIL_HINT_RE.search(title) or is_intern) and not is_non_civil_only(body):
+    elif is_construction and not is_non_civil_only(body) and (is_intern or is_open_recruit or JOBALIO_CIVIL_HINT_RE.search(own_title)):
         match_tag = "건설 분야 · 공고문 확인"  # 모집분야는 첨부 공고문에만 있어 토목 포함 여부 확인 필요
     else:
         return None

@@ -50,7 +50,8 @@ CONTEST_CATEGORIES = [
 # (수집원 키, 이름, 수집 함수) — 앞에 있을수록 같은 공모전이 중복될 때 우선
 SOURCES = [
     ("manual", "수동 등록", contest_notice_parser.get_manual_contests),
-    ("campus", "전북대 공지", jbnu_contest_scraper.fetch_jbnu_contest_notices),
+    ("campus", "전북대 공지", lambda: jbnu_contest_scraper.fetch_jbnu_contest_notices(
+        previous=[c for c in load_previous_contests() if source_of(c) == "campus"])),
     ("wevity", "위비티", wevity_contest_scraper.fetch_wevity_contests),
     ("devevent", "데브이벤트", it_contest_scraper.fetch_devevent_contests),
     ("wevity_it", "위비티 IT", it_contest_scraper.fetch_wevity_it_contests),
@@ -151,7 +152,7 @@ def _find_same(c: dict, kept: list):
 def merge_duplicates(collected: list) -> tuple:
     """
     같은 공모전이 여러 출처에 있으면 하나로 합치며 교차 검증한다.
-    - 마감일이 다르면 위비티 상세 페이지로 확인한 쪽을 쓰고 불일치를 기록
+    - 마감일이 다르면 사람이 등록한 쪽, 그다음 위비티 상세 페이지로 확인한 쪽을 쓰고 불일치를 기록
     - 한쪽에만 있는 정보(시작일·대상·상금 등)는 채워 넣음
     반환: (합친 목록, 불일치 메시지 목록)
     """
@@ -162,7 +163,7 @@ def merge_duplicates(collected: list) -> tuple:
             kept.append(c)
             continue
         if c.get("deadline_date") and c.get("deadline_date") != same.get("deadline_date"):
-            trusted = c if c.get("deadline_source") == "wevity_detail" and same.get("deadline_source") != "wevity_detail" else same
+            trusted = c if c.get("deadline_source") == "wevity_detail" and same.get("deadline_source") != "wevity_detail" and same.get("source") != "manual" else same
             other = same if trusted is c else c
             notes.append(f"교차 검증: {same.get('title')} 마감일 {other.get('source')} {other.get('deadline_date')} ≠ "
                          f"{trusted.get('source')} {trusted.get('deadline_date')} → {trusted.get('source')} 사용")
@@ -173,7 +174,7 @@ def merge_duplicates(collected: list) -> tuple:
         for key in FILL_FIELDS:
             if not same.get(key) and c.get(key):
                 same[key] = c[key]
-        if same.get("start_date") and same.get("deadline_date"):
+        if same.get("start_date") and same.get("deadline_date") and same.get("source") != "manual":
             same["period"] = f"{same['start_date'].replace('-', '.')} ~ {same['deadline_date'][5:].replace('-', '.')} 마감"
     return kept, notes
 

@@ -9,7 +9,7 @@ Civil News Hub - 공모전 포스터 판독기 (contest_poster_reader.py)
 팩트 원칙 (GEMINI.md ①·④):
 - Gemini에게 포스터 글자 전문(transcript)과 '마감일이 적힌 줄(evidence)'을 함께 받는다.
 - evidence가 transcript에 그대로 있고, evidence 안에서 그 마감일이 실제로 읽혀야만 채택한다.
-- evidence나 그 바로 위 2줄에 '접수/신청/모집/마감/제출…'이 있어야 한다 (행사·대회 기간 오인 방지).
+- evidence나 그 위 3줄에서 가장 가까운 머리글이 '접수/신청/모집/공모기간…'이어야 한다 (행사·대회 기간 오인 방지).
 - 게시일 이전이거나 게시일로부터 180일 넘게 떨어진 날짜는 버린다.
 캐시: data/poster_ocr_cache.json (글 ID별, 포스터 URL이 바뀌면 다시 읽음).
       모델이 정상 응답한 결과만 저장하고 네트워크 오류·한도 초과는 저장하지 않아 다음 회차에 재시도한다.
@@ -98,19 +98,26 @@ def ask_gemini(image: bytes, mime: str, api_key: str) -> dict:
     return json.loads(resp.json()["candidates"][0]["content"]["parts"][0]["text"])
 
 
-# 근거 문장(또는 바로 위 2줄)에 접수 마감 맥락이 있어야 함 — '대회 일정 10.19 ~ 11.13' 같은 행사 기간 배제
-_APPLY_KW = re.compile(r"접수|신청|모집|마감|제출|응모|기한|까지")
+# 근거 문장(또는 그 위 3줄)에서 가장 가까운 머리글이 접수 마감이어야 함 — '대회 일정 10.19 ~ 11.13' 같은 행사 기간 배제
+_APPLY_KW = re.compile(r"접수|신청|모집|마감|제출|응모|기한|까지|(?:공모|참여)\s*기간")
+_EVENT_KW = re.compile(r"대회\s*일정|본선|결선|시상|발표|행사")
+
+
+def _is_apply_header(line: str):
+    """접수 머리글이면 True, 행사 머리글이면 False, 어느 쪽도 아니면 None ('발표팀 모집'처럼 둘 다 있으면 접수로 봄)"""
+    if _APPLY_KW.search(line):
+        return True
+    if _EVENT_KW.search(line):
+        return False
+    return True if "공모전" in line else None  # 공모전 이름 바로 아래에 기간만 적힌 포스터
 
 
 def _has_apply_context(evidence: str, transcript: str) -> bool:
-    if _APPLY_KW.search(evidence):
-        return True
     lines = [line.strip() for line in transcript.splitlines()]
     head = _norm(evidence)[:10]
-    for i, line in enumerate(lines):
-        if head and head in _norm(line):
-            return any(_APPLY_KW.search(prev) for prev in lines[max(0, i - 2):i])
-    return False
+    at = next((i for i, line in enumerate(lines) if head and head in _norm(line)), 0)
+    nearby = [evidence] + lines[max(0, at - 3):at][::-1]
+    return next((kind for kind in map(_is_apply_header, nearby) if kind is not None), False)
 
 
 def _norm(s) -> str:

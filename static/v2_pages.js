@@ -207,10 +207,10 @@
       return { title: '저장', sub: entries.length ? `저장한 항목 ${entries.length}개 · 최근에 저장한 순` : '', groups: [{ key: 'saved', entries, empty: '목록의 책갈피 버튼을 누르면 여기에 모여요' }] };
     }
     if (route === 'search') {
-      const r = CNHv2.searchAll({ news: d.NEWS, contests: d.CONTESTS, jobs: d.JOBS, albas: d.ALBA }, ui.q, t);
+      const r = CNHv2.searchAll({ news: d.NEWS, contests: d.CONTESTS, jobs: d.JOBS, albas: d.ALBA, exams: d.EXAMS, sw: d.SW }, ui.q, t);
       const kws = (d.TRENDS || []).map(([k]) => k).filter(Boolean).slice(0, 8);
-      if (!r) return { title: '검색', sub: '뉴스 제목, 공모전·채용 공고, 알바에서 찾아요', kws, groups: [], searchEmpty: true };
-      const groups = [['news', 'news', '뉴스'], ['contests', 'contest', '공모전'], ['jobs', 'job', '채용'], ['albas', 'alba', '알바']]
+      if (!r) return { title: '검색', sub: '뉴스 제목, 공모전·채용 공고, 시험 일정, 알바, SW 프로그램에서 찾아요', kws, groups: [], searchEmpty: true };
+      const groups = [['news', 'news', '뉴스'], ['contests', 'contest', '공모전'], ['jobs', 'job', '채용'], ['exams', 'exam', '시험·공채 일정'], ['albas', 'alba', '알바'], ['sw', 'sw', 'SW 프로그램']]
         .filter(([k]) => r[k].length).map(([k, kind, label]) => ({ key: 'search-' + k, label, entries: as(kind, r[k]) }));
       const total = groups.reduce((n, g) => n + g.entries.length, 0);
       return { title: `'${ui.q}' 검색 결과`, sub: total ? `${total}건 · 지금 지원할 수 있는 공고만` : '', kws: total ? [] : kws, groups, noHit: !total };

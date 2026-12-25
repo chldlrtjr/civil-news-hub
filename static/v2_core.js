@@ -152,6 +152,8 @@
       contests: contestList(src.contests, {}, today).filter((x) => hit(x.title, x.org)),
       jobs: jobList(src.jobs, {}, today).filter((x) => hit(x.role, x.co)),
       albas: albaList(src.albas, today).filter((x) => hit(x.title, x.where)),
+      exams: examList(src.exams, today).filter((x) => hit(x.title, x.org)),
+      sw: albaList(src.sw, today).filter((x) => hit(x.title, x.kind)),
     };
   }
 

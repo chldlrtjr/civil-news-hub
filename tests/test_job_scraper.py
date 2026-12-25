@@ -1,6 +1,7 @@
 import os
 import sys
 import unittest
+from datetime import datetime, timedelta
 from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -48,9 +49,10 @@ class CollectSourceTest(unittest.TestCase):
         self.assertEqual((jobs, failed), ([{"id": "y"}], False))
 
     def test_direct_site_jobs_merged_and_api_duplicates_win(self):
-        api = {"id": "w24-1", "company": "(주)유신", "deadline_date": "2027-01-28", "title": "공항 경력"}
-        site = [{"id": "yooshin-157", "company": "유신", "deadline_date": "2027-01-28", "title": "경력직 채용"},
-                {"id": "kict-1", "company": "한국건설기술연구원", "deadline_date": "2027-01-10", "title": "연수직"}]
+        near, far = [(datetime.now() + timedelta(days=n)).strftime("%Y-%m-%d") for n in (20, 40)]  # 날짜를 박아 두면 그날이 지난 뒤부터 실패해요
+        api = {"id": "w24-1", "company": "(주)유신", "deadline_date": far, "title": "공항 경력"}
+        site = [{"id": "yooshin-157", "company": "유신", "deadline_date": far, "title": "경력직 채용"},
+                {"id": "kict-1", "company": "한국건설기술연구원", "deadline_date": near, "title": "연수직"}]
         results = {"고용24 공채속보": ([api], False), "유신 채용 페이지": (site[:1], False), "한국건설기술연구원 채용 페이지": (site[1:], False)}
         with mock.patch.object(job_scraper, "collect_source", side_effect=lambda n, k, c: results.get(n, ([], False))), \
                 mock.patch.object(job_scraper, "write_json_atomic"):
@@ -85,6 +87,21 @@ class JobalioCivilHintTest(unittest.TestCase):
 
     def test_unrelated_construction_ncs_still_dropped(self):
         self.assertIsNone(job_scraper.parse_jobalio_job(self._item("휴게소 매장 운영 기간제근로자")))
+
+    def test_regular_new_graduate_hiring_is_kept(self):
+        # 2027년 한국남동발전 신입 공채: 토목 6명이 첨부 공고문 표에만 있어서 제목·본문에 '토목'이 없어요
+        item = {**self._item("2027년 한국남동발전 신입사원 채용공고"), "instNm": "한국남동발전(주)", "hireTypeNmLst": "정규직", "recrutSeNm": "신입"}
+        job = job_scraper.parse_jobalio_job(item)
+        self.assertEqual(job and job["civil_match"], "건설 분야 · 공고문 확인")
+        # 같은 모양이라도 경력만 뽑거나, 모집 분야가 전기뿐이면 안 실어요
+        self.assertIsNone(job_scraper.parse_jobalio_job({**item, "recrutSeNm": "경력"}))
+        self.assertIsNone(job_scraper.parse_jobalio_job({**item, "aplyQlfcCn": "일반직(전기) 신입"}))
+
+    def test_institution_name_is_not_a_civil_hint(self):
+        # '한국토지주택공사'의 '토지' 때문에 사무 보조까지 들어오고 있었어요
+        lh = {"instNm": "한국토지주택공사", "hireTypeNmLst": "비정규직", "recrutSeNm": "신입"}
+        self.assertIsNone(job_scraper.parse_jobalio_job({**self._item("[한국토지주택공사] 업무보조 기간제근로자 채용"), **lh}))
+        self.assertIsNotNone(job_scraper.parse_jobalio_job({**self._item("[한국토지주택공사] 토지보상 기간제근로자 채용"), **lh}))
 
 
 

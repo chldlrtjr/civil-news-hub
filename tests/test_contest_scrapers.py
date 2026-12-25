@@ -294,6 +294,80 @@ class JbnuDetailCacheTest(unittest.TestCase):
                 self.assertEqual(list(json.load(f)), ["new"])
 
 
+class JbnuPosterFindTest(unittest.TestCase):
+    """공지 상세 HTML 에서 포스터 그림 고르기"""
+
+    def read(self, html):
+        with mock.patch.object(jbnu.safe_http, "fetch", return_value=mock.Mock(content=html.encode())):
+            return jbnu._read_post_detail("1")
+
+    def test_image_inside_post_body_is_the_poster_whatever_its_style(self):
+        # 요즘 글은 본문 안에 <figure><img style="width:px;height:px;"> 로 들어와요 (2026-12 리디자인·취업성공수기·DB보험금융 공모전을 놓친 이유)
+        body, poster = self.read('<img src="/common/file.do?file=banner" style="visibility: hidden"><div class="com-post-content-01"><figure>'
+                                 '<img src="/common/file.do?file=poster" style="width:px;height:px;"></figure></div>')
+        self.assertEqual((body, poster), ("", "https://www.jbnu.ac.kr/common/file.do?file=poster"))
+
+    def test_image_outside_body_needs_the_poster_style(self):
+        other = '<div class="com-post-content-01">글</div><img src="/common/file.do?file=x" style="{}">'
+        self.assertEqual(self.read(other.format("width:20px"))[1], "")
+        self.assertEqual(self.read(other.format("max-width:100%"))[1], "https://www.jbnu.ac.kr/common/file.do?file=x")
+
+    def test_image_on_another_site_is_ignored(self):
+        self.assertEqual(self.read('<div class="com-post-content-01"><img src="https://evil.example/common/file.do?file=x"></div>')[1], "")
+
+
+class JbnuCarryOverTest(unittest.TestCase):
+    """게시판 첫 쪽에서 밀려난 공모전은 마감 때까지 이어서 실어요"""
+
+    def fetch(self, found, previous):
+        end = (datetime.now(jbnu.KST) + timedelta(days=9)).date()
+        with mock.patch.object(jbnu, "scrape_jbnu_board", side_effect=[(found, 1), ([], 1)]), \
+                mock.patch.object(jbnu, "fetch_jbnu_post_detail", return_value=(f"접수 마감 {end:%Y. %m. %d.}까지", "")), \
+                mock.patch.object(jbnu, "VERIFIED_JBNU_FACTS", {}), mock.patch.object(jbnu, "save_detail_cache"), \
+                mock.patch.object(jbnu.contest_poster_reader, "load_cache", return_value={}), \
+                mock.patch.object(jbnu.contest_poster_reader, "save_cache"), \
+                mock.patch.object(jbnu.contest_poster_reader, "load_api_key", return_value=""):
+            return [c["id"] for c in jbnu.fetch_jbnu_contest_notices(previous=previous)]
+
+    def card(self, cid, title, days):
+        end = (datetime.now(jbnu.KST) + timedelta(days=days)).date().isoformat()
+        return {"id": cid, "source": "campus", "title": title, "status": "접수중", "link": "https://www.jbnu.ac.kr/x",
+                "period": "", "deadline_date": end, "deadline_time": "23:59", "category": "전북대"}
+
+    def test_open_contest_off_the_first_page_is_kept_and_ended_one_is_not(self):
+        found = [{"pst_id": "300", "title": "새 공모전", "date": datetime.now(jbnu.KST).strftime("%Y-%m-%d"), "writer": "", "menu": 2377}]
+        self.assertEqual(self.fetch(found, [self.card("campus-200", "밀려난 수기 공모전", 5), self.card("campus-100", "끝난 공모전", -1)]),
+                         ["campus-300", "campus-200"])
+
+    def test_title_rules_apply_to_carried_ones_too(self):
+        # 제외 단어를 새로 넣으면 이미 실린 글도 다음 회차에 빠져야 해요
+        found = [{"pst_id": "300", "title": "새 공모전", "date": datetime.now(jbnu.KST).strftime("%Y-%m-%d"), "writer": "", "menu": 2377}]
+        self.assertEqual(self.fetch(found, [self.card("campus-200", "수기 공모전 설명회", 5), self.card("campus-201", "졸업 인증 안내", 5)]), ["campus-300"])
+
+    def test_repost_replaces_the_carried_one(self):
+        found = [{"pst_id": "300", "title": "(교육혁신본부) 리디자인 공모전 (기간연장)", "date": datetime.now(jbnu.KST).strftime("%Y-%m-%d"), "writer": "", "menu": 2377}]
+        self.assertEqual(self.fetch(found, [self.card("campus-200", "(교육혁신본부) 리디자인 공모전", 5)]), ["campus-300"])
+
+    def test_collector_passes_last_campus_items(self):
+        # contest_scraper 가 지난 회차의 전북대 항목만 넘겨요
+        previous = [{"id": "campus-1", "source": "campus"}, {"id": "wevity-1", "source": "wevity"}]
+        with mock.patch.object(contest_scraper, "load_previous_contests", return_value=previous), \
+                mock.patch.object(jbnu, "scrape_jbnu_board", side_effect=AssertionError("테스트가 진짜 게시판을 부르면 안 돼요")), \
+                mock.patch.object(jbnu, "fetch_jbnu_contest_notices", return_value=[]) as fetch:
+            dict((k, f) for k, _, f in contest_scraper.SOURCES)["campus"]()
+        self.assertEqual([c["id"] for c in fetch.call_args.kwargs["previous"]], ["campus-1"])
+
+
+class JbnuFactsTest(unittest.TestCase):
+    def test_contests_the_search_cannot_reach_are_registered(self):
+        # 원문 포스터를 눈으로 확인한 두 건: 게시판 2쪽으로 밀린 J-ABLE 수기, 접수라는 말이 포스터에 없는 DB보험금융
+        facts = jbnu.VERIFIED_JBNU_FACTS
+        self.assertEqual([(facts[i]["deadline_date"], facts[i]["id"]) for i in ("220380", "220621")],
+                         [("2026-12-31", "campus-220380"), ("2027-02-28", "campus-220621")])
+        for i in ("220380", "220621"):
+            self.assertEqual(jbnu.contest_validator.validate_contest(facts[i], datetime(2026, 12, 25, 18, tzinfo=jbnu.KST)), (True, "VALID"))
+
+
 class DuplicateTitleTest(unittest.TestCase):
     def test_long_title_containing_another_is_duplicate(self):
         seen = {contest_scraper.normalize_title("현대자동차그룹 차량용 앱 개발 공모전")}
@@ -493,6 +567,42 @@ class MoreSourceInfoTest(unittest.TestCase):
         self.assertIn("2026-12-03", notes[0])
         same = dict(dev, deadline_date="2026-12-02")
         self.assertEqual(contest_scraper.merge_duplicates([same, wev])[1], [])
+
+    def test_hand_registered_deadline_wins_over_wevity_detail(self):
+        # 위비티가 준 날짜가 틀려서 사람이 주최 측 누리집을 보고 등록한 경우 (2026-12 창업경진대회: 신청 1.8 18:00, 위비티 1.10)
+        hand = {"id": "wevity-9", "source": "manual", "title": "창업경진대회", "deadline_date": "2027-01-08", "deadline_time": "18:00",
+                "start_date": "2026-12-09", "period": "2026.12.09 ~ 01.08 (18:00 마감)"}
+        wev = {"id": "wevity-9", "source": "wevity_idea", "title": "창업경진대회", "deadline_date": "2027-01-10", "deadline_time": "23:59",
+               "deadline_source": "wevity_detail", "start_date": "2026-12-14", "period": "2026.12.14 ~ 01.10 마감"}
+        [c], _ = contest_scraper.merge_duplicates([hand, wev])
+        self.assertEqual((c["deadline_date"], c["deadline_time"], c["period"]), ("2027-01-08", "18:00", "2026.12.09 ~ 01.08 (18:00 마감)"))
+
+    def test_closed_hand_registered_contest_is_not_revived_by_other_sources(self):
+        # 신청은 어제 끝났는데 위비티는 내일(작품 제출일)까지라고 해요: 사람이 적은 마감을 따라 빠져야 해요
+        day = lambda n: (datetime.now(jbnu.KST) + timedelta(days=n)).date().isoformat()  # noqa: E731
+        def card(source, cid, deadline, **extra):
+            return {"id": cid, "source": source, "title": "전국 대학생 창업경진대회", "organizer": "", "status": "접수중", "link": "https://example.com/1",
+                    "period": "", "deadline_date": deadline, "deadline_time": "23:59", "track": "idea", **extra}
+
+        def run(manual, others):
+            sources = [("manual", "수동 등록", contest_scraper.contest_notice_parser.get_manual_contests), ("wevity_idea", "위비티 아이디어", lambda: others)]
+            with tempfile.TemporaryDirectory() as tmp, mock.patch.object(contest_scraper, "SOURCES", sources), \
+                    mock.patch.object(contest_scraper.contest_notice_parser, "MANUAL_CONTESTS", manual), \
+                    mock.patch.object(contest_scraper, "extract_external_contest_image", return_value=""), \
+                    mock.patch.object(contest_scraper, "DATA_DIR", tmp), \
+                    mock.patch.object(contest_scraper, "CONTESTS_JSON_PATH", os.path.join(tmp, "contests.json")):
+                return [c["id"] for c in contest_scraper.scrape_civil_contests()[0]["contests"]]
+
+        others = [card("wevity_idea", "wevity-9", day(1), deadline_source="wevity_detail"), card("wevity_idea", "ck-5", day(1))]
+        self.assertEqual(run([card("manual", "wevity-9", day(-1))], [dict(c) for c in others]), [])
+        # 오래전에 끝난 등록은 다음 회차 공모전을 막지 않아요
+        self.assertEqual(run([card("manual", "fc-old", day(-60))], [dict(others[0])]), ["wevity-9"])
+
+    def test_startup_contest_is_registered_with_the_official_deadline(self):
+        # 공식 신청 포털: 참가자 개별 신청 2026.12.9 ~ 2027.1.8 18:00. id 는 위비티와 같게 둬서 이미 저장한 사람의 책갈피가 이어져요
+        [c] = [c for c in contest_scraper.contest_notice_parser.MANUAL_CONTESTS if c["id"] == "wevity-112862"]
+        self.assertEqual((c["deadline_date"], c["deadline_time"], c["track"]), ("2027-01-08", "18:00", "idea"))
+        self.assertTrue(c["link"].startswith("https://inclusive-startup.ai.studio"))
 
 
 class FuzzyResultDateTest(unittest.TestCase):

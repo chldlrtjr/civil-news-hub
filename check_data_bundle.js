@@ -17,11 +17,21 @@ function checkBundle(text) {
   return '';
 }
 
+// 형식은 맞지만 목록이 빈 번들도 막아요: 그대로 배포하면 화면이 비어요. 알바·SW 프로그램은 0건일 수 있어서 목록이 있는지만 봐요
+function checkContent(text) {
+  const data = JSON.parse(FORMAT.exec(text)[2]);
+  for (const [k, f, min] of [['news', 'articles', 1], ['contests', 'contests', 1], ['jobs', 'jobs', 1], ['albas', 'jobs', 0], ['swuniv', 'programs', 0]]) {
+    const list = (data[k] || {})[f];
+    if (!Array.isArray(list) || list.length < min) return `${k} 자료가 비었음`;
+  }
+  return '';
+}
+
 if (require.main === module) {
   const file = process.argv[2] || path.join(__dirname, 'static', 'cnh_data_bundle.js');
-  const err = checkBundle(fs.readFileSync(file, 'utf8'));
+  const text = fs.readFileSync(file, 'utf8'), err = checkBundle(text) || checkContent(text);
   if (err) { console.error(`데이터 번들 검사 실패 (${file}): ${err}`); process.exit(1); }
   console.log(`데이터 번들 검사 통과: ${file}`);
 }
 
-module.exports = { checkBundle };
+module.exports = { checkBundle, checkContent };

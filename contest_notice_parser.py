@@ -8,6 +8,8 @@ Civil News Hub - 수동 등록 공모전 목록 (contest_notice_parser.py)
 - 마감이 지난 항목은 contest_validator가 자동으로 걸러내므로 지우지 않아도 노출되지 않는다.
 """
 
+from datetime import timedelta
+
 import contest_validator
 
 MANUAL_CONTESTS = [
@@ -244,6 +246,31 @@ MANUAL_CONTESTS = [
         "link": "https://safecontest.kr/summary",
         "is_active": True
     },
+    # 전국 장애-비장애 대학(원)생 창업경진대회: 위비티는 사업계획서 제출일(1.10)을 마감으로 적지만 참가 신청은 1.8 18:00 에 끝나요
+    # 2026-12-25 공식 신청 포털의 '사전 모집 및 선발 일정'을 보고 등록. id 는 위비티와 같게 둬서 이미 저장한 책갈피가 이어져요
+    {
+        "source": "manual",
+        "source_name": "공식 신청 포털",
+        "id": "wevity-112862",
+        "title": "제6회 전국 장애-비장애 대학(원)생 창업경진대회",
+        "organizer": "청년장애인 창업공유대학(12개 국립대학)",
+        "category": "아이디어·AI",
+        "track": "idea",
+        "badge_color": "amber",
+        "prize": "",
+        "target": "대학생, 대학원생",
+        "status": "접수중",
+        "status_color": "emerald",
+        "start_date": "2026-12-09",
+        "period": "2026.12.09 ~ 01.08 (18:00 마감)",
+        "deadline_date": "2027-01-08",
+        "deadline_time": "18:00",
+        "fields": ["취업/창업"],
+        "description": "장애·비장애 대학(원)생 5명이 한 팀으로 3박 4일 합숙(2027.2.1~2.4)하며 창업 아이템을 만드는 대회. 팀마다 장애학생이 1명 이상 있어야 해요. "
+                       "팀이 없어도 1월 8일 18시까지 개별 신청할 수 있고, 사업계획서는 1월 10일 24시까지 내요",
+        "link": "https://inclusive-startup.ai.studio",
+        "is_active": True
+    },
     # 국가철도공단 철도 유휴부지 활용사업 민간제안 공모
     {
         "source": "manual",
@@ -299,13 +326,19 @@ MANUAL_CONTESTS = [
 
 
 def get_manual_contests() -> list:
-    """수동 등록 공모전 중 검증(마감·블랙리스트 등)을 통과한 항목만 반환"""
+    """
+    수동 등록 공모전 중 검증(마감·블랙리스트 등)을 통과한 항목.
+    마감된 지 30일 안 된 것도 함께 넘겨요: 다른 수집원이 같은 공모전을 더 늦은 날짜(작품 제출일 등)로 되살리지 못하게
+    합칠 때 이쪽으로 흡수되고, 그 뒤 contest_scraper 의 검증에서 마감으로 빠져요
+    """
+    today = contest_validator.get_current_kst().date()
+    recent = (today - timedelta(days=30)).isoformat()
     results = []
     for c in MANUAL_CONTESTS:
         is_valid, reason = contest_validator.validate_contest(c)
-        if is_valid:
+        if is_valid or (c.get("is_active", True) and recent <= c["deadline_date"] <= today.isoformat()):
             results.append(dict(c))
-        else:
+        if not is_valid:
             print(f"  ⛔ [수동 등록 제외] {c['title']} -> {reason}")
     print(f"📝 [수동 등록 공모전] {len(results)}/{len(MANUAL_CONTESTS)}건 유효")
     return results

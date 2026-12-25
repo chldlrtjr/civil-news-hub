@@ -88,7 +88,10 @@ def validate_contest(contest: dict, current_time: datetime = None) -> tuple[bool
 
     # 4. 과거 연도(Past Years) 탐지 (period 및 deadline_date)
     period = str(contest.get("period", "")).strip()
-    for past_year in range(2018, current_year):
+    # 마감일이 있으면 아래 5번이 정확히 판정해요 (기간 글자에는 끝 연도가 없어서 해가 바뀌면 접수 중인 것도 과거로 보여요)
+    # '상시접수'는 5번을 건너뛰니 이 검사를 그대로 받아요
+    has_deadline = status != "상시접수" and re.fullmatch(r"\d{4}-\d{1,2}-\d{1,2}", str(contest.get("deadline_date", "")).strip())
+    for past_year in [] if has_deadline else range(2018, current_year):
         year_str = str(past_year)
         if year_str in period:
             if str(current_year) not in period or "과거" in period or "개최" in period:

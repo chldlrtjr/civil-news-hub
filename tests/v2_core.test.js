@@ -242,6 +242,16 @@ test('searchAll: 대소문자 무시, 제목·기관·언론사에서 찾고 지
   assert.equal(V.searchAll(src, '  ', T), null);
 });
 
+test('searchAll: 시험·공채 일정과 SW 프로그램도 찾고, 지난 것은 빼요', () => {
+  const src = {
+    exams: [{ id: 'e1', title: '토목기사 1회 필기 원서접수', org: 'Q-net', date: '2027-01-18', end: '2027-01-21' }, { id: 'e2', title: '토목기사 옛 회차', org: 'Q-net', date: '2026-01-12' }],
+    sw: [{ id: 's1', title: 'AI 캠프', kind: '비교과', deadline_date: '' }, { id: 's2', title: 'AI 지난 캠프', kind: '비교과', deadline_date: '2026-11-01' }],
+  };
+  assert.deepEqual(ids(V.searchAll(src, '토목기사', T).exams), ['e1']);
+  assert.deepEqual(ids(V.searchAll(src, 'ai', T).sw), ['s1']);
+  assert.deepEqual(ids(V.searchAll({}, 'ai', T).exams), []);
+});
+
 test('savedList: 북마크 id를 종류별 항목으로, 최근에 저장한 것부터, 사라진 공고는 빼요', () => {
   const src = { news: [{ id: 'n1' }], contests: [{ id: 'c1' }], jobs: [{ id: 'j1' }], albas: [{ id: 'a1' }], sw: [{ id: 's1' }] };
   assert.deepEqual(V.savedList(['c1', 'gone', 'n1', 'j1', 'a1', 's1'], src).map((x) => [x.kind, x.item.id]),
@@ -437,7 +447,12 @@ test('v2_exams.js: 항목마다 출처·확인한 날, 확정(date) 또는 예�
   }
 });
 
-test('v2_exams.js: 토목기사 3회 근거의 2026 실기 기간은 Q-net 공고대로 10.24~11.15', () => {
-  const cv3 = require('../static/v2_exams.js').find((x) => x.id === 'exam-2027-cv3');
-  assert.ok(cv3.basis.includes('실기 10.24~11.15'), cv3.basis);
+test('v2_exams.js: 토목기사 필기·실기 접수일은 고용노동부 공고 제2026-518호와 같아요', () => {
+  const cv = require('../static/v2_exams.js').filter((x) => x.id.startsWith('exam-2027-cv'));
+  assert.deepEqual(cv.map((x) => [x.id.slice(10), x.date, x.end]), [
+    ['cv1', '2027-01-18', '2027-01-21'], ['cv1-prac', '2027-03-22', '2027-03-25'],
+    ['cv2', '2027-04-12', '2027-04-15'], ['cv2-prac', '2027-06-15', '2027-06-18'],
+    ['cv3', '2027-07-20', '2027-07-23'], ['cv3-prac', '2027-09-21', '2027-09-24'],
+  ]);
+  for (const x of cv) assert.match(x.link, /^https:\/\/www\.moel\.go\.kr\//, x.id);
 });

@@ -51,6 +51,24 @@ class VerifyTest(unittest.TestCase):
                 deadline_date="2026-11-13", deadline_evidence="2026.10.19 ~ 11.13")
         self.assertIsNone(self.verify(r))
 
+    def test_period_header_or_contest_title_counts_as_application_context(self):
+        # 버려졌던 실제 포스터: '공모기간'·'참여기간'이 3줄 위에 있거나 공모전 이름 바로 아래에 기간만 적힌 것
+        for transcript, line, day in [
+                ("공모기간\n개인 또는 팀\n온라인\n2026. 10. 11.(일)", "2026. 10. 11.(일)", date(2026, 10, 11)),
+                ("참여기간\n2026.11.5(목) ~ 11.19(목)", "2026.11.5(목) ~ 11.19(목)", date(2026, 11, 19)),
+                ("YCU 숏폼 공모전\n2026. 12. 04.(금) - 12. 25.(금)", "2026. 12. 04.(금) - 12. 25.(금)", date(2026, 12, 25))]:
+            info = self.verify(raw(transcript=transcript, deadline_date=day.isoformat(), deadline_evidence=line))
+            self.assertEqual(info and info["deadline"], day, transcript)
+
+    def test_nearest_header_decides(self):
+        # 바로 위가 행사 일정이면 더 위에 '공모전'이 있어도 접수 마감이 아니에요
+        self.assertIsNone(self.verify(raw(transcript="AI 트레이딩 공모전\n대회 일정\n2026.10.19 ~ 11.13",
+                                          deadline_date="2026-11-13", deadline_evidence="2026.10.19 ~ 11.13")))
+
+    def test_event_line_right_below_application_line_is_rejected(self):
+        # '접수기간' 바로 아래 줄이 본선 날짜: 위에 접수라는 말이 있어도 이 줄은 마감일이 아니에요
+        self.assertIsNone(self.verify(raw(deadline_date="2026-12-22", deadline_evidence="본선대회 12. 22.(화)")))
+
     def test_rejects_missing_or_out_of_window_dates(self):
         self.assertIsNone(self.verify(raw(deadline_date=None)))
         self.assertIsNone(self.verify(raw(deadline_date="2026-09-28",

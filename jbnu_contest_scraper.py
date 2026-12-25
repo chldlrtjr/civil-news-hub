@@ -39,6 +39,47 @@ CONTEST_TITLE_RE = re.compile(r"공모|경진|대회|챌린지|해커톤|데이�
 
 # 전북대 공모전 검증 팩트 데이터베이스 (Verified Fact Knowledge Base)
 VERIFIED_JBNU_FACTS = {
+    # 2026-12-25 포스터를 보고 등록: 게시판 2쪽으로 밀려 검색에 안 잡히는 글
+    "220380": {
+        "id": "campus-220380",
+        "source": "campus",
+        "source_name": "교내공지",
+        "title": "2026학년도 J-ABLE 활용 학습 수기 공모전",
+        "organizer": "교육혁신본부 교육혁신부",
+        "category": "전북대",
+        "badge_color": "teal",
+        "prize": "총 상금 280만원 (최우수상 30만원 등 20명)",
+        "target": "",
+        "status": "접수중",
+        "status_color": "emerald",
+        "period": "2026.11.27 ~ 12.31 (23:59 마감)",
+        "deadline_date": "2026-12-31",
+        "deadline_time": "23:59",
+        "result_date": "2027-01-15",
+        "description": "J-ABLE 프로그램에 참여한 계기와 과정, AI 맞춤형 보완 학습을 활용한 방법, 참여 전후의 변화를 수기로 써서 LMS 레포트로 제출",
+        "link": "https://www.jbnu.ac.kr/web/Board/220380/detailView.do",
+        "is_active": True
+    },
+    # 2026-12-25 포스터와 주최 측 누리집(dbifc.co.kr '신청 및 출품 기간 2026.12.1 ~ 2027.2.28')을 보고 등록: 포스터에 접수라는 말이 없어 자동으로 못 읽는 글
+    "220621": {
+        "id": "campus-220621",
+        "source": "campus",
+        "source_name": "교내공지",
+        "title": "제17회 DB보험금융공모전(IFC)",
+        "organizer": "DB김준기문화재단",
+        "category": "전북대",
+        "badge_color": "teal",
+        "prize": "",
+        "target": "국내 또는 외국 대학 학부생, 석사 또는 석박통합 4학기(2026 가을학기 기준)",
+        "status": "접수중",
+        "status_color": "emerald",
+        "period": "2026.12.01 ~ 02.28 (23:59 마감)",
+        "deadline_date": "2027-02-28",
+        "deadline_time": "23:59",
+        "description": "보험·증권·경제 분야 공모전. 수상 특전은 월스트리트 금융사 본사와 학술세미나(ASSA) 탐방, 장려상 이상 입상하면 DB손해보험·DB증권 입사 지원 때 우대",
+        "link": "https://www.jbnu.ac.kr/web/Board/220621/detailView.do",
+        "is_active": True
+    },
     "217679": {
         "id": "campus-217679",
         "source": "campus",
@@ -357,6 +398,11 @@ def clean_text(text: str) -> str:
     return text.strip()
 
 
+def is_contest_title(title: str) -> bool:
+    """공모전다운 말이 있고 배제 키워드(설명회, 취소, 동아리 등)가 없는 제목"""
+    return bool(CONTEST_TITLE_RE.search(title)) and not any(ex in title for ex in EXCLUDE_KEYWORDS)
+
+
 class JbnuFetchError(Exception):
     """전북대 게시판 검색 요청이 전부 실패했을 때"""
 
@@ -411,10 +457,7 @@ def scrape_jbnu_board(base_url: str, menu_id: int, keywords: list, max_pages: in
                     continue
                 seen_ids.add(pst_id)
 
-                # 배제 키워드 필터링 (설명회, 취소, 동아리 등)
-                if any(ex in title_text for ex in EXCLUDE_KEYWORDS):
-                    continue
-                if not CONTEST_TITLE_RE.search(title_text):
+                if not is_contest_title(title_text):
                     continue
 
                 # 날짜 및 작성자
@@ -466,7 +509,8 @@ def save_detail_cache() -> None:
 def _read_post_detail(pst_id: str) -> tuple:
     """
     전북대 공지 상세 페이지에서 (본문 텍스트, 포스터 이미지 URL) 추출. 요청 실패는 예외로 올려요
-    포스터 규칙: visibility:hidden 팝업 배너 제외, style에 max-width:100%가 포함된 첫 번째 /common/file.do 이미지
+    포스터 규칙: visibility:hidden 팝업 배너 제외, 본문 칸 안의 첫 번째 /common/file.do 이미지.
+    본문 칸에 없으면 style에 max-width:100%가 포함된 첫 번째 이미지
     """
     url = f"https://www.jbnu.ac.kr/web/Board/{pst_id}/detailView.do"
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
@@ -480,13 +524,14 @@ def _read_post_detail(pst_id: str) -> tuple:
     if content:
         body_text = re.sub(r"\s+", " ", content.get_text(" ")).strip()
 
-    for img in soup.find_all("img"):
+    inside = content.find_all("img") if content else []
+    for img in inside + soup.find_all("img"):
         src = img.get("src", "")
         style = img.get("style", "")
         if "/common/file.do" in src:
             if "visibility: hidden" in style:
                 continue
-            if "max-width:100%" in style or "max-width: 100%" in style:
+            if any(img is x for x in inside) or "max-width:100%" in style or "max-width: 100%" in style:
                 cand = urllib.parse.urljoin(url, src)
                 # 공지 본문에 다른 사이트·file:// 주소가 들어 있으면 포스터로 쓰지 않음 (사이트 노출·판독 요청 방지)
                 if safe_http.allowed(cand, safe_http.JBNU_HOSTS):
@@ -734,9 +779,10 @@ def make_card(item: dict, body_text: str, poster: str, deadline: date, deadline_
     }
 
 
-def fetch_jbnu_contest_notices(max_pages: int = 1) -> list:
+def fetch_jbnu_contest_notices(max_pages: int = 1, previous: list = ()) -> list:
     """
     교내공지(sub01.do) 및 학생공지(sub02.do)에서 접수중 공모전을 수집하고 검증하여 반환
+    previous: 지난 회차의 전북대 항목. 새 글에 밀려 첫 쪽에서 사라진 것을 마감 때까지 이어 실어요
     게시판 요청이 전부 실패하면 JbnuFetchError
     """
     print("\n" + "-"*60)
@@ -829,6 +875,14 @@ def fetch_jbnu_contest_notices(max_pages: int = 1) -> list:
                 c_data["image"] = extract_jbnu_poster_image(pst_id)
                 valid_contests.append(c_data)
                 processed_ids.add(pst_id)
+
+    # 4. 지난 회차에 있던 것 가운데 이번에 글 자체가 안 보인 것: 마감 전이고 재공지도 없으면 이어 실어요
+    for c in previous:
+        if c.get("id", "").replace("campus-", "") in processed_ids or repost_key(c.get("title", "")) in seen_reposts:
+            continue
+        if is_contest_title(c.get("title", "")) and contest_validator.validate_contest(c)[0]:
+            print(f"  📌 [이어 싣기] {c['title']} (마감: {c['deadline_date']})")
+            valid_contests.append(c)
 
     try:
         contest_poster_reader.save_cache(poster_cache)
