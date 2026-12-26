@@ -9,7 +9,7 @@ Civil News Hub - 토목 공모전 수집 파이프라인 (contest_scraper.py)
 - campus : jbnu_contest_scraper (전북대 교내·학생공지)
 - devevent / wevity_it : it_contest_scraper (컴퓨터공학 공모전·해커톤, track="it"으로 따로 표시)
 - contestkorea / contestkorea_it : contestkorea_contest_scraper (콘테스트코리아 아이디어·과학IT 분야, 같은 토목·IT 필터)
-- wevity_arch / contestkorea_arch : 위 두 사이트의 건축 공모전 (track="arch")
+- wevity_arch : 위비티의 건축 공모전 (track="arch"). 건축은 전공 제한이 많은데 콘테스트코리아 목록에는 참가 자격이 없어서 쓰지 않음
 - wevity_idea / contestkorea_idea : 위 두 사이트에서 분야와 상관없이 아이디어·AI 제작 공모전 (track="idea")
 규칙 준수 (GEMINI.md):
 1. contest_validator로 마감/과거/블랙리스트 항목 차단, 저장 직전 전수 재검증
@@ -60,7 +60,6 @@ SOURCES = [
     ("contestkorea", "콘테스트코리아", contestkorea_contest_scraper.fetch_civil_contests),
     ("contestkorea_it", "콘테스트코리아 IT", contestkorea_contest_scraper.fetch_it_contests),
     ("wevity_arch", "위비티 건축", wevity_contest_scraper.fetch_architecture_contests),
-    ("contestkorea_arch", "콘테스트코리아 건축", contestkorea_contest_scraper.fetch_architecture_contests),
     ("wevity_idea", "위비티 아이디어", wevity_contest_scraper.fetch_idea_contests),
     ("contestkorea_idea", "콘테스트코리아 아이디어", contestkorea_contest_scraper.fetch_idea_contests),
 ]
@@ -312,7 +311,7 @@ def scrape_civil_contests():
             c["badge_color"] = "teal"
 
         if c.pop("students", True) is False:
-            print(f"⛔ [대상 아님] {c.get('title')} -> 대학생이 낼 수 없음 (응모대상: {c.get('target')})")
+            print(f"⛔ [대상 아님] {c.get('title')} -> 토목공학과 학생이 낼 수 없음 (응모대상: {c.get('target')})")
             continue
 
         is_valid, reason = contest_validator.validate_contest(c)

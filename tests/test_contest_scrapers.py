@@ -470,6 +470,26 @@ class EligibilityTest(unittest.TestCase):
                              ("기타", "■ 공모 자격 : 중앙대학교 K-MOOC 강좌를 이수한 누구나")):
             self.assertIs(self.detail(target, body)["students"], True, body)
 
+    def test_contests_for_other_majors_only(self):
+        # 토목공학과가 낼 수 없는 것 (응모대상 칸은 '대학생'·'제한없음'인데 본문에만 전공이 적혀 있어요. 문장은 위비티 원문)
+        for target, body in (("대학생", "■ 응시대상: 대학생, 대학원생 ■ 참가자격: 전국 건축 관련 학과 대학(원) 재학생•휴학생. 다학제 협업 권장하되 최소 1인은 건축 관련 전공자."),
+                             ("제한없음", "■ 지원 자격 전국 건축 관련 대학(원) 재학생 및 2027년 졸업예정자(건축학, 건축공학, 실내건축, 도시설계 등) · 개인 또는 팀"),
+                             ("일반인, 대학생", "■ 지원 자격 - 계획부문 학생부 2년제 대학 이상 건축, 실내건축 및 디자인 관련학과 대학원생(휴학생 포함) - 계획부문 일반부 재학생이거나 휴학생이 아닌 일반인"),
+                             ("대학생", "■ 참가자격 본 공모는 건축 전공 학생을 대상으로 하는 국제 공개 공모로서"),
+                             ("기타", "■ 참가자격 - 건축, 도시, 조경 및 실내건축 관련 분야의 전공자(재학생 포함)라면 누구나 참여 가능")):
+            self.assertIs(self.detail(target, body)["students"], False, body)
+
+    def test_contests_a_civil_student_can_enter(self):
+        for target, body in (("대학생, 기타", "■ 참가 자격: 국내 대학(원)생 (전공 무관)"), ("제한없음", "■ 참가 자격 - 전국 누구나 참여 가능 - 전공 및 전문 경력 제한 없음"),
+                             ("대학생", "■ 참가 자격 - 토목·건축 관련 학과 재학생"), ("대학생", "■ 지원자격 - 이공계 관련 학과 학부생 및 대학원생"),
+                             ("일반인, 대학생", "■ 지원 자격 - 산림, 조경, 건축 등 관련분야 대학(원)생 및 일반인(순수 아마추어)"),
+                             ("대학생", "■ 지원 자격 - 전국 대학생 누구나 / 4인 1팀 (학교 ·학과 연합 허용, 전학년 대상)"),
+                             ("대학생", "■ 참가 자격 - 전국 대학생 ■ 심사위원 : 건축 관련 학과 교수")):
+            d = self.detail(target, body)
+            self.assertEqual((d["students"], d["target"]), (True, target), body)
+        d = self.detail("대학생", "■ 참가 자격 - 전국 대학교 재학생 및 휴학생 (개인 혹은 4인 이내 팀 단위 / 건축 관련 전공자 1인 이상 포함 필수)")
+        self.assertEqual((d["students"], d["target"]), (True, "대학생 (건축 관련 전공자 1인 이상 포함 필수)"))
+
     def test_unknown_eligibility_is_kept(self):
         # 칸이 비었거나 '기타'뿐이고 본문(포스터 그림)에도 자격이 없으면 못 낸다고 단정하지 않고, 화면은 '원문에서 확인'
         for target, body, shown in (("기타", "", ""), ("", "", ""), ("기타", "■ 시상 : 최우수상 1명 100만원", ""), ("기타", "■ 참가자격: 제한 없음", "제한 없음"),
@@ -483,11 +503,11 @@ class EligibilityTest(unittest.TestCase):
                          "중앙대학교 K-MOOC 강좌를 이수한 누구나")
 
     def test_cached_detail_without_eligibility_is_read_again(self):
-        # 예전 판이 저장한 상세에는 자격 칸이 없어요: 같은 날이어도 다시 읽어야 바로 걸러져요
+        # 예전 규칙으로 읽어 둔 상세는 같은 날이어도 다시 읽어야 바로 걸러져요
         item = {"id": "wevity-1", "title": "t", "deadline_date": "2026-11-29", "period": "", "target": "", "link": "https://www.wevity.com/?ix=1"}
-        cache = {"wevity-1": {"fetched": "2026-12-25", "detail": {"end_date": "2026-11-29", "target": "기타"}}}
+        cache = {"wevity-1": {"fetched": "2026-12-25", "detail": {"end_date": "2026-11-29", "target": "기타", "students": True}}}
         wevity.enrich_with_details([item], cache, date(2026, 12, 25), get_html=lambda url: WEVITY_DETAIL)
-        self.assertIn("students", cache["wevity-1"]["detail"])
+        self.assertEqual(cache["wevity-1"]["detail"]["target"], "대전광역시 소재 대학 재학생 및 휴학생(2~5인 팀 구성)")
 
     def test_ineligible_contest_is_not_saved(self):
         end = (datetime.now(KST) + timedelta(days=9)).date()
@@ -584,7 +604,7 @@ class IdeaCategoryTest(unittest.TestCase):
                                    card("wevity-3", "전국건축작품자랑 공모전 2026-2027", "wevity_arch", track="arch", deadline_source="wevity_detail"),
                                    card("wevity-4", "제1회 건축 설계 경진대회", "wevity_arch", track="arch"), card("wevity-5", "제2회 건축 설계 경진대회", "wevity_arch", track="arch")],
                    # 사전 등록 마감을 마감일로 적은 사이트: 날짜가 달라도 같은 공모전이고, 상세에서 확인한 날짜를 써요
-                   "contestkorea_arch": [card("contestkorea-3", "2026-2027 전국건축작품자랑 공모전", "contestkorea_arch", track="arch", deadline_date=(end - timedelta(days=5)).isoformat())],
+                   "contestkorea_idea": [card("contestkorea-3", "2026-2027 전국건축작품자랑 공모전", "contestkorea_idea", track="idea", deadline_date=(end - timedelta(days=5)).isoformat())],
                    "wevity_idea": [card("wevity-2", "여성건축가협회 AI 공모전", "wevity_idea", track="idea")]}
         sources = [(k, n, lambda k=k: fetched.get(k, [])) for k, n, _ in contest_scraper.SOURCES]
         with tempfile.TemporaryDirectory() as tmp, mock.patch.object(contest_scraper, "SOURCES", sources), \
@@ -715,7 +735,7 @@ class MoreSourceInfoTest(unittest.TestCase):
         today = date(2026, 11, 19)
         items = [{"id": f"wevity-{i}", "title": "t", "deadline_date": "2026-11-29", "period": "", "target": "",
                   "link": f"https://www.wevity.com/?ix={i}"} for i in range(4)]
-        cache = {"wevity-0": {"fetched": "2026-11-19", "detail": {"start_date": "2026-11-01", "end_date": "2026-11-29",
+        cache = {"wevity-0": {"fetched": "2026-11-19", "rule": wevity.TARGET_RULE, "detail": {"start_date": "2026-11-01", "end_date": "2026-11-29",
                  "target": "", "students": True, "prize_total": "", "prize_first": "", "homepage": "", "result_date": ""}}}
         fetched = []
         def fake_get(url):

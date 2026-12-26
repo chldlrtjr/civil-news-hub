@@ -202,14 +202,24 @@ ELIGIBILITY = re.compile(_WHO + r"\s*[:：]\s*([^\n■□◆●○]{4,60})")
 # 자격 문장 안에서 학생도 된다는 말. '서울대학교 학생'은 그 학교만이라 낱말 첫머리의 '대학'만 봐요
 OPEN_WHO = re.compile(r"대학\(?원?\)?생|재\(?휴?\)?학|휴학|학부|일반인|국민|시민|누구나|제한\s*없|(?<![가-힣])대학")
 CLOSED_GROUP = re.compile(r"(?:선생님|교사|교원|초등학생|중학생|고등학생|청소년|임직원|공무원|소상공인|농업인)\s*누구나")
+# 다른 전공만 되는 것도 뺌 (2026-12-26 사용자: 토목공학과라 건축 관련 학과만 되는 공모전은 낼 수 없음). 응모대상 칸은 '대학생'이고 본문에만 적혀 있어요
+# shortcut: 자격 문장 밖에 적힌 전공 제한은 못 봐요 (건축 공모전 34건 중 1건), 더 나오면 본문 전체에서 찾기
+MAJOR_ONLY = re.compile(r"(?:관련|유관)\s*(?:학과|학부|전공|분야|대학)|전공\s*(?:자|생|학생)|학과\s*(?:학생|재학|재적)")
+ANY_MAJOR = re.compile(r"전공[^.,/]{0,15}(?:무관|불문|제한이?\s*없)|비전공|(?<!아닌 )일반인|시민|토목|건설|이공")
+NEED_ONE = re.compile(r"(?:\S+\s*)?(?:관련\s*)?(?:전공자?|학과)\s*\d\s*[인명][^-/)*.]{0,12}")  # 팀에 한 명만 있으면 되는 것은 남기고 조건을 보여 줘요
+TARGET_RULE = 2  # 위의 자격 규칙을 바꾸면 올려요: 오늘 읽어 둔 상세도 새 규칙으로 다시 읽게
 _CLOCK = r"(?:(오전|오후|낮|밤)\s*)?(\d{1,2})\s*(?::\s*(\d{2})(?::\s*\d{2})?|시(?:\s*(\d{1,2})\s*분)?)"
 
 
 def read_target(cell: str, text: str) -> tuple:
-    """(참가 대상 글, 대학생이 낼 수 있는가). 칸이 비었거나 '기타'뿐이면 본문의 자격 문장으로 정하고, 그것도 없으면 모르는 것이라 빼지 않아요(빈 글 → 화면은 '원문에서 확인')"""
-    if OPEN_TARGET.search(cell):
-        return cell, True
+    """(참가 대상 글, 토목공학과 대학생이 낼 수 있는가). 칸이 비었거나 '기타'뿐이면 본문의 자격 문장으로 정하고, 그것도 없으면 모르는 것이라 빼지 않아요(빈 글 → 화면은 '원문에서 확인')"""
     flat = re.sub(r"\s+", " ", text)
+    asks = " ".join(re.findall(_WHO + r"([^■□◆●○]{0,160})", flat))
+    one = NEED_ONE.search(asks)
+    if MAJOR_ONLY.search(NEED_ONE.sub(" ", asks)) and not ANY_MAJOR.search(asks):
+        return asks.strip()[:60], False
+    if OPEN_TARGET.search(cell):
+        return f"{cell} ({one.group().strip()})" if one else cell, True
     written, only_etc = ELIGIBILITY.search(text), not cell.replace("기타", "").strip(" ,")
     shown = written.group(1).strip() if written else "" if only_etc else cell
     if OPEN_BODY.search(flat):
@@ -333,11 +343,11 @@ def _get_html(url: str) -> str:
 
 
 def enrich_with_details(items: list, cache: dict, today: date, get_html=_get_html, max_fetch: int = MAX_DETAIL_FETCH) -> list:
-    """오늘 읽은 상세는 캐시를 쓰고, 아니면(응모 자격 칸이 없는 예전 캐시도) 새로 연다(한 회차 max_fetch건까지). 반환: 교차 검증 불일치 메시지 목록"""
+    """오늘 읽은 상세는 캐시를 쓰고, 아니면(예전 자격 규칙으로 읽은 것도) 새로 연다(한 회차 max_fetch건까지). 반환: 교차 검증 불일치 메시지 목록"""
     notes, fetched = [], 0
     for c in items:
         hit = cache.get(c["id"])
-        if not (hit and hit.get("fetched") == today.isoformat() and "students" in hit["detail"]):
+        if not (hit and hit.get("fetched") == today.isoformat() and hit.get("rule") == TARGET_RULE):
             if fetched >= max_fetch:
                 if not hit:
                     continue
@@ -349,7 +359,7 @@ def enrich_with_details(items: list, cache: dict, today: date, get_html=_get_htm
                     print(f"  ⚠️ [Wevity] 상세 읽기 실패 {c['id']}: {e}")
                     detail = None
                 if detail:
-                    hit = cache[c["id"]] = {"fetched": today.isoformat(), "detail": detail}
+                    hit = cache[c["id"]] = {"fetched": today.isoformat(), "rule": TARGET_RULE, "detail": detail}
         if hit:
             note = apply_detail(c, hit["detail"])
             if note:

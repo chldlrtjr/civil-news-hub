@@ -168,10 +168,11 @@
       };
     }
     if (route === 'contests') {
-      const open = CNHv2.contestList(d.CONTESTS, {}, t);
+      const open = CNHv2.contestList(d.CONTESTS, {}, t), counts = withAll(CNHv2.countBy(open, (x) => x.category), open.length);
       return {
         title: '공모전', sub: `지금 접수 중인 공모전 ${open.length}개`,
-        filters: chips('contestCat', CONTEST_CATS, ui.contestCat, withAll(CNHv2.countBy(open, (x) => x.category), open.length))
+        // 건축은 전공 제한이 없는 것만 모아서 없는 날이 많아요: 있을 때만 보여요
+        filters: chips('contestCat', CONTEST_CATS.filter(([v]) => v !== '건축' || counts[v]), ui.contestCat, counts)
           + select('contestSort', [['deadline', '마감 가까운 순'], ['new', '새로 올라온 순']], ui.contestSort, '정렬'),
         groups: [{ key: 'contests', entries: as('contest', CNHv2.contestList(d.CONTESTS, { cat: ui.contestCat, sort: ui.contestSort }, t)), empty: '이 분야에 접수 중인 공모전이 없어요' }],
       };
