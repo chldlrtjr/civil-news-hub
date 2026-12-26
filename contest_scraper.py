@@ -9,6 +9,7 @@ Civil News Hub - 토목 공모전 수집 파이프라인 (contest_scraper.py)
 - campus : jbnu_contest_scraper (전북대 교내·학생공지)
 - devevent / wevity_it : it_contest_scraper (컴퓨터공학 공모전·해커톤, track="it"으로 따로 표시)
 - contestkorea / contestkorea_it : contestkorea_contest_scraper (콘테스트코리아 아이디어·과학IT 분야, 같은 토목·IT 필터)
+- wevity_arch / contestkorea_arch : 위 두 사이트의 건축 공모전 (track="arch")
 - wevity_idea / contestkorea_idea : 위 두 사이트에서 분야와 상관없이 아이디어·AI 제작 공모전 (track="idea")
 규칙 준수 (GEMINI.md):
 1. contest_validator로 마감/과거/블랙리스트 항목 차단, 저장 직전 전수 재검증
@@ -38,10 +39,11 @@ DATA_DIR = os.path.join(BASE_DIR, "data")
 CONTESTS_JSON_PATH = os.path.join(DATA_DIR, "contests.json")
 KST = timezone(timedelta(hours=9))
 
-# 카테고리 기본 정의 (토목, 전북대, 컴퓨터공학, 아이디어·AI 4분류 원칙)
+# 카테고리 기본 정의 (토목, 건축, 전북대, 컴퓨터공학, 아이디어·AI 5분류 원칙)
 CONTEST_CATEGORIES = [
     "ALL",
     "토목",
+    "건축",
     "전북대",
     "컴퓨터공학",
     "아이디어·AI"
@@ -57,6 +59,8 @@ SOURCES = [
     ("wevity_it", "위비티 IT", it_contest_scraper.fetch_wevity_it_contests),
     ("contestkorea", "콘테스트코리아", contestkorea_contest_scraper.fetch_civil_contests),
     ("contestkorea_it", "콘테스트코리아 IT", contestkorea_contest_scraper.fetch_it_contests),
+    ("wevity_arch", "위비티 건축", wevity_contest_scraper.fetch_architecture_contests),
+    ("contestkorea_arch", "콘테스트코리아 건축", contestkorea_contest_scraper.fetch_architecture_contests),
     ("wevity_idea", "위비티 아이디어", wevity_contest_scraper.fetch_idea_contests),
     ("contestkorea_idea", "콘테스트코리아 아이디어", contestkorea_contest_scraper.fetch_idea_contests),
 ]
@@ -122,9 +126,7 @@ def normalize_title(title: str) -> str:
 def source_of(contest: dict) -> str:
     """이전 contests.json 항목의 수집원 키 (source 필드가 없던 예전 수동 항목은 manual)"""
     src = contest.get("source")
-    if src in ("campus", "wevity", "devevent", "wevity_it", "contestkorea", "contestkorea_it", "wevity_idea", "contestkorea_idea"):
-        return src
-    return "manual"
+    return src if src in [key for key, _, _ in SOURCES] else "manual"
 
 
 def is_duplicate_title(ntitle: str, seen_titles: set) -> bool:
@@ -156,12 +158,17 @@ def is_same_contest(a: dict, b: dict) -> bool:
     return _groups(a) == _groups(b) and numbers[0] == numbers[1] and len(x) >= 8 and is_duplicate_title(x, {y})
 
 
+def _words_and_numbers(title: str) -> tuple:
+    """숫자 자리만 다른 제목 비교용 ('… 공모전 2026-2027' = '2026-2027 … 공모전', '제1회'와 '제2회'는 다름)"""
+    return re.sub(r"\d", "", normalize_title(title)), sorted(re.findall(r"\d+", str(title)))
+
+
 def _find_same(c: dict, kept: list):
     """id가 같거나 제목이 같은(포함 관계·괄호 속 말만 다른 것 포함) 이미 받은 공모전"""
     nt = normalize_title(c.get("title", ""))
     for k in kept:
         t = normalize_title(k.get("title", ""))
-        if (c.get("id") and c.get("id") == k.get("id")) or (nt and nt == t):
+        if (c.get("id") and c.get("id") == k.get("id")) or (nt and (nt == t or _words_and_numbers(c["title"]) == _words_and_numbers(k.get("title", "")))):
             return k
         if (c.get("students") is False) != (k.get("students") is False) and _groups(c) != _groups(k):
             continue  # 학생이 못 내는 '… 고등부' 때문에 전체 공모전이 빠지지 않게
@@ -268,7 +275,7 @@ def scrape_civil_contests():
     # 2. 유효 공모전 검증 (Rule 1-①, 1-⑤, 1-⑦: 무결성 검증 게이트)
     active_contests = []
     for c in raw_contests:
-        # [카테고리 4분류 정규화: 토목 / 전북대 / 컴퓨터공학 / 아이디어·AI]
+        # [카테고리 5분류 정규화: 토목 / 건축 / 전북대 / 컴퓨터공학 / 아이디어·AI]
         link = str(c.get("link", ""))
         source = str(c.get("source", ""))
         organizer = str(c.get("organizer", ""))
@@ -284,8 +291,11 @@ def scrape_civil_contests():
             "성남시 창의도시계획", "물빛정원"
         ])
 
-        # 토목·컴공 공모전은 앞 수집원이 이미 가져가서, 여기 남은 idea 는 설명에 '건설' 같은 분야명이 있어도 토목으로 보내지 않는다
-        if track == "idea":
+        # 토목·컴공 공모전은 앞 수집원이 이미 가져가서, 여기 남은 arch·idea 는 설명에 '건설' 같은 분야명이 있어도 토목으로 보내지 않는다
+        if track == "arch":
+            c["category"] = "건축"
+            c["badge_color"] = "slate"
+        elif track == "idea":
             c["category"] = "아이디어·AI"
             c["badge_color"] = "amber"
         elif (track == "it" or source in ("devevent", "wevity_it", "contestkorea_it")) and not is_civil_domain:

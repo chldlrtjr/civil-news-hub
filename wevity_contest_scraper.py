@@ -97,6 +97,17 @@ def is_idea(contest: dict) -> bool:
     return bool(IDEA_KEYWORDS.search(title) and CONTEST_WORDS.search(title)) and not NON_IDEA_KEYWORDS.search(title)
 
 
+# 건축 탭 (2026-12-26 사용자 요청). 토목 필터에도 걸리는 것은 contest_scraper 가 토목으로 둔다. 제목만 봄 (주최가 건축학부인 부동산 행사가 있어서)
+ARCH_KEYWORDS = re.compile(r"건축|한옥(?!\s*마을)|인테리어|공간\s*디자인")
+ARCH_CONTEST = re.compile(r"건축\S*(?:대전|상)(?![가-힣])")  # '건축대전', '건축문화대상'은 공모전이라는 말이 제목에 없어요
+NON_ARCH_KEYWORDS = re.compile(r"영상|숏\s*폼|UCC|사진|서포터즈|기자단|수기|관광|여행|스토리텔링", re.I)
+
+
+def is_architecture(contest: dict) -> bool:
+    title = contest.get("title", "")
+    return bool(ARCH_KEYWORDS.search(title) and (CONTEST_WORDS.search(title) or ARCH_CONTEST.search(title))) and not NON_ARCH_KEYWORDS.search(title)
+
+
 KNOWN_STATES = ("접수중", "마감임박", "접수예정", "마감")
 
 
@@ -416,6 +427,14 @@ def fetch_wevity(categories, keep, label: str, source: str = "wevity") -> list:
 def fetch_wevity_contests() -> list:
     """위비티 접수중 공모전 중 토목 관련만 수집"""
     return fetch_wevity(CATEGORIES, is_civil, "토목")
+
+
+def fetch_architecture_contests() -> list:
+    """위비티 접수중 공모전 중 건축만 수집 (아이디어·AI 가 읽는 것과 같은 목록이라 요청이 늘지 않음)"""
+    items = fetch_wevity(IDEA_CATEGORIES, is_architecture, "건축", source="wevity_arch")
+    for c in items:
+        c["track"] = "arch"
+    return items
 
 
 def fetch_idea_contests() -> list:

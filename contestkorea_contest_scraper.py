@@ -5,7 +5,7 @@
 Civil News Hub - 콘테스트코리아 공모전 수집기 (contestkorea_contest_scraper.py)
 위비티에 잘 안 올라오는 공공기관 아이디어·AI·해커톤 공모전을 채우려고 붙임 (2026-12).
 - '아이디어·건축·창업', '학문·과학·IT' 분야 목록에서 접수중·마감임박만 쓴다 (목록은 등록순이라 마감된 것도 섞여 있음)
-- 토목은 wevity.is_civil, 컴퓨터공학은 it_contest_scraper.is_it, 아이디어·AI는 wevity.is_idea 필터를 그대로 쓴다
+- 토목은 wevity.is_civil, 컴퓨터공학은 it_contest_scraper.is_it, 건축은 wevity.is_architecture, 아이디어·AI는 wevity.is_idea 필터를 그대로 쓴다
 - 목록의 접수 기간은 'MM.DD~MM.DD'(연도 없음)라 오늘 기준으로 연도를 정하고, 옆의 D-day 와 하루 넘게 어긋나면 버린다
 - robots.txt: User-agent: * / Allow: / (2026-12-10 확인). 매시간 분야마다 목록 몇 쪽만, 요청 사이 쉼
 """
@@ -169,6 +169,14 @@ def fetch_it_contests() -> list:
     items = fetch_contestkorea(it_contest_scraper.is_it, "컴퓨터공학", "contestkorea_it")
     for c in items:
         c["track"] = "it"
+    return items
+
+
+def fetch_architecture_contests() -> list:
+    import wevity_contest_scraper
+    items = fetch_contestkorea(wevity_contest_scraper.is_architecture, "건축", "contestkorea_arch")
+    for c in items:
+        c["track"] = "arch"
     return items
 
 

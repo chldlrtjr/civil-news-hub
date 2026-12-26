@@ -561,8 +561,39 @@ class IdeaCategoryTest(unittest.TestCase):
             data, _ = contest_scraper.scrape_civil_contests()
         self.assertEqual({c["id"]: c["category"] for c in data["contests"]}, {"wevity-1": "토목", "wevity-2": "아이디어·AI"})
 
-    def test_failed_idea_source_keeps_previous_items(self):
-        self.assertEqual([contest_scraper.source_of({"source": s}) for s in ("wevity_idea", "contestkorea_idea")], ["wevity_idea", "contestkorea_idea"])
+    def test_failed_source_keeps_previous_items(self):
+        keys = [k for k, _, _ in contest_scraper.SOURCES]
+        self.assertEqual([contest_scraper.source_of({"source": k}) for k in keys], keys)
+
+    def test_architecture_contests(self):
+        for title in ("2026 한국여성건축가협회 학생공모전 (IMAGINING NEW ARCHITECTURE + AI)", "전국건축작품자랑 공모전 2026-2027", "제14회 한옥디자인 국제 공모전",
+                      "2027 대한민국 건축대전", "대한민국 건축문화대상", "실내건축 디자인 대회"):
+            self.assertTrue(wevity.is_architecture({"title": title}), title)
+        for title in ("2027년 부동산경매 낙찰가 맞추기 전국경연대회", "전주한옥마을 이야기 공모전", "아름다운 건축 사진 공모전", "건축 영상 공모전", "건축 상담 봉사 모집", "건축학과 대상 특강"):
+            self.assertFalse(wevity.is_architecture({"title": title, "organizer": "자산관리건축건설학부"}), title)
+
+    def test_architecture_gets_own_category_before_idea(self):
+        end = (datetime.now(timezone(timedelta(hours=9))) + timedelta(days=9)).date()
+
+        def card(cid, title, source, **extra):
+            return {"id": cid, "source": source, "title": title, "organizer": "", "status": "접수중", "link": "https://example.com/1",
+                    "description": "분야: 건축/건설/인테리어", "period": f"~ {end:%Y.%m.%d} 마감", "deadline_date": end.isoformat(), "deadline_time": "23:59", **extra}
+
+        fetched = {"wevity": [card("wevity-1", "건축물 내진 설계 공모전", "wevity")],
+                   "wevity_arch": [card("wevity-1", "건축물 내진 설계 공모전", "wevity_arch", track="arch"), card("wevity-2", "여성건축가협회 AI 공모전", "wevity_arch", track="arch"),
+                                   card("wevity-3", "전국건축작품자랑 공모전 2026-2027", "wevity_arch", track="arch", deadline_source="wevity_detail"),
+                                   card("wevity-4", "제1회 건축 설계 경진대회", "wevity_arch", track="arch"), card("wevity-5", "제2회 건축 설계 경진대회", "wevity_arch", track="arch")],
+                   # 사전 등록 마감을 마감일로 적은 사이트: 날짜가 달라도 같은 공모전이고, 상세에서 확인한 날짜를 써요
+                   "contestkorea_arch": [card("contestkorea-3", "2026-2027 전국건축작품자랑 공모전", "contestkorea_arch", track="arch", deadline_date=(end - timedelta(days=5)).isoformat())],
+                   "wevity_idea": [card("wevity-2", "여성건축가협회 AI 공모전", "wevity_idea", track="idea")]}
+        sources = [(k, n, lambda k=k: fetched.get(k, [])) for k, n, _ in contest_scraper.SOURCES]
+        with tempfile.TemporaryDirectory() as tmp, mock.patch.object(contest_scraper, "SOURCES", sources), \
+                mock.patch.object(contest_scraper, "DATA_DIR", tmp), \
+                mock.patch.object(contest_scraper, "CONTESTS_JSON_PATH", os.path.join(tmp, "contests.json")):
+            data, failed = contest_scraper.scrape_civil_contests()
+        self.assertEqual(failed, [])
+        self.assertEqual({c["id"]: c["category"] for c in data["contests"]}, {"wevity-1": "토목", "wevity-2": "건축", "wevity-3": "건축", "wevity-4": "건축", "wevity-5": "건축"})
+        self.assertEqual({c["deadline_date"] for c in data["contests"]}, {end.isoformat()})
 
 
 class JbnuBoardTitleFilterTest(unittest.TestCase):
