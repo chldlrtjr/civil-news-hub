@@ -1,11 +1,12 @@
 {
-  "last_updated": "2026-12-26 09:02:12",
-  "last_updated_display": "12월 26일 09:02",
-  "total_count": 41,
-  "featured_count": 41,
+  "last_updated": "2026-12-26 10:01:54",
+  "last_updated_display": "12월 26일 10:01",
+  "total_count": 43,
+  "featured_count": 43,
   "categories": [
     "ALL",
     "토목",
+    "건축",
     "전북대",
     "컴퓨터공학",
     "아이디어·AI"
@@ -133,6 +134,43 @@
       "is_active": true,
       "image_bytes": 14051517,
       "track": "campus",
+      "dday_info": {
+        "text": "D-2",
+        "days": 2,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-109966",
+      "source": "wevity_arch",
+      "source_name": "위비티",
+      "title": "제14회 한옥디자인 국제 공모전",
+      "organizer": "사단법인 한옥건축학회",
+      "category": "건축",
+      "badge_color": "slate",
+      "prize": "",
+      "target": "일반인, 대학생",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.10.01 ~ 12.28 (18:00 마감)",
+      "deadline_date": "2026-12-28",
+      "deadline_time": "18:00",
+      "fields": [
+        "디자인/캐릭터/웹툰",
+        "건축/건설/인테리어",
+        "예체능/미술/음악"
+      ],
+      "description": "사단법인 한옥건축학회 주최 · 분야: 디자인/캐릭터/웹툰, 건축/건설/인테리어, 예체능/미술/음악",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&ix=109966",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-10-01",
+      "prize_total": "1천만원이하",
+      "prize_first": "200만원",
+      "homepage": "http://www.modernhanok.org/default/online/01.php?com_board_basic=read_form&com_board_idx=54&sub=0&top=5&com_board_id=20",
+      "track": "arch",
       "dday_info": {
         "text": "D-2",
         "days": 2,
@@ -339,6 +377,43 @@
       }
     },
     {
+      "id": "wevity-113042",
+      "source": "wevity_arch",
+      "source_name": "위비티",
+      "title": "2026 한국여성건축가협회 학생공모전 (IMAGINING NEW ARCHITECTURE + AI)",
+      "organizer": "(사)한국여성건축가협회 (KIFA)",
+      "category": "건축",
+      "badge_color": "slate",
+      "prize": "",
+      "target": "대학생",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.02 ~ 12.31 (17:00 마감)",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "17:00",
+      "fields": [
+        "건축/건설/인테리어"
+      ],
+      "description": "(사)한국여성건축가협회 (KIFA) 주최 · 분야: 건축/건설/인테리어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&ix=113042",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-11-02",
+      "prize_total": "1천만원이하",
+      "prize_first": "300만원",
+      "homepage": "https://drive.google.com/drive/folders/1fRnPzJuRS0-FPrb7AEJIfRncsYx4jADT?usp=drive_link",
+      "result_date": "2027-03-20",
+      "result_label": "3월 중",
+      "track": "arch",
+      "dday_info": {
+        "text": "D-5",
+        "days": 5,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
       "id": "wevity-112988",
       "source": "wevity_idea",
       "source_name": "위비티",
@@ -400,43 +475,6 @@
       "prize_total": "1천만원이하",
       "prize_first": "30만원",
       "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=111800",
-      "track": "idea",
-      "dday_info": {
-        "text": "D-5",
-        "days": 5,
-        "is_urgent": false,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-113042",
-      "source": "wevity_idea",
-      "source_name": "위비티",
-      "title": "2026 한국여성건축가협회 학생공모전 (IMAGINING NEW ARCHITECTURE + AI)",
-      "organizer": "(사)한국여성건축가협회 (KIFA)",
-      "category": "아이디어·AI",
-      "badge_color": "amber",
-      "prize": "",
-      "target": "대학생",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.02 ~ 12.31 (17:00 마감)",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "17:00",
-      "fields": [
-        "건축/건설/인테리어"
-      ],
-      "description": "(사)한국여성건축가협회 (KIFA) 주최 · 분야: 건축/건설/인테리어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&ix=113042",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-02",
-      "prize_total": "1천만원이하",
-      "prize_first": "300만원",
-      "homepage": "https://drive.google.com/drive/folders/1fRnPzJuRS0-FPrb7AEJIfRncsYx4jADT?usp=drive_link",
-      "result_date": "2027-03-20",
-      "result_label": "3월 중",
       "track": "idea",
       "dday_info": {
         "text": "D-5",
@@ -559,7 +597,7 @@
       "target": "",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.12.02 ~ 01.04 마감",
+      "period": "2026.12.02 ~ 01.04 (10:00 마감)",
       "start_date": "2026-12-02",
       "deadline_date": "2027-01-04",
       "deadline_time": "10:00",
@@ -724,7 +762,7 @@
       "target": "",
       "status": "접수중",
       "status_color": "emerald",
-      "period": "2026.12.11 ~ 01.07 마감",
+      "period": "2026.12.11 ~ 01.07 (18:00 마감)",
       "start_date": "2026-12-11",
       "deadline_date": "2027-01-07",
       "deadline_time": "18:00",
@@ -1123,6 +1161,40 @@
       "dday_info": {
         "text": "D-27",
         "days": 27,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-112774",
+      "source": "wevity_arch",
+      "source_name": "위비티",
+      "title": "전국건축작품자랑 공모전 2026-2027",
+      "organizer": "전건작",
+      "category": "건축",
+      "badge_color": "slate",
+      "prize": "",
+      "target": "제한없음",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.01 ~ 01.26 마감",
+      "deadline_date": "2027-01-26",
+      "deadline_time": "23:59",
+      "fields": [
+        "건축/건설/인테리어"
+      ],
+      "description": "전건작 주최 · 분야: 건축/건설/인테리어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&ix=112774",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-01",
+      "prize_total": "다양한 혜택",
+      "homepage": "https://koreanarch.com/",
+      "track": "arch",
+      "dday_info": {
+        "text": "D-31",
+        "days": 31,
         "is_urgent": false,
         "is_closed": false
       }
