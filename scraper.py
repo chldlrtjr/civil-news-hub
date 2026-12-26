@@ -990,55 +990,68 @@ def enrich_google_articles(articles, max_workers=15, cache_path=None):
 
 
 UNKNOWN_PUBLISHERS = {"", "네이버뉴스", "언론사"}
+# 구글이 언론사 이름 대신 주소를 줄 때가 있어요 ('https://www.newscenterkorea.com/'). 대문자가 섞인 'Laodong.vn'은 이름이라 그대로 둬요
+ADDRESS_RE = re.compile(r"(?:https?://)?[a-z0-9-]+(?:\.[a-z0-9-]+)+(?:/\S*)?")
 
 
 def clean_site_name(name: str) -> str:
     """'울산매일 - 울산최초, 최고의 조간신문' → '울산매일', '컨슈머타임스(Consumertimes)' → '컨슈머타임스'"""
-    name = re.split(r"\s+[-|:]\s+|\s*\(", name.strip())[0].strip()
+    name = re.split(r"\s+[-|:]\s+|\s*[(\[]", name.strip())[0].strip()
     return name[:20]
 
 
 def fetch_site_name(url: str) -> str:
-    """기사 원문 페이지의 og:site_name (없거나 실패하면 '')"""
+    """기사 원문 페이지의 og:site_name, 없으면 그 사이트 첫 화면의 og:site_name 이나 제목 (모르면 '')"""
     headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"}
-    try:
-        r = safe_http.fetch(url, headers=headers, timeout=4, deadline=10)
-        if r.status_code != 200:
-            return ""
-        if r.encoding in (None, "ISO-8859-1"):
-            r.encoding = r.apparent_encoding
-        meta = BeautifulSoup(r.text, "html.parser").find("meta", property="og:site_name")
-        if meta and meta.get("content"):
-            return clean_site_name(meta["content"])
-    except Exception:
-        pass
+    front = urllib.parse.urljoin(url, "/")
+    for page in dict.fromkeys((url, front)):
+        try:
+            r = safe_http.fetch(page, headers=headers, timeout=4, deadline=10)
+            if r.status_code != 200:
+                continue
+            if r.encoding in (None, "ISO-8859-1"):
+                r.encoding = r.apparent_encoding
+            soup = BeautifulSoup(r.text, "html.parser")
+        except Exception:
+            continue
+        meta = soup.find("meta", property="og:site_name")
+        name = clean_site_name(meta.get("content") or "") if meta else ""
+        if name and not ADDRESS_RE.fullmatch(name):
+            return name
+        title = clean_site_name(soup.title.get_text()) if page == front and soup.title else ""
+        # 제목은 이름처럼 생긴 것만: 한글이나 대문자 약칭(JTV)이고 20자에서 잘리지 않은 것 ('index html', 긴 소개글 제외)
+        if len(title) < 20 and (re.search(r"[가-힣]", title) or title.isupper()):
+            return title
     return ""
 
 
 def resolve_unknown_publishers(articles, max_workers=15):
     """
-    언론사명을 모르는 기사(네이버 API 응답엔 언론사명이 없음)를 원문 og:site_name으로 채움.
+    언론사명을 모르는 기사(네이버 API 응답엔 언론사명이 없고, 구글은 가끔 주소를 줌)를 그 사이트가 밝힌 이름으로 채움.
     같은 도메인은 한 번만 조회하고, 끝내 모르면 도메인(예: jtv.co.kr)을 표시.
     """
     from concurrent.futures import ThreadPoolExecutor
 
     by_domain = {}
     for a in articles:
-        link = a.get("link", "")
-        if a.get("publisher", "") in UNKNOWN_PUBLISHERS and link.startswith("http") and "news.google.com" not in link:
-            domain = urllib.parse.urlparse(link).netloc.lower()
-            by_domain.setdefault(domain, []).append(a)
+        link, publisher = a.get("link", ""), a.get("publisher", "")
+        if ADDRESS_RE.fullmatch(publisher):
+            link = publisher if "://" in publisher else f"https://{publisher}/"
+        elif publisher not in UNKNOWN_PUBLISHERS or "news.google.com" in link:
+            continue
+        if link.startswith("http"):
+            by_domain.setdefault(urllib.parse.urlparse(link).netloc.lower(), (link, []))[1].append(a)
     if not by_domain:
         return
 
     with ThreadPoolExecutor(max_workers=max_workers) as executor:
-        names = dict(zip(by_domain, executor.map(lambda d: fetch_site_name(by_domain[d][0]["link"]), by_domain)))
+        names = dict(zip(by_domain, executor.map(lambda d: fetch_site_name(by_domain[d][0]), by_domain)))
 
-    for domain, arts in by_domain.items():
+    for domain, (_, arts) in by_domain.items():
         name = names.get(domain) or re.sub(r"^www\.", "", domain)
         for a in arts:
             a["publisher"] = name
-    print(f"📰 [언론사명 보완] 원문 사이트 {len(by_domain)}곳 조회 → 기사 {sum(len(v) for v in by_domain.values())}건 언론사명 채움")
+    print(f"📰 [언론사명 보완] 원문 사이트 {len(by_domain)}곳 조회 → 기사 {sum(len(arts) for _, arts in by_domain.values())}건 언론사명 채움")
 
 
 def extract_images_for_article_list(articles, max_workers=15):

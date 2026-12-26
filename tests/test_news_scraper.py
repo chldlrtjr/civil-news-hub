@@ -90,6 +90,36 @@ class PublisherResolveTest(unittest.TestCase):
         self.assertEqual(scraper.clean_site_name("울산매일 - 울산최초, 최고의 조간신문"), "울산매일")
         self.assertEqual(scraper.clean_site_name("컨슈머타임스(Consumertimes)"), "컨슈머타임스")
         self.assertEqual(scraper.clean_site_name("국제신문"), "국제신문")
+        self.assertEqual(scraper.clean_site_name("시사코리아뉴스 [시사 K뉴스]"), "시사코리아뉴스")
+
+    def site_name(self, pages, url="https://e.kr/news/1"):
+        def fetch(u, **kw):
+            if u not in pages:
+                raise scraper.safe_http.BlockedError(u)
+            return mock.Mock(status_code=200, encoding="utf-8", text=pages[u])
+        with mock.patch.object(scraper.safe_http, "fetch", side_effect=fetch):
+            return scraper.fetch_site_name(url)
+
+    def test_site_name_falls_back_to_front_page(self):
+        og, title = '<meta property="og:site_name" content="{}">'.format, "<title>{}</title>".format
+        self.assertEqual(self.site_name({"https://e.kr/news/1": og("경북일보"), "https://e.kr/": og("다른 이름")}), "경북일보")
+        self.assertEqual(self.site_name({"https://e.kr/news/1": title("도로 준공"), "https://e.kr/": og("부산MBC")}), "부산MBC")  # 기사 제목은 이름이 아니에요
+        self.assertEqual(self.site_name({"https://e.kr/": title("더벨 - 국내 최고 자본시장 미디어")}), "더벨")
+        self.assertEqual(self.site_name({"https://e.kr/": og("ktv.go.kr") + title("KTV 국민방송")}), "KTV 국민방송")
+        self.assertEqual(self.site_name({"https://e.kr/": og("(주) 서울경제티브이") + title("서울경제TV")}), "서울경제TV")
+        self.assertEqual(self.site_name({"https://e.kr/": title("JTV")}), "JTV")
+        for not_a_name in ("index html", "Just a moment...", "냉난방공조 신재생 녹색건축 전문저널'칸'", ""):
+            self.assertEqual(self.site_name({"https://e.kr/": title(not_a_name)}), "", not_a_name)
+
+    def test_google_source_that_is_an_address_becomes_a_name(self):
+        g = "https://news.google.com/rss/articles/"
+        arts = [{"link": g + "1", "publisher": "https://www.newscenterkorea.com/"}, {"link": g + "2", "publisher": "www.gukjenews.com"},
+                {"link": g + "3", "publisher": "https://www.bplusnews.com/"}, {"link": g + "4", "publisher": "SBS Biz"}, {"link": g + "5", "publisher": "Laodong.vn"},
+                {"link": g + "6", "publisher": "news.sbs.co.kr"}]
+        names = {"https://www.newscenterkorea.com/": "뉴스센터", "https://www.gukjenews.com/": "국제뉴스", "https://news.sbs.co.kr/": "SBS 뉴스", "https://www.bplusnews.com/": ""}
+        with mock.patch.object(scraper, "fetch_site_name", side_effect=lambda u: names[u]):
+            scraper.resolve_unknown_publishers(arts)
+        self.assertEqual([a["publisher"] for a in arts], ["뉴스센터", "국제뉴스", "bplusnews.com", "SBS Biz", "Laodong.vn", "SBS 뉴스"])
 
     def test_resolves_once_per_domain_and_falls_back_to_domain(self):
         arts = [

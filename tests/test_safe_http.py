@@ -235,7 +235,8 @@ class CallerTest(unittest.TestCase):
             meta = scraper.fetch_article_meta("https://news.example.com/1")
             self.assertEqual(scraper.fetch_site_name("https://news.example.com/1"), "")
         self.assertEqual(meta, {"image": "", "description": "", "published": ""})
-        self.assertEqual(get.call_count, 2)
+        # 원문 두 번(요약, 언론사 이름)과 첫 화면 한 번. 안쪽 주소(127.0.0.1)로는 가지 않아요
+        self.assertEqual([c.args[0] for c in get.call_args_list], ["https://news.example.com/1"] * 2 + ["https://news.example.com/"])
 
     def test_article_euc_kr_still_decoded(self):
         html = '<meta property="og:site_name" content="전북일보 - 지역 신문">'.encode("euc-kr")
