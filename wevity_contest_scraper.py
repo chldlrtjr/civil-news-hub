@@ -206,8 +206,10 @@ CLOSED_GROUP = re.compile(r"(?:선생님|교사|교원|초등학생|중학생|�
 # shortcut: 자격 문장 밖에 적힌 전공 제한은 못 봐요 (건축 공모전 34건 중 1건), 더 나오면 본문 전체에서 찾기
 MAJOR_ONLY = re.compile(r"(?:관련|유관)\s*(?:학과|학부|전공|분야|대학)|전공\s*(?:자|생|학생)|학과\s*(?:학생|재학|재적)")
 ANY_MAJOR = re.compile(r"전공[^.,/]{0,15}(?:무관|불문|제한이?\s*없)|비전공|(?<!아닌 )일반인|시민|토목|건설|이공")
-NEED_ONE = re.compile(r"(?:\S+\s*)?(?:관련\s*)?(?:전공자?|학과)\s*\d\s*[인명][^-/)*.]{0,12}")  # 팀에 한 명만 있으면 되는 것은 남기고 조건을 보여 줘요
-TARGET_RULE = 2  # 위의 자격 규칙을 바꾸면 올려요: 오늘 읽어 둔 상세도 새 규칙으로 다시 읽게
+# 팀에 전공자가 한 명 있거나 대표면 되는 것은 남기고 조건을 보여 줘요 ("전공자 1인 이상 포함" | "최소 1인은 건축 관련 전공자", "대표는 건축 전공자")
+NEED_ONE = re.compile(r"(?:\S+\s*)?(?:관련\s*)?(?:전공자?|학과)\s*\d\s*[인명][^-/)*.,]{0,4}(?:이상|포함|필수)[^-/)*.,]{0,8}"
+                      r"|(?:최소\s*\d\s*[인명]|대표)[은는이]?\s[^-/)*.,]{0,12}(?:전공자|학과)")
+TARGET_RULE = 3  # 위의 자격 규칙을 바꾸면 올려요: 오늘 읽어 둔 상세도 새 규칙으로 다시 읽게
 _CLOCK = r"(?:(오전|오후|낮|밤)\s*)?(\d{1,2})\s*(?::\s*(\d{2})(?::\s*\d{2})?|시(?:\s*(\d{1,2})\s*분)?)"
 
 
@@ -216,7 +218,7 @@ def read_target(cell: str, text: str) -> tuple:
     flat = re.sub(r"\s+", " ", text)
     asks = " ".join(re.findall(_WHO + r"([^■□◆●○]{0,160})", flat))
     one = NEED_ONE.search(asks)
-    if MAJOR_ONLY.search(NEED_ONE.sub(" ", asks)) and not ANY_MAJOR.search(asks):
+    if MAJOR_ONLY.search(asks) and not one and not ANY_MAJOR.search(asks):
         return asks.strip()[:60], False
     if OPEN_TARGET.search(cell):
         return f"{cell} ({one.group().strip()})" if one else cell, True
