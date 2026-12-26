@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-26 11:01:46",
-  "last_updated_display": "12월 26일 11:01",
-  "total_count": 40,
-  "featured_count": 40,
+  "last_updated": "2026-12-26 12:01:44",
+  "last_updated_display": "12월 26일 12:01",
+  "total_count": 41,
+  "featured_count": 41,
   "categories": [
     "ALL",
     "토목",
@@ -332,6 +332,43 @@
       "link": "https://www.codetree.ai/ko/sheep-sheep-sheep",
       "image": "",
       "is_active": true,
+      "dday_info": {
+        "text": "D-5",
+        "days": 5,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-113042",
+      "source": "wevity_arch",
+      "source_name": "위비티",
+      "title": "2026 한국여성건축가협회 학생공모전 (IMAGINING NEW ARCHITECTURE + AI)",
+      "organizer": "(사)한국여성건축가협회 (KIFA)",
+      "category": "건축",
+      "badge_color": "slate",
+      "prize": "",
+      "target": "대학생 (최소 1인은 건축 관련 전공자)",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.11.02 ~ 12.31 (17:00 마감)",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "17:00",
+      "fields": [
+        "건축/건설/인테리어"
+      ],
+      "description": "(사)한국여성건축가협회 (KIFA) 주최 · 분야: 건축/건설/인테리어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&ix=113042",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-11-02",
+      "prize_total": "1천만원이하",
+      "prize_first": "300만원",
+      "homepage": "https://drive.google.com/drive/folders/1fRnPzJuRS0-FPrb7AEJIfRncsYx4jADT?usp=drive_link",
+      "result_date": "2027-03-20",
+      "result_label": "3월 중",
+      "track": "arch",
       "dday_info": {
         "text": "D-5",
         "days": 5,
