@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-26 20:00:55",
-  "last_updated_display": "12월 26일 20:00",
-  "total_count": 221,
-  "raw_total_count": 473,
-  "duplicate_count": 252,
+  "last_updated": "2026-12-26 21:01:05",
+  "last_updated_display": "12월 26일 21:01",
+  "total_count": 232,
+  "raw_total_count": 475,
+  "duplicate_count": 243,
   "failed_sources": [],
   "trending_keywords": [
     "고속도로",
@@ -43,6 +43,132 @@
   ],
   "articles": [
     {
+      "id": "5be7394dd303",
+      "title": "화성특례시, 마도~송산 고속화도로 민자적격성 조사 착수",
+      "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160255595860000",
+      "publisher": "시민일보",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "마도JC~송산그린시티 13.5㎞ 왕복 4차로 추진…계룡건설 제안 ▲ (가칭) 마도~송산 고속화도로 민간투자사업 노선 위치도 /자료제공=화성특례시 경기 화성특례시가 마도JC와 송산그린시티를 연결하는 고속화도로 건설을...",
+      "iso_date": "2026-12-26T20:32:00+09:00",
+      "published_at": "2026-12-26 20:32",
+      "relative_date": "28분 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "869e953f17a9",
+          "title": "화성특례시, 마도~송산 고속화도로 검토…송산·남양·동탄 연결 구상",
+          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726803",
+          "publisher": "뉴스타운",
+          "relative_date": "9시간 전",
+          "published_at": "2026-12-26 11:44",
+          "iso_date": "2026-12-26T11:44:00+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-26T20:32:00+09:00",
+      "image": ""
+    },
+    {
+      "id": "d5ca4075515c",
+      "title": "화성특례시, 동탄2신도시 고속도로 신규 나들목 설치 타당성 검토",
+      "link": "https://siminilbo.co.kr/news/newsview.php?ncode=1160255980397789",
+      "publisher": "시민일보",
+      "category_id": "smart_policy",
+      "category_name": "스마트건설·정책",
+      "badge_color": "indigo",
+      "snippet": "이번 용역은 국토교통부와 고속도로 운영사 등 관계기관과 협의를 거쳐 추진하며, 대상 구간의 교통량과 수요 예측, 기술적 설치 가능성, 사업비 및 비용 대비 편익(B/C) 등을 종합적으로 분석한다. 동탄신도시는 입주...",
+      "iso_date": "2026-12-26T20:32:00+09:00",
+      "published_at": "2026-12-26 20:32",
+      "relative_date": "28분 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "e52752494f30",
+          "title": "화성특례시, 동탄 고속도로 나들목 신설 타당성 조사비 확보",
+          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726804",
+          "publisher": "뉴스타운",
+          "relative_date": "9시간 전",
+          "published_at": "2026-12-26 11:48",
+          "iso_date": "2026-12-26T11:48:00+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-26T20:32:00+09:00",
+      "image": ""
+    },
+    {
+      "id": "ee4787db3af5",
+      "title": "투언자오동은 지하철 건설을 위해 약 7.7헥타르의 토지를 회수하고 53개의 재정착 부지를 배치할 계획입니다",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOUhfb3QyYnJ5LXJKc2JiaEQ0ZVlGNGlCSnAtQ0NkY3RpS3FSZ2RFNlNlX0pVVWdGRWV1SFJMNGhlYWhEejZfR2pvcHVEQ3lIbjMtXzlYUi1TVUkxaDJ1NGx3WW85bXRJeFVMUXN2a2VOV2lLXzJQRkdQQkRMQ3lyVFhTZ3UzbXFYQWlGREl6VTZkWnJRREw3Q1dKTGtQYUExcnVqc19HWVBlMGhTWFZ5eUs3TUtlRlQyNUpwNVlkcVlxaW45bXFsbHZ3?oc=5",
+      "publisher": "Laodong.vn",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "",
+      "iso_date": "2026-12-26T20:10:53+09:00",
+      "published_at": "2026-12-26 20:10",
+      "relative_date": "49분 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "9da59153e8f7",
+      "title": "철도 건설을 위해 토지를 수용당한 하이퐁 주민들에게 보상금 지급",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNUR6US1LY2N1bDF1RzdBeVRJV3Z4QXpfbkRqWThwbWtTUTY5Z3Z3Z19YWXNVcGV2a2VkbnB0ZGtXaWR4WEdKSHBWQ2NpZW9wdlI3RWRhUDZDYTBQNHFRVElET0w5RmtyejUxMTFYc1RqMVZnX3NSWnRNaEdibUdTZlNCY1R5VUpJSm5NVXNjYkpuRmRBNFdzczNJMmxuOW41cUF2dF9lRUotSHl2MFh2MkRYbVlKN0c5dzBRVExB?oc=5",
+      "publisher": "Laodong.vn",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "",
+      "iso_date": "2026-12-26T20:00:57+09:00",
+      "published_at": "2026-12-26 20:00",
+      "relative_date": "59분 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "2387a5ddc3cb",
+      "title": "하남시, 9호선 연장 2공구 수의계약 추진 환영…조기 착공 협력",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TZExKVnJXM3BURUhReEljYmR4cjNETFNTMTZGY2s4c3ZJVDNBOVh5ck1HY0VTNmRVcUpPdDRNX3JmTlBLcC1aeVY0eGNEUnJFeDQxWnUtcnJ6bUxwY1I5LUoyVFZROVhUYzZn?oc=5",
+      "publisher": "팔당유역신문",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "경기도의 강동하남남양주선 광역철도 건설사업 2공구(미사∼다산) 수의계약 절차 착수를 환영하며 조기 착공을 위해 협력하겠다는 뜻을 전했다.",
+      "iso_date": "2026-12-26T19:28:52+09:00",
+      "published_at": "2026-12-26 19:28",
+      "relative_date": "1시간 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "065f6c0edfa7",
+          "title": "서울 지하철 9호선 연장, 공정률 45%에 공사비 또 늘었다",
+          "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277540",
+          "publisher": "아시아에이",
+          "relative_date": "12시간 전",
+          "published_at": "2026-12-26 08:16",
+          "iso_date": "2026-12-26T08:16:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "005f21fa1e92",
+          "title": "하남시, 9호선 연장 조기 착공 협력 나서",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TS2EybjgtbHhtZHkybTlab3JvN1c3T201cUJoZXFObU1nSy1od1lHTWRNVDRpWng1bzZGZm5UMEFnUm5SQ0RBbmV2Vm9lRmRHbm9ERmFnbXRhZ1V3UWoydl9SSzRRTnJudEZaUVRvLXBPZw?oc=5",
+          "publisher": "디스커버리뉴스(DISCOVERYNEWS)",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 14:25",
+          "iso_date": "2026-12-24T14:25:51+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-26T19:28:52+09:00",
+      "image": ""
+    },
+    {
       "id": "ea35964090a0",
       "title": "서울 지하철 곡선 승강장, 열차 중간 틈 최대 21.5cm",
       "link": "https://www.vegannews.co.kr/news/article.html?no=430867",
@@ -53,73 +179,35 @@
       "snippet": "서울시와 서울교통공사가 공개한 서울 지하철 자료에 따르면 전동차 양 끝 모서리의 간격은 약 9cm지만, 중간 부분은 승강장의 곡선 반경에 따라 최대 21.5cm까지 벌어진다. 간격 차이는 곡선형 승강장과 직사각형 형태의...",
       "iso_date": "2026-12-26T19:08:00+09:00",
       "published_at": "2026-12-26 19:08",
-      "relative_date": "52분 전",
+      "relative_date": "1시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
     },
     {
-      "id": "2220ae2bb5ea",
-      "title": "나주시, '길이 열리면 사람이 모인다'... 전남광주 광역철도·도로망 확...",
-      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521852",
-      "publisher": "뉴스워커",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "광주 상무에서 출발해 효천역과 대촌 에너지밸리산업단지, 남평, 빛가람혁신도시를 거쳐 나주역까지 이어지는 이 복선전철 건설사업은 연장 28.1km에 총사업비 1조 8163억 원 규모로 추진된다. 과거 제4차 국가철도망...",
-      "iso_date": "2026-12-26T17:16:00+09:00",
-      "published_at": "2026-12-26 17:16",
-      "relative_date": "2시간 전",
-      "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "fdfe65d2a426",
-          "title": "나주시, '길이 열리면 사람이 모인다'... 전남광주 광역철도·도로망 확충",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HOHVWeW1QTHV1NHJlVlRBck5sRUFOb2JXSDJibmhpV2FxeUp3dGdXVjNqTTVLdGtuaDRZR2lzMjdLVDNqVVZubF9LZHRHaWdpQ0hLTXJwY0Q0V1RvX1dUTUIxU0Q5emFUYTM2Q1ZmcTPSAXRBVV95cUxPNE9JTVZuRUVQUjVZdXZTRHdWbjVibVZ5Z0VJdVp2NnFDYkt0T2RibHU0S0R6V0huTWVGenRWVzVzR2N5a3FVc3E5bG9qSmdNcVA4cHFrMVI3T2dMVU5QazFjTHg4bERiVkRXRmN5UENndlNzVQ?oc=5",
-          "publisher": "뉴스워커",
-          "relative_date": "2시간 전",
-          "published_at": "2026-12-26 17:15",
-          "iso_date": "2026-12-26T17:15:47+09:00",
-          "image": ""
-        },
-        {
-          "id": "4e5b1e176156",
-          "title": "나주시, 광주~나주 광역철도 국가계획 반영…전남광주 교통 허브 '도약'",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GaG52TklINGVjeEhrenhmTVQ3YVd1NjhQb0RtQ3Fsbl9VMlh2TU1nLWtTOUdMbWItaXkzUW02MVI5OEQ5MmVoblpFU3p5YzBSZEdaaDZ6VTc3b25kb2hCODgyUjd0OUhwOGhHck9JZGk?oc=5",
-          "publisher": "투데이광주전남",
-          "relative_date": "어제",
-          "published_at": "2026-12-24 22:07",
-          "iso_date": "2026-12-24T22:07:05+09:00",
-          "image": ""
-        },
-        {
-          "id": "5cdb53963ec2",
-          "title": "나주시, 광역철도·고속도로 국가계획 반영… 광역교통망 확충 탄력",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0RkljZFhmX3BnZ3ExNkJqdHlkdTkzV2JjX2Z3anI1bURTU3Z1ay1Sb0J3SDlhQUpRa2JOcFNiWUtybmdL?oc=5",
-          "publisher": "일등방송",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 18:56",
-          "iso_date": "2026-12-24T18:56:00+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-26T17:16:00+09:00",
-      "image": ""
-    },
-    {
-      "id": "753b60fb6b3f",
-      "title": "국토교통부 지정 2026년 대한민국 관광도로에 부안 변산 마실로드 선정되어",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVNwRDEtcWRza0JGZ2Y3ckZ3ZDYybE9nN2lVTHVWMG9EQndJVExaTE5JaldpdW9qRUFGSVB2S3VnRHRTZ1lPVzIzVjlGSTNJN2dpR3AyX0lBUDhNQnpxM0lCUlkxUXBMLWMtd0xtSktneWxVdTk2TEtyRzBsd3EyWVl1TnpHZw?oc=5",
-      "publisher": "전북도민일보",
+      "id": "a51313cae102",
+      "title": "부안 변산 마실로드 관광도로 선정…해안·내변산 여행길 안내 강화",
+      "link": "https://news.google.com/rss/articles/CBMiNEFVX3lxTFBtYnBUX2k4TEtqQXp4bTF0Q3VMa0dESUVPVDdzVUlXUmNOTENmbjFKNS1aaVQ?oc=5",
+      "publisher": "KJB광주방송",
       "category_id": "smart_policy",
       "category_name": "스마트건설·정책",
       "badge_color": "indigo",
-      "snippet": "도로변 자연경관이 우수하고 주변에 고유한 역사·문화·관광자원이 풍부한 도로를 국토교통부가 직접 선정해 지역관광 및 경제 활성화를 도모하는 2026년 대한민국 관광도로에 부안 변산 마실로드가 선정됐다.선정된 ‘변산 마실로드’는 변산면 격포리 739-6번지 궁항마을에서 변산면 중계리 산132-2번지 직소천자동차야영장까지 총",
-      "iso_date": "2026-12-26T17:08:00+09:00",
-      "published_at": "2026-12-26 17:08",
+      "snippet": "부안변산마실로드노선안내도·자료:전북특별자치도/보도뉴스제공전북부안의해안과내변산을잇는변산마실로드가국가관광도로에포함됐다.국토교통부",
+      "iso_date": "2026-12-26T18:48:00+09:00",
+      "published_at": "2026-12-26 18:48",
       "relative_date": "2시간 전",
       "is_opinion": false,
       "related_articles": [
+        {
+          "id": "753b60fb6b3f",
+          "title": "국토교통부 지정 2026년 대한민국 관광도로에 부안 변산 마실로드 선정되어",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQeVNwRDEtcWRza0JGZ2Y3ckZ3ZDYybE9nN2lVTHVWMG9EQndJVExaTE5JaldpdW9qRUFGSVB2S3VnRHRTZ1lPVzIzVjlGSTNJN2dpR3AyX0lBUDhNQnpxM0lCUlkxUXBMLWMtd0xtSktneWxVdTk2TEtyRzBsd3EyWVl1TnpHZw?oc=5",
+          "publisher": "전북도민일보",
+          "relative_date": "3시간 전",
+          "published_at": "2026-12-26 17:08",
+          "iso_date": "2026-12-26T17:08:00+09:00",
+          "image": ""
+        },
         {
           "id": "2887dfb1189f",
           "title": "전북 부안‘변산 마실로드, 2026 대한민국 관광도로 선정",
@@ -201,7 +289,71 @@
           "image": ""
         }
       ],
-      "latest_iso_date": "2026-12-26T17:08:00+09:00",
+      "latest_iso_date": "2026-12-26T18:48:00+09:00",
+      "image": ""
+    },
+    {
+      "id": "51efa886b558",
+      "title": "한국전력, 하루 만에 선두 탈환…도로공사, 시즌 최다 관중 앞 승리(종합)",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WMm9xN1lTdDZpRXB4UVVyQVFlTjlpRXc2M09JV1laUUpWcGR6cTJrZnpXQnJ3dTdHYVJGRmh6VDE3OURjTkVtOGxNc2V3V2p2NEhnSExRdV91Zw?oc=5",
+      "publisher": "파이낸셜뉴스",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "",
+      "iso_date": "2026-12-26T18:01:46+09:00",
+      "published_at": "2026-12-26 18:01",
+      "relative_date": "2시간 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "2220ae2bb5ea",
+      "title": "나주시, '길이 열리면 사람이 모인다'... 전남광주 광역철도·도로망 확...",
+      "link": "https://www.newsworker.co.kr/news/articleView.html?idxno=521852",
+      "publisher": "뉴스워커",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "광주 상무에서 출발해 효천역과 대촌 에너지밸리산업단지, 남평, 빛가람혁신도시를 거쳐 나주역까지 이어지는 이 복선전철 건설사업은 연장 28.1km에 총사업비 1조 8163억 원 규모로 추진된다. 과거 제4차 국가철도망...",
+      "iso_date": "2026-12-26T17:16:00+09:00",
+      "published_at": "2026-12-26 17:16",
+      "relative_date": "3시간 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "fdfe65d2a426",
+          "title": "나주시, '길이 열리면 사람이 모인다'... 전남광주 광역철도·도로망 확충",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HOHVWeW1QTHV1NHJlVlRBck5sRUFOb2JXSDJibmhpV2FxeUp3dGdXVjNqTTVLdGtuaDRZR2lzMjdLVDNqVVZubF9LZHRHaWdpQ0hLTXJwY0Q0V1RvX1dUTUIxU0Q5emFUYTM2Q1ZmcTPSAXRBVV95cUxPNE9JTVZuRUVQUjVZdXZTRHdWbjVibVZ5Z0VJdVp2NnFDYkt0T2RibHU0S0R6V0huTWVGenRWVzVzR2N5a3FVc3E5bG9qSmdNcVA4cHFrMVI3T2dMVU5QazFjTHg4bERiVkRXRmN5UENndlNzVQ?oc=5",
+          "publisher": "뉴스워커",
+          "relative_date": "3시간 전",
+          "published_at": "2026-12-26 17:15",
+          "iso_date": "2026-12-26T17:15:47+09:00",
+          "image": ""
+        },
+        {
+          "id": "4e5b1e176156",
+          "title": "나주시, 광주~나주 광역철도 국가계획 반영…전남광주 교통 허브 '도약'",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GaG52TklINGVjeEhrenhmTVQ3YVd1NjhQb0RtQ3Fsbl9VMlh2TU1nLWtTOUdMbWItaXkzUW02MVI5OEQ5MmVoblpFU3p5YzBSZEdaaDZ6VTc3b25kb2hCODgyUjd0OUhwOGhHck9JZGk?oc=5",
+          "publisher": "투데이광주전남",
+          "relative_date": "어제",
+          "published_at": "2026-12-24 22:07",
+          "iso_date": "2026-12-24T22:07:05+09:00",
+          "image": ""
+        },
+        {
+          "id": "5cdb53963ec2",
+          "title": "나주시, 광역철도·고속도로 국가계획 반영… 광역교통망 확충 탄력",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB0RkljZFhmX3BnZ3ExNkJqdHlkdTkzV2JjX2Z3anI1bURTU3Z1ay1Sb0J3SDlhQUpRa2JOcFNiWUtybmdL?oc=5",
+          "publisher": "일등방송",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 18:56",
+          "iso_date": "2026-12-24T18:56:00+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-26T17:16:00+09:00",
       "image": ""
     },
     {
@@ -215,7 +367,7 @@
       "snippet": "부산항만공사(BPA)가 협력업체와 지역 중소기업의 산업재해 예방을 지원하는 정부 사업 평가에서 지난해에 이어 올해도 우수기업으로 선정됐다. 공사는 24일 고용노동부와 한국산업안전보건공단이 주관한 '2026년 대...",
       "iso_date": "2026-12-26T15:36:00+09:00",
       "published_at": "2026-12-26 15:36",
-      "relative_date": "4시간 전",
+      "relative_date": "5시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -237,16 +389,6 @@
           "published_at": "2026-12-24 13:52",
           "iso_date": "2026-12-24T13:52:56+09:00",
           "image": ""
-        },
-        {
-          "id": "ec5275efce85",
-          "title": "부산항만공사, 2026년 안전보건 상생협력사업 우수기업 선정",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0zbmdkNXdieTQ5Unc1TWp0SlRPNXBxOEVrSVd3aHE3U21zQ1NCYklEcFpPTkJhbm1EZWJMV3U0ZzhyNFRNdDFWSzVrUDRESVlNQ1BIWDJqUHB6NGpVMkNvbU0tYnNMS1llcGwyeXplX09IbzA?oc=5",
-          "publisher": "쉬핑뉴스넷",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 13:22",
-          "iso_date": "2026-12-24T13:22:23+09:00",
-          "image": ""
         }
       ],
       "latest_iso_date": "2026-12-26T15:36:00+09:00",
@@ -263,7 +405,7 @@
       "snippet": "서울교통공사의 물품보관함 위치정보도 보관함 이름과 상세 위치를 구분해 제공한다. 현장에서는 보관증의 위치 정보와 보관함 주변 안내판을 먼저 맞춘 뒤, 해당 보관함 줄에서 개별 칸 번호를 찾는다. 숫자만 비슷한...",
       "iso_date": "2026-12-26T15:16:00+09:00",
       "published_at": "2026-12-26 15:16",
-      "relative_date": "4시간 전",
+      "relative_date": "5시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -279,7 +421,7 @@
       "snippet": "대구광역시가 2027년 총 1736억 원을 투입해 하수도 기반시설을 대대적으로 정비한다. 노후 하수관로 개선과 우·오수 분류화를 중심으로 지반침하와 도시침수 위험을 줄이고 시민 생활환경 개선에 나선다는 방침이다.대구시는 2027년 하수도 기반시설 확충 및 정비 사업에 ▲우·오수 분류화 958억 원 ▲노후 하수관로 정비 및",
       "iso_date": "2026-12-26T14:35:00+09:00",
       "published_at": "2026-12-26 14:35",
-      "relative_date": "5시간 전",
+      "relative_date": "6시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -317,7 +459,7 @@
       "snippet": "1988년 문을 연 경기 의왕시 철도박물관이 전면 신축을 위해 내년 4월부터 휴관한다. 개관 이후 약 40년 만에 기존 건물을 철거하고 전시 공간을 대폭 확장하는 사업으로, 1000억원을 투입해 2030년 상반기 재개관할 예정이다.한국철도공사(코레일)는 철도박물관 신축을 위해 2027년 4월 1일부터 휴관한다고 26일 밝",
       "iso_date": "2026-12-26T14:17:08+09:00",
       "published_at": "2026-12-26 14:17",
-      "relative_date": "5시간 전",
+      "relative_date": "6시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -345,21 +487,9 @@
       "snippet": "화성시는 계룡건설산업이 제안한 '(가칭)마도~송산 고속화도로 민간투자사업' 제안서를 접수하고 한국개발연구원(KDI)에 민자적격성 조사를 의뢰했다고 26일 밝혔다. 민자적격성 조사는 사업의 경제성과 정책적 필요성을...",
       "iso_date": "2026-12-26T14:15:00+09:00",
       "published_at": "2026-12-26 14:15",
-      "relative_date": "5시간 전",
+      "relative_date": "6시간 전",
       "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "869e953f17a9",
-          "title": "화성특례시, 마도~송산 고속화도로 검토…송산·남양·동탄 연결 구상",
-          "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726803",
-          "publisher": "뉴스타운",
-          "relative_date": "8시간 전",
-          "published_at": "2026-12-26 11:44",
-          "iso_date": "2026-12-26T11:44:00+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-26T14:15:00+09:00",
+      "related_articles": [],
       "image": ""
     },
     {
@@ -373,7 +503,7 @@
       "snippet": "동부건설 역시 관급 토목공사 비중을 확대하며 공공사업 중심의 수주 기반을 다지고 있다. 회사가 제공한 자료에 따르면 도급공사 가운데 토목 관급공사가 차지하는 비중은 28.4%다. 민간 주택사업에 집중하기보다 공공...",
       "iso_date": "2026-12-26T14:00:00+09:00",
       "published_at": "2026-12-26 14:00",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -389,7 +519,7 @@
       "snippet": "철도 건설 과정에서 발생하는 환경적 부담과 지역 공간의 단절은 지역이 감당하면서도 정작 교통 편익은 다른 지역에 집중되는 상황이 발생해서는 안 된다는 것이다. 횡성군민들이 요구하는 것은 단순한 역 하나의 신설이...",
       "iso_date": "2026-12-26T13:58:00+09:00",
       "published_at": "2026-12-26 13:58",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -405,7 +535,7 @@
       "snippet": "제2용인서울고속도로 건설을 앞당겨야 한다는 요구가 커지고 있다. 오산~용인고속도로가 정부 민간투자사업 심의를 통과하면서 기존 용인서울고속도로에 추가 교통수요가 발생할 가능성이 제기됐기 때문이다. 용인시는 2026년 12월 23일 관계기관과 협력해 제2용인서울고속도로 사업의 조속한 추진에 나서겠다고 밝혔다.국토교통부가 제시",
       "iso_date": "2026-12-26T13:45:00+09:00",
       "published_at": "2026-12-26 13:45",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -421,7 +551,7 @@
       "snippet": "용인서울고속도로와 연결되는 제2용인~서울고속도로 사업이 추진된다. 용인시 수지구 성복동 서수지요금소와 성남시 수정구 금토요금소를 잇는 9.6㎞ 왕복 4차로 지하도로로, 총사업비는 약 8,482억 원이다.\r\n\r\n오산~용인 고속도로와 용인~광주 고속화도로 사업도 민간투자사업 심의 절차를 통과하면서 용인서울고속도로 주변 광역도",
       "iso_date": "2026-12-26T13:36:25+09:00",
       "published_at": "2026-12-26 13:36",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -437,187 +567,9 @@
       "snippet": "계명대학교 토목공학과 장준호 교수가 대한토목학회 대구·경북지회장에 취임했습니다.2002년 계명대에 부임해 20여 년간 구조·지진 공학을 연구해 온 장 지회장은 임기 동안 산·학·연·관 협력과 인공지능·스마트 건...",
       "iso_date": "2026-12-26T13:36:17+09:00",
       "published_at": "2026-12-26 13:36",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "9f6b72e73984",
-      "title": "안양 경부선 철도 지하화, 국가 종합계획 신규 사업 반영 최종 고시…“시민 염원 담은 16년 숙원 사업 추진 본격화”",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JRzEzb1FhMFhOWWZCTkNVXzJHUGZqWW4xOXd3RERrTXJjYmdscjNJOTRmMFIweDVic0g2ei1ia1VZNFpqRWV3SFRlNldzbGg5QjJKbVFxMDhHTUtFdFowVGtrNmZzM3lF?oc=5",
-      "publisher": "광교신문",
-      "category_id": "smart_policy",
-      "category_name": "스마트건설·정책",
-      "badge_color": "indigo",
-      "snippet": "[안양=광교신문] 안양시는 경부선 철도 지하화 및 상부 공간 복합 개발 사업이 국토교통부의 ‘제1차 철도 지하화 통합개발 종합계획’에 신규 추진 사업으로 최종 반영돼 23일 고시됐다고 24일 밝혔다.이번 국토부 종합계획은 ‘철도지하화 및 철도부지 통합개발에 관한 특별법’에 따라 처음",
-      "iso_date": "2026-12-26T13:05:00+09:00",
-      "published_at": "2026-12-26 13:05",
-      "relative_date": "6시간 전",
-      "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "7b1e12e6484b",
-          "title": "국토부, 대전조차장·대전역 철도 지하화 통합개발 고시",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xNV9BZ0kyQThoY3JteWc0WHZqUmZiaVZpQ1lhV2Rha2trOHhRbUpxaDkwYnhNZVJRUFVhNEpWak82SzlLUWxxWGVGZWNvelhZVzRPNnVtUE5vb3hybFA0b0RLWEVaVnVzV2fSAW5BVV95cUxQdkpzdkZlRlZmRmpXTjNld1pKaTVPVUk3YVpsLTEyemdJdUx0OFVRT2hiTGN0aUEtajdMOUdVc3RYcWxiZzBaQWhaeEMtZVd3b0E2elB4dzNfcWhFYmhPZ3QyZS1rNExEVmVaR0VWUQ?oc=5",
-          "publisher": "충청신문",
-          "relative_date": "19시간 전",
-          "published_at": "2026-12-26 00:36",
-          "iso_date": "2026-12-26T00:36:05+09:00",
-          "image": ""
-        },
-        {
-          "id": "25b460d36983",
-          "title": "안양시, 경부선 철도 지하화 및 상부 개발 사업 ‘제1차 철도 지하화 종합계획’ 최종 반영",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02TmFybzUzWG9qM0NaVVBtNThLcmVFWXVFaHZTYnViUi1QTXhCcUxvUmVJV3d0MkVoNUhyOHZOdm9id0FUM1NfT05PMUtuMGFRZW1ucVFZekdUS0VEWmExaW5kLWxubGlyMmJXdGowUQ?oc=5",
-          "publisher": "기호일보",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 16:15",
-          "iso_date": "2026-12-24T16:15:32+09:00",
-          "image": ""
-        },
-        {
-          "id": "36c4fd1e58b7",
-          "title": "파주시, 경의중앙선 철도 지하화 국가 법정계획 반영",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YYTkyRXRSbmFSQWRVVHRUWmFIcTRLcGt1Z28wVGFFU01UU09xZ3RBLVdxTlRONl9hTThTNU1rZjI0RlllcU9VWDBCbUNjTnpWbXV5WThNeTV1NUdrZ2RhSFFCMDl0MDVUd1pPOXlR?oc=5",
-          "publisher": "전국매일신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 14:15",
-          "iso_date": "2026-12-24T14:15:28+09:00",
-          "image": ""
-        },
-        {
-          "id": "6806e63b7e31",
-          "title": "안양시, 16년 숙원 경부선 철도 지하화 국가계획 반영",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kRkhnQ1lWbUpNZVhXcUtDdS1FcEszYTZuUmNiZjZJbTRkazNWcXE3bHp4akQxTVgwTW9RczlTYy11TDRDNmkxQloxWE5nOENqbEMwUVViSGZfc0tiRTNkVw?oc=5",
-          "publisher": "메트로신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 12:10",
-          "iso_date": "2026-12-24T12:10:41+09:00",
-          "image": ""
-        },
-        {
-          "id": "ab9928687661",
-          "title": "운정~야당 지상철도 땅속으로…파주, 국가 철도지하화 계획 합류",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGS0dMYWtrS3NyanVyN0RVempKc09VTWZSUExoaWptclplVVJ6RkY5QVpJZkFBZnRoM2Vadjlsei1tOHIyQ1dyOTRpXzhkVFNHUThmYkF0VFpNa2x3bnVGMXBNNVk1SXJXSlHSAW9BVV95cUxOM2RvME1fby02Z18yOU1qeklqUlhPaE9uZlM0bHlIT3Rxa2hyYmlJMG5zY3R6US1UOTlaU1lnZTBvNGR3U1lLWHBlU2Q3QkJ6RkkyaG9OVXJZMEQ1Y0tPbnZSNXBCZFd0d2xtX3FUcFE?oc=5",
-          "publisher": "머니투데이",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 11:19",
-          "iso_date": "2026-12-24T11:19:20+09:00",
-          "image": ""
-        },
-        {
-          "id": "9b73d5297cd4",
-          "title": "파주시, 경의중앙선 철도 지하화 국가계획 반영",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2bkl2czVTYkc5LVNvLWZ0aXVNdm1kdzJOOXhYRkREdUtxbjIta2lqaS1hNEpsdlN6c1VybzNsaWRtcDB0ZEtzTmRsc3VqMjFCUm15ZlZ6MjlkbGxsQ1hkdXc1Ry1ReURZ?oc=5",
-          "publisher": "경인매일",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:48",
-          "iso_date": "2026-12-24T10:48:36+09:00",
-          "image": ""
-        },
-        {
-          "id": "e555ece5b6cf",
-          "title": "파주 경의중앙선 지하화, 정부 철도지하화 종합계획에 신규 반영",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FMjVzS3NhejVyR3dYcHJTVWVEOE8tTXVVOHhna0NseXl1akFFTGRMUzBDbC1xM01VdnpUNnlTYWlJMWdUM1psY1hFa1hHOG9hbmxWZER3QzRnNVhManB6RGNlNUVZZmNNRm94MDQ2NTZtUQ?oc=5",
-          "publisher": "웹이코노미",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:33",
-          "iso_date": "2026-12-24T10:33:40+09:00",
-          "image": ""
-        },
-        {
-          "id": "512113b2e403",
-          "title": "안양시, 경부선 철도 지하화 ‘제1차 철도 지하화 통합개발 종합계획’ 신규 사업 반영",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rQm9WVzl0eWwwQjRjbnB5WVNyM1BzWTdjTDlKZXB1WE1OLS0xOE0wcExnR2dBTlRXWGRvOEhkSlc2TlV0Z0loNFhuZmNvQVY1?oc=5",
-          "publisher": "뉴스미터",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:27",
-          "iso_date": "2026-12-24T10:27:57+09:00",
-          "image": ""
-        },
-        {
-          "id": "7cbe5dd000cf",
-          "title": "파주시 경의중앙선 철도 지하화 사업, 정부 종합계획 반영",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4d3VmbjFsOGhGa3pyWUpEVEJOeDdsckhLQ3Z1VXJpR3gwNElhTlpQcENYWWJNbVE5akJ3NGtZbGF1dXVVSTgxTlFKb01lMWFiN0ViTVhjb3YyZGg4TGJSOE4ycktic2M?oc=5",
-          "publisher": "파주에서신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:14",
-          "iso_date": "2026-12-24T10:14:18+09:00",
-          "image": ""
-        },
-        {
-          "id": "976967ecc34f",
-          "title": "안양 경부선 철도 지하화, 국토부 종합계획 신규 사업 조건부 최종 고시",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10NGZETmJyNlIwRlk5M2JhdV82T0Z2MTNocDhrSTJnQXN6aG1RbzJ6MkVIT1RVZmxpNU5XSmVlbUlKT1E5RUZxMlh5aXlCd0VLS1RhRVMwTUhMRDg?oc=5",
-          "publisher": "경기일보",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 09:44",
-          "iso_date": "2026-12-24T09:44:59+09:00",
-          "image": ""
-        },
-        {
-          "id": "1ebe40d1aaab",
-          "title": "안양시 경부선 철도 지하화 사업, 국토부 종합계획 최종 반영",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vS0k1R2c2VmxYSTllWEt3ZGxqalFPbXY5X3I0ZGszZmhFeklENk1LZGF1UW1kRlJIZmJjWDdCal94Tmc1X2t0ZDF0cm43T1A3ck5USUFKZFVveUROYWxUeDRWbW5TYVY1bTVn?oc=5",
-          "publisher": "프레시안",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 09:42",
-          "iso_date": "2026-12-24T09:42:28+09:00",
-          "image": ""
-        },
-        {
-          "id": "21be1338fbd2",
-          "title": "파주 경의중앙선 지하화, 정부 철도지하화 종합계획 확정 반영",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lTDhkQVE4cjIxbHhiYW1uVmwtTmp1QVI3UTdhOXc1SElSaGxhTUI1MWhhTHlOQmlNMV9xNTVObkZveHo1SFRDdTAza20zR1lF?oc=5",
-          "publisher": "문화일보",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 09:12",
-          "iso_date": "2026-12-24T09:12:19+09:00",
-          "image": ""
-        },
-        {
-          "id": "6634da404c29",
-          "title": "안양 경부선 철도 지하화, 국가계획 신규 사업 반영",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA1TmhzZTJhaFI2eDhHNi1NR09mQW1tbUlLczM5UkdEM3g4UGgwN0NHQUZlZkZwek1rLW1nQWgtVXY0MHdv?oc=5",
-          "publisher": "광역행정신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 09:02",
-          "iso_date": "2026-12-24T09:02:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "bb23acd8d12c",
-          "title": "안양시 16년 숙원 경부선 철도 지하화, 국가 종합계획 조건부 반영",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GcTlBLTVGd1hKUndGSUJjN1BhbTl5TFIzY29aak50d3c3M1lOVDFpMHk2SUoyOXI0bElyeHlGQldfd2doUnRoT3lWRDc1X1hoSVkwQ2RoQUxwQQ?oc=5",
-          "publisher": "데일리엔뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 08:51",
-          "iso_date": "2026-12-24T08:51:19+09:00",
-          "image": ""
-        },
-        {
-          "id": "c2d9888da792",
-          "title": "안양시 경부선 석수역~명학역 7.5km 철도 지하화 국가계획 반영…최대호 시장, “만안·동안이 균형 발전하는 안양의 새로운 100년을 열겠다”",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yX05aYmo5Qmx3a1dYa29PbWYySHhHUDZUZGN5VWttdG8zZ1pyT0dfZzZJLUFOZFBzalJaOU4tYXl6ZUpUSEs0dWJQVXExSUdCdkxjQXZETkdBMmtMYUM4UW5Rc0tWVlJWZm5wY2RBdw?oc=5",
-          "publisher": "월드장애인사랑뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 08:17",
-          "iso_date": "2026-12-24T08:17:11+09:00",
-          "image": ""
-        },
-        {
-          "id": "5b4267b1da30",
-          "title": "최대호 안양시장, 경부선 철도 지하화 16년 숙원 결실…“안양의 새로운 100년 열겠다”",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jd3FXY1drZzZkalVQQXNkWHpMY2FpbjBpNnVvaVZaaFNoTmZkazZoRHVzSHNGZ3Nmb09jaXhSQjZyOEczaUc4SFJ3dnhja1hkVkdLVFRYb3ZDTTBRMzJ1NS1zSmZLT3d5djdZWFhtUDhmREtvVGRleFM5NnU?oc=5",
-          "publisher": "비욘드포스트",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 07:54",
-          "iso_date": "2026-12-24T07:54:32+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-26T13:05:00+09:00",
       "image": ""
     },
     {
@@ -631,7 +583,7 @@
       "snippet": "문제는 해상풍력 프로젝트들의 공사 일정을 고려하면 전용 항만 이용이 절실한 하부구조물과 터빈 설치수요가 2031년과 2032년에 최대치를 찍는다는 점이다. 정부 계획대로 추진되더라도 설치수요가 집중되는...",
       "iso_date": "2026-12-26T13:01:00+09:00",
       "published_at": "2026-12-26 13:01",
-      "relative_date": "6시간 전",
+      "relative_date": "7시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -647,7 +599,7 @@
       "snippet": "하천의 물길은 일제강점기인 1923년 부평수리조합 설립 이후 크게 바뀌었다. 쌀 생산 확대를 위한 농업용수 확보 과정에서 간선수로가 조성되고 중·하류 물길이 정비됐다. 이후 공업용지와 주거지가 확대되면서 지류가...",
       "iso_date": "2026-12-26T12:40:00+09:00",
       "published_at": "2026-12-26 12:40",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -663,7 +615,7 @@
       "snippet": "",
       "iso_date": "2026-12-26T12:38:37+09:00",
       "published_at": "2026-12-26 12:38",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -698,10 +650,10 @@
       "category_id": "road_rail",
       "category_name": "도로·교량·철도",
       "badge_color": "emerald",
-      "snippet": "",
+      "snippet": "수원특례시, 사업 추진 과정에 지역 여건과 시민 의견 반영되도록 국토교통부·사업 시행자와 협의 예정",
       "iso_date": "2026-12-26T12:13:09+09:00",
       "published_at": "2026-12-26 12:13",
-      "relative_date": "7시간 전",
+      "relative_date": "8시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -759,7 +711,7 @@
       "snippet": "26일 인천 강화군에 따르면 해누리공원 진입로 옹벽과 사면의 구조적 안전성을 확보하기 위한 시설 안정화사업은 내년 3월 이후 착공할 예정이다. 당초 강화군은 장마철이 끝난 올해 8월 이후 공사에 들어갈 계획이었다....",
       "iso_date": "2026-12-26T11:56:00+09:00",
       "published_at": "2026-12-26 11:56",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -767,7 +719,7 @@
           "title": "준공 1년도 안 돼 옹벽 붕괴…강화 해누리공원 보수 5년째 제자리, 20억 안정화사업 내년 봄 착공",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yR1VzUEpMZkRpQ1ZrTXdCOV9UWENjd0RTakloc1ZQYlpGUmJ4cVVia1k3RjJici1sbGNva0xMZ1hVRmN0LWo0a3VoTlFtN3RHVVdkejBndHlVZw?oc=5",
           "publisher": "브릿지경제",
-          "relative_date": "8시간 전",
+          "relative_date": "9시간 전",
           "published_at": "2026-12-26 11:54",
           "iso_date": "2026-12-26T11:54:00+09:00",
           "image": ""
@@ -777,29 +729,13 @@
           "title": "강화 해누리공원 5년째 보수 중…시설 안정화사업 내년 착공",
           "link": "https://www.yna.co.kr/view/AKR20261224130100065?input=1195m",
           "publisher": "연합뉴스",
-          "relative_date": "12시간 전",
+          "relative_date": "13시간 전",
           "published_at": "2026-12-26 07:17",
           "iso_date": "2026-12-26T07:17:00+09:00",
           "image": ""
         }
       ],
       "latest_iso_date": "2026-12-26T11:56:00+09:00",
-      "image": ""
-    },
-    {
-      "id": "e52752494f30",
-      "title": "화성특례시, 동탄 고속도로 나들목 신설 타당성 조사비 확보",
-      "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726804",
-      "publisher": "뉴스타운",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "화성특례시는 25일 수도권제2순환고속도로 신규 나들목 설치를 위한 사전타당성조사 용역비를 2026년 제4회 추가경정예산을 통해 확보했다고 밝혔다. 이번에 확보한 예산은 나들목 건설비가 아닌 사업의 실현 가능성을...",
-      "iso_date": "2026-12-26T11:48:00+09:00",
-      "published_at": "2026-12-26 11:48",
-      "relative_date": "8시간 전",
-      "is_opinion": false,
-      "related_articles": [],
       "image": ""
     },
     {
@@ -813,7 +749,7 @@
       "snippet": "[한국철도일보 박지현 기자] 부산 사상구의 숙원사업인 경부선 구포~가야차량기지 8.9㎞ 구간 철도지하화 사업이 정부의 철도지하화 통합개발 종합계획에 신규사업으로 최종 반영됐다.국토교통부는 지난 23일 '철도지하화 및 철도부지 통합개발에 관한 특별법'에 따라 처음 수립한 법정계획인 '제",
       "iso_date": "2026-12-26T11:46:36+09:00",
       "published_at": "2026-12-26 11:46",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -841,7 +777,7 @@
       "snippet": "저녁 시간 서울 지하철을 이용하는 사람이 늘고 있다. 한강과 동대문디자인플라자(DDP), 남산, 광화문 등 야간 명소 주변의 증가세가 두드러졌다.서울교통공사가 올해 9~11월 지하철 1~8호선의 오후 6시 이후 승하차 인원을 분석한 결과, 지난해 같은 기간 2억 4938만 명에서 2억",
       "iso_date": "2026-12-26T11:35:32+09:00",
       "published_at": "2026-12-26 11:35",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -857,7 +793,7 @@
       "snippet": "",
       "iso_date": "2026-12-26T11:35:30+09:00",
       "published_at": "2026-12-26 11:35",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -873,47 +809,17 @@
       "snippet": "특히 사업 기획과 제안, 투자, 시공, 운영까지 아우르는 사업 수행 역량과 국내 최초의 시공 사례를 만들어 낸 기술력을 바탕으로 토목사업 경쟁력을 강화하고 있다. ◇ 신분당선·강남순환도로…민간투자사업 역량...",
       "iso_date": "2026-12-26T11:20:00+09:00",
       "published_at": "2026-12-26 11:20",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [
         {
-          "id": "789bc4f1d44f",
-          "title": "철도·도로에서 에너지 인프라까지…두산건설, 토목사업 경쟁력 강화 박차",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oU1pHemNoWlZwWjFGZWFOTThsbjVmOVg4N1dQSHMzWC1Va2J0UTA2S1MwYWk5UVZQWHk3elBfNjVSc2pkakVuVHNSbG9WRG8xSkRIa3MybzF0Zw?oc=5",
-          "publisher": "브릿지경제",
-          "relative_date": "8시간 전",
-          "published_at": "2026-12-26 11:19",
-          "iso_date": "2026-12-26T11:19:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "f29ef7bc5a96",
-          "title": "철도·도로부터 하저터널까지…두산건설 토목사업 경쟁력 ‘눈길’",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Qa1kxMC1WNlNFWlMwYjllemo1ZzRKajVMdl9xZ1BEM0JDemV5a2cwZlpvVFVuUjh4NV9qTW4tUVQtTUVYbk9nNTJwTUlKWWtNOVRzUVdjWkE5TmtUWVQtanhnemtTQWFnX2Jn0gFvQVVfeXFMTVZMbDl1QmZDQk1DYjduc1FGaFB3MDJZNjM0d1FlSmhRUWRock9BZDEtZ0RzUHRxM3I3SnkwLUlBMmNMQ1dDLUo5YWFadG5Qb0djVFJ5SHpiWTU3NW85M2xHT2YxX1JkbzU4czl4dFVB?oc=5",
+          "id": "78c5f16f1113",
+          "title": "철도·도로부터 하저터널까지…두산건설 토목사업 경쟁력 '눈길'",
+          "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131938",
           "publisher": "투데이신문",
           "relative_date": "어제",
-          "published_at": "2026-12-25 09:00",
-          "iso_date": "2026-12-25T09:00:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "0b29a7f98751",
-          "title": "철도를 만들고 운영하는 건설사…대한민국 인프라 역사와 함께한 두산건설",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBENEFicXFSQmFaUEdlR0w2QWJxTEN3WDZHNkJ0UGs2emtHZktQdkxGN2JoZXVZZ3NhMVFBR0lTVHJoSmJCZDZRZ2EzcUxVOFBBZnVGZTRKY0lOcGtCX1lURFp3eEJzQQ?oc=5",
-          "publisher": "일요신문",
-          "relative_date": "어제",
-          "published_at": "2026-12-25 08:59",
-          "iso_date": "2026-12-25T08:59:12+09:00",
-          "image": ""
-        },
-        {
-          "id": "1270b4d8b39e",
-          "title": "창립 66주년 두산건설…철도·도로 기반 대형 토목사업 확대",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CTkxtRnhBX0ZJQ1JPV09PZlhXclZBNld5bElSRFVwcXgxN0ZRWmp0X1JRWERVaFhhRGFFd3JxaFc5TDhBVmRaUU9xTQ?oc=5",
-          "publisher": "아이뉴스24",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:14",
-          "iso_date": "2026-12-24T10:14:55+09:00",
+          "published_at": "2026-12-25 09:10",
+          "iso_date": "2026-12-25T09:10:00+09:00",
           "image": ""
         },
         {
@@ -941,7 +847,7 @@
       "snippet": "이 아파트 입주민 자녀들이 배정받는 학교로, 주변 도로는 어린이보호구역으로 지정돼 있다. 단지... 국토교통부 실거래가 공개시스템에 따르면 북한산푸르지오의 최근 3개월(9~11월) 매매 거래량은 17건으로 직전 3개월(6...",
       "iso_date": "2026-12-26T11:02:00+09:00",
       "published_at": "2026-12-26 11:02",
-      "relative_date": "8시간 전",
+      "relative_date": "9시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -957,7 +863,23 @@
       "snippet": "[에콜로지코리아=이거룩 기자]국가철도공단이 발주한 동서고속화철도(춘천-속초선) 제7공구는 인제 북면 용대리~고성 토성면을 연결하는 구간으로 한화건설 컨소시엄이 시공을 맡고 있으며 2022년에 착공됐습니다. 이 공구는 백두대간 중심부를 통과하는 구간으로 난이도가 높아 안전하게 공사가 진행될 수 있도록 그리퍼 TBM 공법 등",
       "iso_date": "2026-12-26T10:58:30+09:00",
       "published_at": "2026-12-26 10:58",
-      "relative_date": "9시간 전",
+      "relative_date": "10시간 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "b25cf1122b02",
+      "title": "캐나다 | 내가 쓴 이름이 다리로 남는다 새 스카이트레인 교량 서명 행사",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNE9lUGh2OWU5UVg0bkJFV2VPN2xqbllybHZpb0diX2N2X2VOM3JveFliWmZZS3FTa2J4c1ltTVE3YzFWS09WNTRDZ0V3XzllYjROMjNhRjd0YTQ2aFB2Vzd4NHFiT3FZSGJVRnR0ZE5SVVlEU19wcmpJd2VxVFNjQw?oc=5",
+      "publisher": "밴쿠버 중앙일보",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "25일 힐크레스트 빌리지서 진행 완성 후 교량 내부로 영구 봉인16km 구간 신설 현장 콘크리트 구조물에 이름 새길 기회 마련메트로 밴쿠버 시민들이 새 스카이트레인 교량에 자신의 이름을 영구히 남길 수 있는 행사가 열린다.오는 25일 오전 11시부터  - 밴쿠버 중앙일보",
+      "iso_date": "2026-12-26T10:31:15+09:00",
+      "published_at": "2026-12-26 10:31",
+      "relative_date": "10시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -973,7 +895,7 @@
       "snippet": "\"도로·교량·하천 관리부터 예산, 계약, 악성 민원 응대까지 전부 담당. 여름엔 밤새 산사태 감시, 겨울엔... 성수대교 붕괴 당시 공사 감독 공무원의 책임을 엄중히 묻는 한편, 1999년 삼풍백화점 붕괴 관련 대법원...",
       "iso_date": "2026-12-26T10:24:00+09:00",
       "published_at": "2026-12-26 10:24",
-      "relative_date": "9시간 전",
+      "relative_date": "10시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -989,7 +911,7 @@
       "snippet": "북한 전문매체들이 앞서 공개한 상업위성사진 분석에서도 스키 슬로프 조성과 공항 확장, 관광철도 건설 등 삼지연 일대의 개발 동향이 포착됐다. 스키장 자체의 규모뿐 아니라 관광객이 휴양지에 접근하고 숙박할 수 있는...",
       "iso_date": "2026-12-26T10:24:00+09:00",
       "published_at": "2026-12-26 10:24",
-      "relative_date": "9시간 전",
+      "relative_date": "10시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -997,7 +919,7 @@
           "title": "북한 삼지연시 스키휴양지 준공…김주애 가죽코트 활강, 백두산 관광개발 속도",
           "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE52bjZiay1BWUxkUlRXMzRaZjc4NnpSRUVqSmVpNjFTWkdUT0JvTTFlaTc1cEZYNzVFbG1HVHdTVC1IbjlyOVVpZmRPR0RabHNDeEtsZG5lc3p5SUhmYnhGYkFpZVBoeGZpblZJanM5VndoQQ?oc=5",
           "publisher": "톱스타뉴스",
-          "relative_date": "9시간 전",
+          "relative_date": "10시간 전",
           "published_at": "2026-12-26 10:23",
           "iso_date": "2026-12-26T10:23:02+09:00",
           "image": ""
@@ -1017,7 +939,7 @@
       "snippet": "시흥시, 7월 29일~12월 13일 상하수도 합동 TF 운영…700㎞ 관로 집중 점검지반침하 위험요인 53건 선제 정비…하수관로 355m 보수·상수도 누수 20곳 복구대야동·신천동 GPR 위험 4곳 긴급 조치…매화동·배곧동·거북섬동 추가 점검 시흥시가 도...",
       "iso_date": "2026-12-26T09:47:00+09:00",
       "published_at": "2026-12-26 09:47",
-      "relative_date": "10시간 전",
+      "relative_date": "11시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1235,7 +1157,7 @@
       "snippet": "개통식은 23일 오전 11시 나주주차장에서 열렸으며, 강진원 군수와 국토교통부·한국도로공사 관계자, 국회의원, 지방자치단체장, 건설 관계자와 지역주민 등이 참석했다. 행사 뒤 주요 참석자들은 나주주차장에서...",
       "iso_date": "2026-12-26T09:42:00+09:00",
       "published_at": "2026-12-26 09:42",
-      "relative_date": "10시간 전",
+      "relative_date": "11시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1251,7 +1173,7 @@
       "snippet": "경기도, 29일 오전 10시 30분 경기도청 다산홀서 ‘제5차 국가철도망 구축계획 경기도 철도사업 도민설명회’GTX-D·E·F, 경기남부광역철도 등 도내 관련 철도사업 43개 반영 결과·추진계획 설명추미애 지사·국회의원·시군 관계자·전문가·도민 40...",
       "iso_date": "2026-12-26T09:36:00+09:00",
       "published_at": "2026-12-26 09:36",
-      "relative_date": "10시간 전",
+      "relative_date": "11시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1289,7 +1211,7 @@
       "snippet": "서울방향 오후 5~7시 정체 절정…경부선·영동선 가장 혼잡지방방향 오후 5~6시 정체 절정…오후 9~10시쯤 해소 토요일인 26일은 성탄절 연휴를 맞아 전국 고속도로에 차량 512만 대가 몰리겠다. 연휴 기간 중 서울 방향 교통량과 정체가 가장 심할 것으로 예상된다.한국도로공",
       "iso_date": "2026-12-26T09:09:54+09:00",
       "published_at": "2026-12-26 09:09",
-      "relative_date": "10시간 전",
+      "relative_date": "11시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1305,37 +1227,9 @@
       "snippet": "12월 4일 공청회안은 국가 전략산업을 철도로 잇는 일을 핵심 과제로 내걸었다. 반도체·미래차·우주 산업 거점으로 가는 노선이 여럿 신규사업에 들었다. 그런데 나라 안에서 가장 큰 산업 현장인 용인 반도체 클러스터로 곧장 들어가는 두 노선, 경강선 연장과 경기남부동서횡단선(반도체선)은 추가검토 칸에 남았다. 철도가 산업을",
       "iso_date": "2026-12-26T08:17:10+09:00",
       "published_at": "2026-12-26 08:17",
-      "relative_date": "11시간 전",
+      "relative_date": "12시간 전",
       "is_opinion": false,
       "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "065f6c0edfa7",
-      "title": "서울 지하철 9호선 연장, 공정률 45%에 공사비 또 늘었다",
-      "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=277540",
-      "publisher": "아시아에이",
-      "category_id": "general",
-      "category_name": "토목 종합",
-      "badge_color": "blue",
-      "snippet": "2028년 내 개통을 목표로 하는 만큼 마지막 토목공사 계약 종료일을 기준으로 연말까지 남는 기간은 5개월 남짓이다. 토목공사와 병행하는 후속 공정의 진척도를 비롯해 개통 전 시험운행 등 각종 절차에 필요한...",
-      "iso_date": "2026-12-26T08:16:00+09:00",
-      "published_at": "2026-12-26 08:16",
-      "relative_date": "11시간 전",
-      "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "005f21fa1e92",
-          "title": "하남시, 9호선 연장 조기 착공 협력 나서",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TS2EybjgtbHhtZHkybTlab3JvN1c3T201cUJoZXFObU1nSy1od1lHTWRNVDRpWng1bzZGZm5UMEFnUm5SQ0RBbmV2Vm9lRmRHbm9ERmFnbXRhZ1V3UWoydl9SSzRRTnJudEZaUVRvLXBPZw?oc=5",
-          "publisher": "디스커버리뉴스(DISCOVERYNEWS)",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 14:25",
-          "iso_date": "2026-12-24T14:25:51+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-26T08:16:00+09:00",
       "image": ""
     },
     {
@@ -1349,7 +1243,7 @@
       "snippet": "그렇다면 한겨울 서울 지하철 전동차의 난방 설정온도는 몇 도일까. 공사가 공개한 ‘전동차 난방기 가동 기준 및 실내 설정온도’에 따르면 매년 11월부터 이듬해 3월까지 5개월간 전동차 객실의 난방...",
       "iso_date": "2026-12-26T08:02:00+09:00",
       "published_at": "2026-12-26 08:02",
-      "relative_date": "11시간 전",
+      "relative_date": "12시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1357,7 +1251,7 @@
           "title": "“더워요” “추워요”…지하철 냉난방 민원, 한여름·한겨울보다 5월에 더 많았다",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5XZmt2clA1bHdfRUhhcHIwc1E4bjVqdWxfVjhHZUZkS0l5d3ZpelRtQlhoRVVQR2F0MF95VDJaQThWMlVRZXNKV2hhdWhFV0xj?oc=5",
           "publisher": "문화일보",
-          "relative_date": "11시간 전",
+          "relative_date": "12시간 전",
           "published_at": "2026-12-26 08:01",
           "iso_date": "2026-12-26T08:01:55+09:00",
           "image": ""
@@ -1377,7 +1271,7 @@
       "snippet": "시는 이와 함께 대장홍대선을 청라로 연장하는 사업을 추진하고 있는데 이 노선의 경우 제5차국가철도망구축계획에 추가 검토사업으로 반영됐다. 대장홍대선 계양역 연장 추진···도시철도망구축계획 변경 필요...",
       "iso_date": "2026-12-26T08:00:00+09:00",
       "published_at": "2026-12-26 08:00",
-      "relative_date": "12시간 전",
+      "relative_date": "13시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1393,7 +1287,7 @@
       "snippet": "이중 Contract 2는 항만하역설비 턴키 공사였고, Contract 7은 항만 공사에 사용되는 탐사선, 준설선, 바지 등 소형 선박 건조 프로젝트였다. 이 나바쉐바 건은 공사 자체가 대규모였을 뿐만 아니라 현대종합상사가 최초로...",
       "iso_date": "2026-12-26T07:02:00+09:00",
       "published_at": "2026-12-26 07:02",
-      "relative_date": "12시간 전",
+      "relative_date": "13시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1401,7 +1295,7 @@
           "title": "[현대코퍼레이션50년-25]엘리베이터·컨테이너·철도차량…품목·시장 다변화",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yTkcwOUNob0RnVmt3OC1KZlNJalk5RXludDNTT1hFTzY1UnVKWHlpb3FyOGRHdFV1MU1ndk5yYjQycFoxU3Z5RjRneDVHdU1jeUVxWVZyQVQ4SldleGZZdmV5VjF3cVZFYWFMRjhIN1NjWDMwbjF0VnV2cUQ?oc=5",
           "publisher": "빅데이터뉴스",
-          "relative_date": "13시간 전",
+          "relative_date": "14시간 전",
           "published_at": "2026-12-26 07:00",
           "iso_date": "2026-12-26T07:00:00+09:00",
           "image": ""
@@ -1421,7 +1315,7 @@
       "snippet": "국토교통부가 지난 23일 확정·고시한 '제1차 철도지하화통합개발 종합계획'에는 경부선 서울역~금천구청역 구간이 신규 사업으로 포함됐다. \"마을버스 기사 구하기 어려워\"…언덕길 노선에도 자율주행버스 구상 최...",
       "iso_date": "2026-12-26T07:00:00+09:00",
       "published_at": "2026-12-26 07:00",
-      "relative_date": "13시간 전",
+      "relative_date": "14시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1437,7 +1331,7 @@
       "snippet": "염태영의원, 열차내 폭행·협박 등 사고방지「철도안전법」 일부개정법률안 대표발의더불어민주당 염태영 의원(경기 수원시무, 국토교통위원회)은 열차 내 폭행 등의 사고",
       "iso_date": "2026-12-26T02:00:00+09:00",
       "published_at": "2026-12-26 02:00",
-      "relative_date": "18시간 전",
+      "relative_date": "19시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1445,7 +1339,7 @@
           "title": "염태영 의원, 열차 내 폭행·협박 방지 위한 철도안전법 개정안 대표발...",
           "link": "https://www.seoulfn.com/news/articleView.html?idxno=646874",
           "publisher": "서울파이낸스",
-          "relative_date": "22시간 전",
+          "relative_date": "23시간 전",
           "published_at": "2026-12-25 22:00",
           "iso_date": "2026-12-25T22:00:00+09:00",
           "image": ""
@@ -1465,7 +1359,201 @@
       "snippet": "환경성의 나가오카 지반환경 자료는 겨울철 지하수 이용으로 수위 저하와 지층 수축이 커질 수 있다고 기록하고 있으며, 지하수 양수와 지반 침하를 막기 위한 관측·관리도 이뤄지고 있다. 나가오카시는 지하수 보전을...",
       "iso_date": "2026-12-26T01:00:00+09:00",
       "published_at": "2026-12-26 01:00",
-      "relative_date": "19시간 전",
+      "relative_date": "20시간 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "7b1e12e6484b",
+      "title": "국토부, 대전조차장·대전역 철도 지하화 통합개발 고시",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xNV9BZ0kyQThoY3JteWc0WHZqUmZiaVZpQ1lhV2Rha2trOHhRbUpxaDkwYnhNZVJRUFVhNEpWak82SzlLUWxxWGVGZWNvelhZVzRPNnVtUE5vb3hybFA0b0RLWEVaVnVzV2fSAW5BVV95cUxQdkpzdkZlRlZmRmpXTjNld1pKaTVPVUk3YVpsLTEyemdJdUx0OFVRT2hiTGN0aUEtajdMOUdVc3RYcWxiZzBaQWhaeEMtZVd3b0E2elB4dzNfcWhFYmhPZ3QyZS1rNExEVmVaR0VWUQ?oc=5",
+      "publisher": "충청신문",
+      "category_id": "smart_policy",
+      "category_name": "스마트건설·정책",
+      "badge_color": "indigo",
+      "snippet": "[충청신문=대전] 최일 기자 = 대전역을 비롯한 전국 12개 구간에서 도심 지상 철도를 지하로 옮기고 상부 및 주변 부지를 업무·상업·주거·공공시설로 개발하는 철도 지하화 사업이 추진된다.\r\n\r\n국토교통부는 지난 23일 제1차 철도 지하화 통합개발 종합계획을 고시했다.\r\n\r\n이번 계획은 2024년 제정된 ‘철도 지하화 및",
+      "iso_date": "2026-12-26T00:36:05+09:00",
+      "published_at": "2026-12-26 00:36",
+      "relative_date": "20시간 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "2b2886d5e3e5",
+          "title": "안양 경부선 철도 지하화, 국가 종합계획 신규 사업(조건부) 반영 최종 고시",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wV29FTlpiaV9WdWVRTWVLcDBWOGNOVGFIWjJzTXlnbENObmpHUm56eWlWWTFPSWVDRTFwZFFSbTN6cEFQQjRTbzlobFNLSjFSSnJ4Z3VrQVU3YUprQ05CWmk5akrSAWdBVV95cUxPVXd0cnBJN0w1ZksxUDlpbDJpZzlRZWc0OVNXVERTS2h0ZEQwSktYMDhuQ1RzeGJvWFF2ZEpuNlpjWXl0SDgwTEN4UzQ0SG5yWm1fU2c2TEpvU1hVTkZQS0l6djNQZXNR?oc=5",
+          "publisher": "국민기자뉴스",
+          "relative_date": "어제",
+          "published_at": "2026-12-25 14:00",
+          "iso_date": "2026-12-25T14:00:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "25b460d36983",
+          "title": "안양시, 경부선 철도 지하화 및 상부 개발 사업 ‘제1차 철도 지하화 종합계획’ 최종 반영",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02TmFybzUzWG9qM0NaVVBtNThLcmVFWXVFaHZTYnViUi1QTXhCcUxvUmVJV3d0MkVoNUhyOHZOdm9id0FUM1NfT05PMUtuMGFRZW1ucVFZekdUS0VEWmExaW5kLWxubGlyMmJXdGowUQ?oc=5",
+          "publisher": "기호일보",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 16:15",
+          "iso_date": "2026-12-24T16:15:32+09:00",
+          "image": ""
+        },
+        {
+          "id": "36c4fd1e58b7",
+          "title": "파주시, 경의중앙선 철도 지하화 국가 법정계획 반영",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5YYTkyRXRSbmFSQWRVVHRUWmFIcTRLcGt1Z28wVGFFU01UU09xZ3RBLVdxTlRONl9hTThTNU1rZjI0RlllcU9VWDBCbUNjTnpWbXV5WThNeTV1NUdrZ2RhSFFCMDl0MDVUd1pPOXlR?oc=5",
+          "publisher": "전국매일신문",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 14:15",
+          "iso_date": "2026-12-24T14:15:28+09:00",
+          "image": ""
+        },
+        {
+          "id": "6806e63b7e31",
+          "title": "안양시, 16년 숙원 경부선 철도 지하화 국가계획 반영",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kRkhnQ1lWbUpNZVhXcUtDdS1FcEszYTZuUmNiZjZJbTRkazNWcXE3bHp4akQxTVgwTW9RczlTYy11TDRDNmkxQloxWE5nOENqbEMwUVViSGZfc0tiRTNkVw?oc=5",
+          "publisher": "메트로신문",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 12:10",
+          "iso_date": "2026-12-24T12:10:41+09:00",
+          "image": ""
+        },
+        {
+          "id": "ab9928687661",
+          "title": "운정~야당 지상철도 땅속으로…파주, 국가 철도지하화 계획 합류",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGS0dMYWtrS3NyanVyN0RVempKc09VTWZSUExoaWptclplVVJ6RkY5QVpJZkFBZnRoM2Vadjlsei1tOHIyQ1dyOTRpXzhkVFNHUThmYkF0VFpNa2x3bnVGMXBNNVk1SXJXSlHSAW9BVV95cUxOM2RvME1fby02Z18yOU1qeklqUlhPaE9uZlM0bHlIT3Rxa2hyYmlJMG5zY3R6US1UOTlaU1lnZTBvNGR3U1lLWHBlU2Q3QkJ6RkkyaG9OVXJZMEQ1Y0tPbnZSNXBCZFd0d2xtX3FUcFE?oc=5",
+          "publisher": "머니투데이",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 11:19",
+          "iso_date": "2026-12-24T11:19:20+09:00",
+          "image": ""
+        },
+        {
+          "id": "9b73d5297cd4",
+          "title": "파주시, 경의중앙선 철도 지하화 국가계획 반영",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB2bkl2czVTYkc5LVNvLWZ0aXVNdm1kdzJOOXhYRkREdUtxbjIta2lqaS1hNEpsdlN6c1VybzNsaWRtcDB0ZEtzTmRsc3VqMjFCUm15ZlZ6MjlkbGxsQ1hkdXc1Ry1ReURZ?oc=5",
+          "publisher": "경인매일",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:48",
+          "iso_date": "2026-12-24T10:48:36+09:00",
+          "image": ""
+        },
+        {
+          "id": "e555ece5b6cf",
+          "title": "파주 경의중앙선 지하화, 정부 철도지하화 종합계획에 신규 반영",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5FMjVzS3NhejVyR3dYcHJTVWVEOE8tTXVVOHhna0NseXl1akFFTGRMUzBDbC1xM01VdnpUNnlTYWlJMWdUM1psY1hFa1hHOG9hbmxWZER3QzRnNVhManB6RGNlNUVZZmNNRm94MDQ2NTZtUQ?oc=5",
+          "publisher": "웹이코노미",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:33",
+          "iso_date": "2026-12-24T10:33:40+09:00",
+          "image": ""
+        },
+        {
+          "id": "512113b2e403",
+          "title": "안양시, 경부선 철도 지하화 ‘제1차 철도 지하화 통합개발 종합계획’ 신규 사업 반영",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rQm9WVzl0eWwwQjRjbnB5WVNyM1BzWTdjTDlKZXB1WE1OLS0xOE0wcExnR2dBTlRXWGRvOEhkSlc2TlV0Z0loNFhuZmNvQVY1?oc=5",
+          "publisher": "뉴스미터",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:27",
+          "iso_date": "2026-12-24T10:27:57+09:00",
+          "image": ""
+        },
+        {
+          "id": "7cbe5dd000cf",
+          "title": "파주시 경의중앙선 철도 지하화 사업, 정부 종합계획 반영",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4d3VmbjFsOGhGa3pyWUpEVEJOeDdsckhLQ3Z1VXJpR3gwNElhTlpQcENYWWJNbVE5akJ3NGtZbGF1dXVVSTgxTlFKb01lMWFiN0ViTVhjb3YyZGg4TGJSOE4ycktic2M?oc=5",
+          "publisher": "파주에서신문",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:14",
+          "iso_date": "2026-12-24T10:14:18+09:00",
+          "image": ""
+        },
+        {
+          "id": "976967ecc34f",
+          "title": "안양 경부선 철도 지하화, 국토부 종합계획 신규 사업 조건부 최종 고시",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE10NGZETmJyNlIwRlk5M2JhdV82T0Z2MTNocDhrSTJnQXN6aG1RbzJ6MkVIT1RVZmxpNU5XSmVlbUlKT1E5RUZxMlh5aXlCd0VLS1RhRVMwTUhMRDg?oc=5",
+          "publisher": "경기일보",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:44",
+          "iso_date": "2026-12-24T09:44:59+09:00",
+          "image": ""
+        },
+        {
+          "id": "1ebe40d1aaab",
+          "title": "안양시 경부선 철도 지하화 사업, 국토부 종합계획 최종 반영",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1vS0k1R2c2VmxYSTllWEt3ZGxqalFPbXY5X3I0ZGszZmhFeklENk1LZGF1UW1kRlJIZmJjWDdCal94Tmc1X2t0ZDF0cm43T1A3ck5USUFKZFVveUROYWxUeDRWbW5TYVY1bTVn?oc=5",
+          "publisher": "프레시안",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:42",
+          "iso_date": "2026-12-24T09:42:28+09:00",
+          "image": ""
+        },
+        {
+          "id": "21be1338fbd2",
+          "title": "파주 경의중앙선 지하화, 정부 철도지하화 종합계획 확정 반영",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9lTDhkQVE4cjIxbHhiYW1uVmwtTmp1QVI3UTdhOXc1SElSaGxhTUI1MWhhTHlOQmlNMV9xNTVObkZveHo1SFRDdTAza20zR1lF?oc=5",
+          "publisher": "문화일보",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:12",
+          "iso_date": "2026-12-24T09:12:19+09:00",
+          "image": ""
+        },
+        {
+          "id": "6634da404c29",
+          "title": "안양 경부선 철도 지하화, 국가계획 신규 사업 반영",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA1TmhzZTJhaFI2eDhHNi1NR09mQW1tbUlLczM5UkdEM3g4UGgwN0NHQUZlZkZwek1rLW1nQWgtVXY0MHdv?oc=5",
+          "publisher": "광역행정신문",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:02",
+          "iso_date": "2026-12-24T09:02:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "bb23acd8d12c",
+          "title": "안양시 16년 숙원 경부선 철도 지하화, 국가 종합계획 조건부 반영",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GcTlBLTVGd1hKUndGSUJjN1BhbTl5TFIzY29aak50d3c3M1lOVDFpMHk2SUoyOXI0bElyeHlGQldfd2doUnRoT3lWRDc1X1hoSVkwQ2RoQUxwQQ?oc=5",
+          "publisher": "데일리엔뉴스",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 08:51",
+          "iso_date": "2026-12-24T08:51:19+09:00",
+          "image": ""
+        },
+        {
+          "id": "c2d9888da792",
+          "title": "안양시 경부선 석수역~명학역 7.5km 철도 지하화 국가계획 반영…최대호 시장, “만안·동안이 균형 발전하는 안양의 새로운 100년을 열겠다”",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8yX05aYmo5Qmx3a1dYa29PbWYySHhHUDZUZGN5VWttdG8zZ1pyT0dfZzZJLUFOZFBzalJaOU4tYXl6ZUpUSEs0dWJQVXExSUdCdkxjQXZETkdBMmtMYUM4UW5Rc0tWVlJWZm5wY2RBdw?oc=5",
+          "publisher": "월드장애인사랑뉴스",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 08:17",
+          "iso_date": "2026-12-24T08:17:11+09:00",
+          "image": ""
+        },
+        {
+          "id": "5b4267b1da30",
+          "title": "최대호 안양시장, 경부선 철도 지하화 16년 숙원 결실…“안양의 새로운 100년 열겠다”",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1jd3FXY1drZzZkalVQQXNkWHpMY2FpbjBpNnVvaVZaaFNoTmZkazZoRHVzSHNGZ3Nmb09jaXhSQjZyOEczaUc4SFJ3dnhja1hkVkdLVFRYb3ZDTTBRMzJ1NS1zSmZLT3d5djdZWFhtUDhmREtvVGRleFM5NnU?oc=5",
+          "publisher": "비욘드포스트",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 07:54",
+          "iso_date": "2026-12-24T07:54:32+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-26T00:36:05+09:00",
+      "image": ""
+    },
+    {
+      "id": "e7814b70e8cd",
+      "title": "강화군, 주문-아차 연도교 공사 발주… 서도 섬 잇는 다리 첫발",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEZmRFb1FaYWFRbXIxS3NySFp3X05rUVJJSzNOX1JUY3BZMkNJU1FkaXBWc21iaWhFcDNEVUJwU2N0bzVIY0VoeXhGWk1pU1FFUnlkeTgxbjI1OVZDY3lwQVBNZnBJRHPSAWpBVV95cUxNMFJhbDBMbU9FSlFLWmtEMGFKb1o5UXpMQk1wV0tfeE9NejdRRWZoQTRsMnkyS0ktb3BQTU1IYU5NX2h2bGtJdC1lcEpkOEpKenN4dWZIWlVrd1dMaGdwX0F6OW0ycDVUSWpR?oc=5",
+      "publisher": "새한일보",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "강화군은 서도면 주문도와 아차도를 잇는 연도교 공사의 행정절차를 모두 마치고 지난 15일 발주했으며, 내년 3월 중 본격적으로 공사에 착수할 예정이라고 밝혔다.이번 공사는 주문도·아차도·볼음도 3개 섬을 잇는 연도교 건설사업의 1단계 사업이다. 군은 그동안 국가유산 현상변경과 해역이용협의, 군부대 협의, 재해영향평가, 환",
+      "iso_date": "2026-12-26T00:12:22+09:00",
+      "published_at": "2026-12-26 00:12",
+      "relative_date": "20시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1481,7 +1569,7 @@
       "snippet": "[일간투데이 안종삼 기자]인천교통공사(사장 최정규)는 연말을 맞아 인천지하철을 이용하는 시민들에게 감사의 마음을 전하기 위한 ‘연말 맞이 사랑 나눔 행사’를 실시했다고 27일 밝혔다.역무사업소에서 마련한 이번 행사는 한 해 동안 인천지하철을 이용해 준 시민들의 성원에",
       "iso_date": "2026-12-25T23:22:17+09:00",
       "published_at": "2026-12-25 23:22",
-      "relative_date": "20시간 전",
+      "relative_date": "21시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1492,16 +1580,6 @@
           "relative_date": "어제",
           "published_at": "2026-12-25 06:03",
           "iso_date": "2026-12-25T06:03:44+09:00",
-          "image": ""
-        },
-        {
-          "id": "d683e96f215c",
-          "title": "핫팩 2000개·트리 11곳으로 채운 온기…인천교통공사, 연말 상생 행보",
-          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQMllBVDNZMFF4SWxCc1NSdFJXWjIza0NIcHVZSElpQ2IzNHhwZTVaX2g2eWFRak16VGlKZVc4UTFwdy1VR2tzdg?oc=5",
-          "publisher": "미디어이슈",
-          "relative_date": "어제",
-          "published_at": "2026-12-24 22:25",
-          "iso_date": "2026-12-24T22:25:00+09:00",
           "image": ""
         },
         {
@@ -1522,16 +1600,6 @@
           "relative_date": "2일 전",
           "published_at": "2026-12-24 17:09",
           "iso_date": "2026-12-24T17:09:09+09:00",
-          "image": ""
-        },
-        {
-          "id": "c09820e995c2",
-          "title": "인천교통공사, 지하철 이용객에 핫팩 2000개 배부…장애인 단체에 300만 원 기부",
-          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMXB6MVBsUTBzenhpOXE5WDczc1lTTnlCY205M0xlTnl5VG9vQ2pEY1ljSWdna2Z4TmxEYk1NRlFQWkQyRXVRY2swYWtVc0w3amlPa3pKWnFzNnc2Z3RZ?oc=5",
-          "publisher": "자치의정브리핑",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 14:59",
-          "iso_date": "2026-12-24T14:59:48+09:00",
           "image": ""
         },
         {
@@ -1565,16 +1633,6 @@
           "image": ""
         },
         {
-          "id": "81b42fdd852c",
-          "title": "인천 지하철 이용객에 핫팩 2000개 나눔…장애인단체에 300만원 기부",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81TzlkY2cxLS1JdmluYlA0TTI0b3NGQTJyejlvYnBGS2lVejR2VkpzVXlVYUNEcnpTZjA2SXhlTTNqSXBQajE2Z2NPUWZ4WDVSeFhZWXRlOGJlRTUzNW1wQ21uZi1Gc0Vz?oc=5",
-          "publisher": "한국NGO신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 11:37",
-          "iso_date": "2026-12-24T11:37:24+09:00",
-          "image": ""
-        },
-        {
           "id": "08ecacdfe116",
           "title": "인천교통공사, ‘연말 맞이 사랑 나눔 행사’로 핫팩 2,000개 무료 나눔",
           "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ucldTcEx5c3gyVm95ODdmYXVkTDM0dXNZajZzLU9CekQ1THJhN3kyUzB0RUxFUTZxeF9sb3pQX05IamNOdVpCQkpZdldOQU1V?oc=5",
@@ -1599,7 +1657,7 @@
       "snippet": "강원특별자치도가 대한민국 1호 관광도로 별구름길에 이어 영월 단종길과 고성 힐링뷰 평화의 길 2개 노선을 추가하며 전국에서 가장 많은 관광도로를 보유하게 됐다. 강원특별자치도는 지난 16일 국토교통부 도로정책심의위원회 심의에서 최종 선정된 전국 5개 노선 가운데 ...",
       "iso_date": "2026-12-25T22:38:27+09:00",
       "published_at": "2026-12-25 22:38",
-      "relative_date": "21시간 전",
+      "relative_date": "22시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1697,7 +1755,7 @@
       "snippet": "",
       "iso_date": "2026-12-25T22:00:00+09:00",
       "published_at": "2026-12-25 22:00",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1713,7 +1771,7 @@
       "snippet": "이후 2025년 8월 차량 구매 주체가 한국철도공사로 변경됐으며, 올해 8월 기준 연장사업의 총사업비는... 또 2016년 국가철도망 구축계획에 반영된 지하철 3호선 파주 연장사업이 아직 착공하지 못한 사례를 들어 국가계획...",
       "iso_date": "2026-12-25T21:14:00+09:00",
       "published_at": "2026-12-25 21:14",
-      "relative_date": "22시간 전",
+      "relative_date": "23시간 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -1741,9 +1799,9 @@
       "image": ""
     },
     {
-      "id": "8eb5869036e8",
+      "id": "b5a349ded734",
       "title": "이희상 한국도로공사 대구경북본부장 취임",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCMGNicnIwZlFCTUFsRXRQOVdQOW9hZDhnUEFHRW5GaFhNTjc4NG5naVQ1UUMxd3JTQlZFR3FITFdNdzdxbHlPVTR6UFAyV212dGJFNzQ0bkNHYmhmd3NSbXhlSVVUZGV1SjFyS2FDRHFqT0df?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EaHlTSDl6LWFOOHpTNGVDbTJFQ1VGRWVyZkJvdFhWTHdIMlB0NVdyQVNJVXVUbWZLTi1iTnQ1YXV0S0R5N1pkamZYaVVNN240bFY2VDFLTDFtY0M3NHU3NW5n?oc=5",
       "publisher": "아시아뉴스통신",
       "category_id": "road_rail",
       "category_name": "도로·교량·철도",
@@ -1751,7 +1809,7 @@
       "snippet": "이희상 한국도로공사 대구경북본부장./아시아뉴스통신 DB\t\t\t[아시아뉴스통신=윤석원 기자] 한국도로공사 대구경북본부 제44대 본부장에 이희상 신임 본부장이 21일 취임했다.이 본부장은 이날 취임사에서 기본에 충실한 업무 수행을 강조하며, 안전을 비롯한 고속도로 관리 전반에서 본연의 역할과 책임..",
       "iso_date": "2026-12-25T20:34:46+09:00",
       "published_at": "2026-12-25 20:34",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1767,7 +1825,7 @@
       "snippet": "(서울=연합뉴스) 오세훈 서울시장이 25일 서울 광화문 대심도 빗물배수터널 공사 현장을 둘러보며 공사 진행 상황과 한파 대비 안전관리 실태를 점...",
       "iso_date": "2026-12-25T20:33:27+09:00",
       "published_at": "2026-12-25 20:33",
-      "relative_date": "23시간 전",
+      "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
       "image": ""
@@ -1792,7 +1850,7 @@
       "id": "5c79620b6f01",
       "title": "국토부, '철도안전 강화 종합대책' 발표…선로작업 통합시스템·운전실 CCTV 의무화",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xcmpEOV9lZjQ2dDh5dHptWDlXSmZzb0YyLThBZXhfQllXTVVTeGdVZDMyS2x6TXg3aTlmal83Z1hsVjhaZ2Vxd0xCZm5PN09ZUzEzRFd3WmpzNThBQVUxUmZOUk9KVEJpX3hLd2RRMmJ2QQ?oc=5",
-      "publisher": "newscenterkorea.com",
+      "publisher": "뉴스센터",
       "category_id": "smart_policy",
       "category_name": "스마트건설·정책",
       "badge_color": "indigo",
@@ -1949,22 +2007,6 @@
       "image": ""
     },
     {
-      "id": "00e7862eb6ba",
-      "title": "이현재 하남시장, 7차례 협의 끝에 감일지구 물길 열어…두 하천에 하루...",
-      "link": "http://www.fieldnews.kr/news/articleView.html?idxno=34223",
-      "publisher": "필드뉴스",
-      "category_id": "road_rail",
-      "category_name": "도로·교량·철도",
-      "badge_color": "emerald",
-      "snippet": "하남시는 지하철 공사 과정에서 발생하는 지하수와 하수를 정화한 재이용수 등을 활용하는 방안을 검토해 장기적인 유지용수 확보 대책을 마련할 계획이다. 물 공급과 함께 주민들이 하천을 편리하게 이용할 수 있도록...",
-      "iso_date": "2026-12-25T16:00:00+09:00",
-      "published_at": "2026-12-25 16:00",
-      "relative_date": "어제",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
       "id": "7c1088166ffb",
       "title": "이현재 하남시장, 7차례 협의 끝에 감일지구 물길 열어…두 하천에 하루 1만t 공급 성사",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1aVnVPb1kzVVpSY0dzcTMweE5jRTJia3c2RDZOcDhzZ2VHNmw0VFJaSWFNU1MyY0xBbjMta21lYkNGcmluSGJnVVpWZElGS0dZVG1Ga3d4czhYQkpFQlRab0ZQbE56SnZp0gFsQVVfeXFMT1J1c0VRSUdhcnRjdlZSRklZQTFqamtwYVlncUN2eWUybFBiTFVMa0Eydzd1QmhyN0s3SmFDX3pGUVRzcDhHX3Z0bE1EWjMwXzRTZ3N1N1hBMkt4NTJHdy1LY19WVmVrLUtzel9u?oc=5",
@@ -1977,19 +2019,7 @@
       "published_at": "2026-12-25 15:59",
       "relative_date": "어제",
       "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "6d79caa07516",
-          "title": "하남 감일지구 능안천·벌말천에 하루 1만t 물 공급…하천환경 개선",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB5cjEteUppZmxhdE81cWNTV2RubW1qOVlPOThVNzVFV2FHRHJUdDN0RklvLXJ2d1p5eGhZVGNLU3dHLVlHWURlbnlvazlDWWJLNmE3VWRmckdZaTI1QnMwYnJwMFN5czlGZENF?oc=5",
-          "publisher": "프레시안",
-          "relative_date": "어제",
-          "published_at": "2026-12-25 09:27",
-          "iso_date": "2026-12-25T09:27:07+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-25T15:59:07+09:00",
+      "related_articles": [],
       "image": ""
     },
     {
@@ -2150,6 +2180,22 @@
         }
       ],
       "latest_iso_date": "2026-12-25T14:11:00+09:00",
+      "image": ""
+    },
+    {
+      "id": "682f6835e1cd",
+      "title": "호치민시, 에너지, 수자원 및 식품 안보 보장 방안 논의",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSEZGQVVzOFVLd3VzaWU4YjNGSElHSmVFSXBZdVBSbGNibmtob2MtdW5ZVDB2dlVlM1RtU0UwNzBpd0YtZHdSbWJZUGk0OWd3Q3h0aVF5TzNJbFRvUUJiX0p1Z3U5TWU2ZUIxclE0U296V1NjNGljZlVqRE1UR3U3LXdSSWtvMzNQY1paQTBqTGY2OHdMM3NoZ20tRVZ0cWJDSXNaT0VGUFBzN2s3dFVHcFFiaw?oc=5",
+      "publisher": "Laodong.vn",
+      "category_id": "water_port",
+      "category_name": "수자원·하천·항만",
+      "badge_color": "cyan",
+      "snippet": "",
+      "iso_date": "2026-12-25T14:08:44+09:00",
+      "published_at": "2026-12-25 14:08",
+      "relative_date": "어제",
+      "is_opinion": false,
+      "related_articles": [],
       "image": ""
     },
     {
@@ -2369,31 +2415,19 @@
       "image": ""
     },
     {
-      "id": "f5320a2f2c05",
+      "id": "7227dcc82284",
       "title": "부산항만공사, 신항 태양광 발전 복지기금 5,150만 원 초록우산 전달",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XY1JwUVZVaHYxM3lrWGVfZVJBcGJmRUZxTkN1ejg2VnBfZjR2QW4tclFRTnQ0bEZhTHg4a0Zfek81czNvTVBBWkJzLTY3d3V3c2oxbTUzOHdPNXN5UFE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95OUFEbW41aWROQm9oMHRINC0yZVF4bGtZVktSM1BJVzdoLU16ejBSS0RZcmtmVTg3cENxLTlhRG5abEdUeUtsbDRsaEtCRVBzb3FSUHJVUlBfcENSVUo2bGxkWjhYdllKaFE?oc=5",
       "publisher": "부산경제",
       "category_id": "water_port",
       "category_name": "수자원·하천·항만",
       "badge_color": "cyan",
-      "snippet": "부산항만공사(사장 송상근)는 지난 24일 초록우산 부산지역본부에서 ‘2026년 부산항 신항 항만배후단지 태양광 발전사업 복지기금’ 전달식을 개최했다.부산항만공사(BPA)가 부산항 신항 배후단지 내 태양광 발전사업자들과 함께 모은 복지기금 5,150만 원을 초록우산에 기탁했다. 친환경 에너지를 통해 창출한 수익을 지역사회에",
+      "snippet": "",
       "iso_date": "2026-12-25T12:28:35+09:00",
       "published_at": "2026-12-25 12:28",
       "relative_date": "어제",
       "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "3a564633896c",
-          "title": "“햇빛 모아 이웃의 온기로” 부산항만공사, 태양광 발전기금 전달식 개최",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Wdi0xVEhvdXp0dG5aMFprMTVReEtvN0ZjU0YybVR4T0s3enNzYXMzUGRmblhDc2J2UWVURmRDb0ZxY2Z3NkFiZXpPVDJLT3U5OV9wS2dGQ2xSU0lwd1otcVc4T1AwaFd4RmFHeDhweWFJU1N3?oc=5",
-          "publisher": "부산일보",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 16:42",
-          "iso_date": "2026-12-24T16:42:26+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-25T12:28:35+09:00",
+      "related_articles": [],
       "image": ""
     },
     {
@@ -2553,6 +2587,16 @@
           "image": ""
         },
         {
+          "id": "e47fe97c30b8",
+          "title": "서산시, 하천·계곡 불법 점용시설 정비 ‘우수기관’…행안부 장관 표창·특별교부세 1억 원",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HWWR5anJHQzBZVDN6YVhkTUV0Q0ZZcnJJcG1kU3pPWVZpOWp3SERSNE95eC1IUEFTUUxwcmpUMVJTdkV1RXhEVFp2LVhRTmwtdHkzMEhOUXFxOXRxcF9hc2RhUmxPTllDTnlOcXphNjEzcE9f?oc=5",
+          "publisher": "아시아뉴스통신",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:24",
+          "iso_date": "2026-12-24T10:24:08+09:00",
+          "image": ""
+        },
+        {
           "id": "254ada44aabc",
           "title": "서산시, '하천·계곡 불법시설 조사·정비 평가'서 우수기관 선정",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4za0t5Q2pCeXJCU0JOSnM0cGFJN3JJRy03WlR2clA2LWczSW9qWHdHRGZ5ak1NU1FqbUE2c3N3NlVOclVTOGd3UFlONWlXcWhiQi1ZektCUG9yN3QyRmdyQk9xSFg?oc=5",
@@ -2602,164 +2646,6 @@
         }
       ],
       "latest_iso_date": "2026-12-25T11:48:48+09:00",
-      "image": ""
-    },
-    {
-      "id": "1f22f808cb9b",
-      "title": "28.4% 늘어난 3분기 공사 계약, 51위 이하 건설사는 1조 원 감소",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBUWmlyUW96ZmhkbEpOd3hnSm8zb3hLMzNCSWpmV1pHYnRSRHlSOFZKQWdkTnI1OVB4Z3lGdEZ6ZGlUTVVVS3hVOGVwNFNzMU12SkY0R05zTUNSc3c0VDFabExOZUN0dERwQmVV0gFvQVVfeXFMT0ktcUFBRjZHVGs2RzY3YWxrbFo1OFIxQzN3RzM2OTZWb2VUdlpZS2JjT1pLMDJHTkdyRG82YVBDUE9iclJNRFZMZVdWeUxNdVNpbW1ENTZnWnBuZ21WcG5UT0ZZQjNJMVRMMlJueFc4?oc=5",
-      "publisher": "사례뉴스",
-      "category_id": "general",
-      "category_name": "토목 종합",
-      "badge_color": "blue",
-      "snippet": "[사례뉴스=황규찬 기자] 2026년 3분기 건설공사 계약액이 1년 전보다 28.4% 늘었다. 늘어난 금액은 계약 순위 상위 50위 구간에 몰렸고, 51위 이하 건설사의 계약액 합계는 약 1조 원 줄었다.국토교통부는 12월 24일 이런 내용의 3분기 건설공사 계약액 통계를 공개했다. 전체 계약액은 77조 1천억 원이다. 민",
-      "iso_date": "2026-12-25T11:38:23+09:00",
-      "published_at": "2026-12-25 11:38",
-      "relative_date": "어제",
-      "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "a7e64e7460ab",
-          "title": "3분기 건설 계약액 77조1000억원",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04TmQ0NGN3ZlVLS1MzVDEyeFFqRkhGU1lVVXJqWEdfRkFISTdhVmkzVndYaTN6NjJUTjZqclFONEdmRWNWTVJyTkM5S3UyXzNtYmpoYXA4cUtJaUFqME9OUnktZ2tEWFFyd1E?oc=5",
-          "publisher": "토목신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 17:13",
-          "iso_date": "2026-12-24T17:13:20+09:00",
-          "image": ""
-        },
-        {
-          "id": "2373122bd64f",
-          "title": "올해 3분기 건설공사 계약액 77.1조 원…전년 동기 대비 28.4% ↑",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUc2xBV3BsVmwyRk5LcTdCQjBENFNGOFNGbzZsWEZVTWYtMnA2ZkZNdDZlRmdNQWVsUkNTT1JuSkF6dGV5?oc=5",
-          "publisher": "국토매일",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 13:11",
-          "iso_date": "2026-12-24T13:11:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "83155ccfe817",
-          "title": "건설공사 계약액 28% 늘었는데…상위 50대 기업만 웃었다",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPd0RpS0JVQWdTT2NMSHpxTkFZSXhma28xczFkd0xfUGRUWXZyckNPamhLTW01NDUzVmNCNEpsUF9hQlgxODhoSUJWUVVPUHh4NV9fcTNVeWlGaGVvT1lJb2VXaFNaSi13dl84QWhyOWt6NHhJVWxTcVZBQ2Z3N2IzSkpjdlhySjRNNDB5SU41RFdETzZ2S3QwaHM5UmxoRjR3MXZCUkJsSHJfdW9SN2Rub3Zjem56c0VQOVJZdElma0Y2aEZYNjBLQWF6SGdiUFRMN2RGcGx2YldUOUhTY3I2aVpyVjdFVlhHRlRVYmFqZzh5b3BOVVNJTHhaU3c0eEhYWHZj?oc=5",
-          "publisher": "데일리안",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 11:20",
-          "iso_date": "2026-12-24T11:20:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "8b6027f33939",
-          "title": "3분기 건설공사 계약액 77.1조 원…전년 동기 대비 28.4% 증가",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBvdk9Ob0RNTlc5MklCemhiNFh4SVdPVDlSTWhqRTQxdTExNHF0U29CVTFQalNoWGZkWHFVUUFMMVgySjg?oc=5",
-          "publisher": "IBS뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 11:13",
-          "iso_date": "2026-12-24T11:13:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "62b249726390",
-          "title": "3분기 건설공사 계약액 77.1조원…전년比 28.4% 증가",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80YWNFRU9vZzVWV3g2U3BmLUJrU3pXZjBSRkxJRHBnWjhNdS1EaUxnelAzUlBzYTNvVFlldjJkYmZEbUxMUlM5SEcwOUNBM21NYXc5QmRFX2RMQVZkS21DT0gza2FvUQ?oc=5",
-          "publisher": "건설이코노미뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:39",
-          "iso_date": "2026-12-24T10:39:29+09:00",
-          "image": ""
-        },
-        {
-          "id": "47b301b3cd1d",
-          "title": "올해 3분기 건설 공사 계약액 77조 1000억 원… 전년 동기 대비 28.4% 증가",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCSEpGV1ppcVdBNG5jVmNtLWhoVHBxN0l5bjhTV2l4VmxxWU1XZGFLUW5EbGFfb0M5eG5rOUxlVUEzRG4zM0tmVG1USWFTb0g1Y2NLaGhMLTVrbUhXdEJfNTNSdnR1NURRc18wLVYwbw?oc=5",
-          "publisher": "이코리아",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:39",
-          "iso_date": "2026-12-24T10:39:13+09:00",
-          "image": ""
-        },
-        {
-          "id": "c8c2be10776b",
-          "title": "3분기 건설공사 계약액 77.1조…전년 대비 28.4% 증가",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrYjRTalpGd0xhVzdSWV9uQ1RoalZvLXVXTF9pbWppLW1IUEF6V2lNTWlSaHhMbnFBbmIzRDNxdGJzMmcwUFNPY2pVM2NXXzh0aEtDbTdMTnd2LVBELW1nbDVWWGdoaEkzTmE2ZtIBcEFVX3lxTE5fVlF2QWZXVXZoUk1NMFNQc21QS1M3dHhsN3VWUklOZUxrZFpFWTFGNmV3dWJ0MHFWb0g1RDRxNnJCS3VuSDNNOWJlSXh5Z1Q3bWhKa0FnU2Y2T2xKTzRaeldwdVFoZTdfc2dJZzhQNy0?oc=5",
-          "publisher": "전기신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 09:44",
-          "iso_date": "2026-12-24T09:44:55+09:00",
-          "image": ""
-        },
-        {
-          "id": "6ffc44bfc3aa",
-          "title": "올해 3분기 부산 건설사 공사 계약액, 전년 동기보다 2000억 원 ↑",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXpWdnhkdGYtUXV2VzBaYlpmc09Xako2ZlI4TUk2amJpNFBRTC1CS2EyVThJMWl1Mzc0YzgxRTlHemp4LS1DSHkyMTVyck01dWw4MnQ0eWluWmRJSXZmLU5KUHUzMWpaa1ViMVR6b2dJaUhQMnQxSDl3YUFfNXVsZVZoNHMwQ1NLdm8yS0pR?oc=5",
-          "publisher": "국제신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 09:08",
-          "iso_date": "2026-12-24T09:08:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "995773131ea9",
-          "title": "국토교통부, '26년 3분기 건설공사 계약액",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aRlJ3Z2ZFOHJBaktzeFhvbW1pVTNDVzdYODd0MG9uamd0dW9WYUIwVk5LUEtCVGYtWHJjN2dpdE9QV2VYR29EQzFGUHJkREx5ZFJUQWlfSk5UbUFGSnRmTnFCU1FHYl9TZ1hSenFB?oc=5",
-          "publisher": "하나뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 08:46",
-          "iso_date": "2026-12-24T08:46:17+09:00",
-          "image": ""
-        },
-        {
-          "id": "151d06d8785b",
-          "title": "3분기 건설공사 계약액 77.1조 원... 전년比 28.4% '껑충'",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnR0NzcUJ3UzdzUXpnNnVVd24tb3QtM0N4d1lZdkcyNzh5czZXWHhIQTE1S2d1VXZIcXBoOEFVUUJpZzI3dEluVUVhaEwyMnpZX1pBcm8yc2FtZEVX?oc=5",
-          "publisher": "피디언뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 06:16",
-          "iso_date": "2026-12-24T06:16:26+09:00",
-          "image": ""
-        },
-        {
-          "id": "5855dc036af5",
-          "title": "26년 3분기 건설공사 계약액",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FQW51Q25PRko5U3AtaHNENVZZMjBsdnBCTGpiMEdJcnhoV2gxRkUyTGJRb0FCLTg4Sy1jMHJYUEdnT3B2NmhPSEJEQk1nYXlNeThDSjlGX0hLSEVyX0NBWE1PMXY3UlZnTWxUcFFxOA?oc=5",
-          "publisher": "뉴스파이어",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 06:15",
-          "iso_date": "2026-12-24T06:15:59+09:00",
-          "image": ""
-        },
-        {
-          "id": "e6a979a6471a",
-          "title": "3분기 건설공사 계약액 77.1조…전년比 28.4% ↑",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UY3gtYUV4ZnpvSmJIdW1XMGRZdGZTUmQwYzVFcURYdENyb0FaS0M0UzZ2UGhfZ2w5bWU3OEJGeks4S1R1bVZZeVZyN0JoTFlqcUxMNVNsaUpWaEl3?oc=5",
-          "publisher": "뉴스핌",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 06:00",
-          "iso_date": "2026-12-24T06:00:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "9514a3f683b1",
-          "title": "3Q 건설공사 계약 77.1조…전년比 28%↑",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03VjVQRWVmcUp1VkVHbVhrMHFPU3ZfblNkR3Z3MExsdXUzUTB4eUEybmxhYm5rTGs5VDBoV25hZDVwMW14ZTdnNlFfMHZLTVBMT0Zha0tEWU5mOUhOV3V5LQ?oc=5",
-          "publisher": "아시아경제",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 06:00",
-          "iso_date": "2026-12-24T06:00:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "090d68665df0",
-          "title": "3분기 건설공사 계약액 77조1000억원...작년비 28.4% 증가",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vUUhkRFdOTVdBeW1NY0F0MHdCYzF1cFR2X1RUYk5yZkpSeGtzMlMyNzY1dEdqZWdERTBGeU5xUXdHcnBVbTVzWnV1NWhnd0lYYkxYTmx2ZURlTWNGa01salh5S01qTzE4REtrdw?oc=5",
-          "publisher": "도농라이프타임즈",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 06:00",
-          "iso_date": "2026-12-24T06:00:00+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-25T11:38:23+09:00",
       "image": ""
     },
     {
@@ -2947,6 +2833,22 @@
       "snippet": "",
       "iso_date": "2026-12-25T08:47:50+09:00",
       "published_at": "2026-12-25 08:47",
+      "relative_date": "어제",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "567ccd726398",
+      "title": "부산항만공사, 부산항 신항 인근 아동 보육·교육시설 개선에 5천150만 원 지원",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00bmtWdW9IekRxamN5QU1pQmotdUljT0lQQ3Ewc0M1d0pkOGhMQTZRekhuT1VOX2d0Rm1QSmZSYzk1T1VzbEEtQWg2eFg5NU5QTGdDNUVteDR0ODhlTEJjU1RQajNkekJZbFVV?oc=5",
+      "publisher": "BBS불교방송",
+      "category_id": "water_port",
+      "category_name": "수자원·하천·항만",
+      "badge_color": "cyan",
+      "snippet": "부산항만공사가 부산항 신항 인근 지역 아동들의 보육·교육환경 개선을 위해 복지기금 5천150만 원을 전달했습니다.부산항만공사는 8개 태양광 발전사업자가 조성한 기금을 초록우산 부산지역본부에 전달하고, 부산 강서구와 창원시 진해구 소재 교육·보육시설의 환경 개선을 지원한다고 오늘 밝혔습",
+      "iso_date": "2026-12-25T08:34:47+09:00",
+      "published_at": "2026-12-25 08:34",
       "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [],
@@ -3231,6 +3133,34 @@
       "image": ""
     },
     {
+      "id": "d5c48ac47960",
+      "title": "철도를 만들고 운영하는 건설사…대한민국 인프라 역사와 함께한 두산건설",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VdkJfem1YMHRXWlVfYUt3TWF4bVZKYk9kTFRFQ0MzbWJxQXJxUy13aS10NFYzVDVRVng1Q1haRnJwLWFwMmRzS0Y0Rzc4czJWSEY5eWh2TFhtN2ZzNDRGaGxkUmVSeFVKRjE0SzZ3?oc=5",
+      "publisher": "일요경제",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "[일요경제] 서울 강남과 경기 남부지역을 잇는 신분당선, 서울 남부지역의 동서를 연결하는 강남순환도시고속도로. 각각 개통 15주년과 10주년을 맞은 두 교통시설은 수도권 시민들의 주요 이동 경로로 자리 잡았다. 철도와 도로라는 서로 다른 교통시설이지만 두산건설이 민간투자사업을 통해 구축에 참여했다는 공통점이 있다. 올해로",
+      "iso_date": "2026-12-25T08:00:00+09:00",
+      "published_at": "2026-12-25 08:00",
+      "relative_date": "어제",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "485ccab38ad8",
+          "title": "두산건설, 철도를 만들고 운영하며 역사와 함께하다",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByYjBvRHR5bkc5b080dndERVQ5aC1QWDB1ZnB0NlMzTkFVSTJaN0JqelBuRzhlZ3BxeGdyTWlZOWhPS1plNUpTR1VIRTRfOHI0MW90bzNjZzNGVDB4RWRzSVRrSVp1c3BIa0xr?oc=5",
+          "publisher": "한국건설신문",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 13:51",
+          "iso_date": "2026-12-24T13:51:01+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-25T08:00:00+09:00",
+      "image": ""
+    },
+    {
       "id": "3ce76dedf18e",
       "title": "영동군, 레인보우 힐링관광지 연결도로 개설공사 준공",
       "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RMzVkeVZGQTJfUzFKUi1aUGVuUi0xUDZSb3ptMlUxMjdqQlZfWDctMl9GQTZIRXRzWTFjendVX1pDb0R3NXkzRVg3QmZSbmVjdDRTRGhkR1A?oc=5",
@@ -3471,26 +3401,6 @@
           "published_at": "2026-12-23 23:02",
           "iso_date": "2026-12-23T23:02:58+09:00",
           "image": ""
-        },
-        {
-          "id": "bce663419a06",
-          "title": "이상일 용인특례시장 “경강선 연장, 제5차 국가철도망 구축 계획 신규사업으로”",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wT0NHZ0VmTHJ0TThGWm8xQXd6UXBVQkxYTXFkYjYtcHZ5amhTNGdtSmE5R1ZhalRKX3FEbVg2Z2EwMExTWndCdllQNk1nVzEzSmJCMHhCeUE?oc=5",
-          "publisher": "국민일보",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-23 20:36",
-          "iso_date": "2026-12-23T20:36:33+09:00",
-          "image": ""
-        },
-        {
-          "id": "65452614003c",
-          "title": "용인시·광주시 \"경강선 연장, 국가철도망 신규사업 반영하라\" 공동 건의",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE16SndvNE04eno3VEp6bmlYa1gxMElkbXpmcy11MTc5ajZHX0E2VHBocURyS2dmbktTWjk0MUU1WkR5dmFNMW5uVHNra29TVzNVUTFVSS1PcEd5R0U1UVJvZUNXbXdyWmJFQVF2Z1I3dlowQQ?oc=5",
-          "publisher": "newscenterkorea.com",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-23 20:30",
-          "iso_date": "2026-12-23T20:30:46+09:00",
-          "image": ""
         }
       ],
       "latest_iso_date": "2026-12-25T01:03:08+09:00",
@@ -3529,81 +3439,41 @@
       "image": ""
     },
     {
-      "id": "1c74e1c2d86c",
-      "title": "서산시, 하천·계곡 불법 점용시설 정비 우수기관 선정",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zUU5yUUxvdHB3NjZTeEswcU9kbUJuR3NfbTNaZGMxYlBjaGtRWFhScDRjNjA1dVpsNXFZZWFDWHJIeXNxV2RlZEhTU01XSC0yeUpKbU94amQ4Qzh1dFg0ZFA5MnRWRHJVelE?oc=5",
-      "publisher": "뉴스밴드",
-      "category_id": "water_port",
-      "category_name": "수자원·하천·항만",
-      "badge_color": "cyan",
-      "snippet": "[서산 뉴스밴드 = 이준희 기자] 충남 서산시가 시민에게 안전하고 쾌적한 하천 환경을 제공하기 위해 노력해 온 점을 인정받았다. 시는 행정안전부가 주관하는 ‘2026년 하천·계곡 불법시설 조사·정비 평가’에서 우수기관으로 선정돼 행정안전부 장관 표창과 함께 특별교부세 1억 원을 확보했다고 밝혔다.해당 평가는 전국 지방자치",
-      "iso_date": "2026-12-24T22:56:12+09:00",
-      "published_at": "2026-12-24 22:56",
+      "id": "d683e96f215c",
+      "title": "핫팩 2000개·트리 11곳으로 채운 온기…인천교통공사, 연말 상생 행보",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQMllBVDNZMFF4SWxCc1NSdFJXWjIza0NIcHVZSElpQ2IzNHhwZTVaX2g2eWFRak16VGlKZVc4UTFwdy1VR2tzdg?oc=5",
+      "publisher": "미디어이슈",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "핫팩2000개·트리11곳으로채운온기…인천교통공사,연말상생행보    [미디어이슈=신선혜기자] 인천교통공사가연말을맞아도시철도이용객들의체감온도",
+      "iso_date": "2026-12-24T22:25:00+09:00",
+      "published_at": "2026-12-24 22:25",
       "relative_date": "어제",
       "is_opinion": false,
       "related_articles": [
         {
-          "id": "e1c681c683a2",
-          "title": "서산시, 하천·계곡 불법시설 정비 '우수기관' 선정",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mNDRDZzdOZ3dnNnpUX3hmblVDN0lxb1pyN2pFRnBEYklKQ0ZuMi1LMFpURktfZFVWSWRka19ydjZlNEY2RUxZTGRpQTdTelk4LWdmX09CMGNqZWVtOHplQVduRmE0RG11MzlQenlUMTc?oc=5",
-          "publisher": "충청일보",
+          "id": "c09820e995c2",
+          "title": "인천교통공사, 지하철 이용객에 핫팩 2000개 배부…장애인 단체에 300만 원 기부",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IMXB6MVBsUTBzenhpOXE5WDczc1lTTnlCY205M0xlTnl5VG9vQ2pEY1ljSWdna2Z4TmxEYk1NRlFQWkQyRXVRY2swYWtVc0w3amlPa3pKWnFzNnc2Z3RZ?oc=5",
+          "publisher": "자치의정브리핑",
           "relative_date": "2일 전",
-          "published_at": "2026-12-24 14:35",
-          "iso_date": "2026-12-24T14:35:50+09:00",
+          "published_at": "2026-12-24 14:59",
+          "iso_date": "2026-12-24T14:59:48+09:00",
           "image": ""
         },
         {
-          "id": "82f4cefc903b",
-          "title": "서산시, 하천·계곡 불법 점용시설 정비 우수기관",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HajVpWTZhb1lCb1BCeHJuMjFlR3F2QjZqVEhTcGN0UUxVSWFwYXk3UFpqNk53VmFqVHkzbklPcGEyMkZ6ZlRmamZ6THpRTG15TFFiODJoTEpGd2NWTEU5Qy0wXy1mNHh3WXF3TWhsRVLSAXNBVV95cUxQSjZQTEJSalNLTWo5Y01tOXl2Mk5sRzhNbm5CUUlsRXhLdTZoRTUwV1k3M0c0QjZHYVBKMXExM0RZZnRsZDlNY05lSnJ5NjJIWnlvanJmekNaOWlfanpWTVFUUm5MWm4xc0hvc0lBaE5TWVE0?oc=5",
-          "publisher": "충청뉴스라인",
+          "id": "81b42fdd852c",
+          "title": "인천 지하철 이용객에 핫팩 2000개 나눔…장애인단체에 300만원 기부",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81TzlkY2cxLS1JdmluYlA0TTI0b3NGQTJyejlvYnBGS2lVejR2VkpzVXlVYUNEcnpTZjA2SXhlTTNqSXBQajE2Z2NPUWZ4WDVSeFhZWXRlOGJlRTUzNW1wQ21uZi1Gc0Vz?oc=5",
+          "publisher": "한국NGO신문",
           "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:38",
-          "iso_date": "2026-12-24T10:38:31+09:00",
-          "image": ""
-        },
-        {
-          "id": "d6328988561d",
-          "title": "서산시, 하천·계곡 불법시설 정비 우수기관 선정 및 특교세 1억 원 확보",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTHYzU3VvMEJwWThHVFpYemZXZzdyQ3M1cHlJTS1qc2hSdUZmUVhzMWt4bDFadTZKbjBRSzkyVkgtR1dLSWhuYTdVSlBESVBYNGdLS25ZOF85UjB6N3UwVS0wYldkOW9VNXhpNVpaZ3XSAXRBVV95cUxPNVJQY25INFVBNGI2SlQxejVOV3A1MmNTN09IeHVyWDhsNXhuOUpWSzBNS3pMaUpoRTcyemw4cVV2R3FTVEJDVm5MbG9WZUxOUlJlRzRGeEE2NXFQV19VcWJVX2VfMU1tU05kNHNaLWYtZmtHNQ?oc=5",
-          "publisher": "뉴스워커",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:35",
-          "iso_date": "2026-12-24T10:35:00+09:00",
-          "image": ""
-        },
-        {
-          "id": "6c9a1ea672b8",
-          "title": "[사진] 겨울철 갈수기 틈타 하천 정비 중인 작업자들",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTUzgtVTVZLWdsQjdXQk1VaHF1bHVidlJSOWk0R2xZbmtqNmJ2OFRMRUVpelVxcVR2bjV1amdYOG1HRjFfX01ORHJnMkN5SUYzMnpsSFpScElCQ19uTnMzZHcxNjFjTHlUMjhTRw?oc=5",
-          "publisher": "서울뉴스통신",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 09:42",
-          "iso_date": "2026-12-24T09:42:24+09:00",
-          "image": ""
-        },
-        {
-          "id": "4c3883b249d8",
-          "title": "서산시 하천·계곡 불법시설 정비 91% 달성…행안부 우수기관 선정",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VenBsOVphakwyZFo4WUl2OFNnVi1fZmU2aHBIamdOTzUyZm5kZ3BOTU5jWHJWaWZ5NDVTeFNOekk5M2NFRERTU3BJQlFtTk4xWHpjSmdEMFJ4Zk53dGlCNg?oc=5",
-          "publisher": "뉴스1",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 09:08",
-          "iso_date": "2026-12-24T09:08:34+09:00",
-          "image": ""
-        },
-        {
-          "id": "53c23b36921a",
-          "title": "[서산소식] 하천·계곡 불법시설 정비 우수기관 선정 외",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uZl9SRlJIeGo1cXk1SVpPaUxBdDNFYVVwdUJKdkxGVHBEeGVsU0VMYnQybnRJTlE2TTFXd2JPUktUSlEyZlZHQXlOanJ6WlRGY3FJbnlKOXpYYjZRaE9aMF9DY2s1LVFfd1dCczVFONIBc0FVX3lxTE11dEhqWFk3SWdud1g1U1Y0dkpGd01oX2FkaDNiVXU5NVVZZWIzM2NDdklOUWJ1VEJOUlNua3RfTHBYQmloNWVYdDktRk1RQXl2S3F0WFNNZEFyVGFHdU5tanc1RFVJVVFvVzg1Y09fckhMM1E?oc=5",
-          "publisher": "데일리한국",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 08:45",
-          "iso_date": "2026-12-24T08:45:56+09:00",
+          "published_at": "2026-12-24 11:37",
+          "iso_date": "2026-12-24T11:37:24+09:00",
           "image": ""
         }
       ],
-      "latest_iso_date": "2026-12-24T22:56:12+09:00",
+      "latest_iso_date": "2026-12-24T22:25:00+09:00",
       "image": ""
     },
     {
@@ -3743,7 +3613,7 @@
       "snippet": "부산교통공사는 부산 금정구 노포역과 경남 양산 북정역을 잇는 양산도시철도(이하 양산선)가 오는 12월 31일 첫차부터 영업 운행을 시작한다고 24일 밝혔다.이에",
       "iso_date": "2026-12-24T20:48:46+09:00",
       "published_at": "2026-12-24 20:48",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -3811,7 +3681,7 @@
       "snippet": "전남광주통합특별시 나주시가 광주~나주 광역철도(1조 8,163억 원)와 나주~화순 고속도로(1조 3,691억 원) 등 총 3조 1,854억 원 규모의 핵심 교통망 사업이 잇따라 국가계획에 반영되며 전남광주 광역교통 거점 도약의 발판을 마련했다.24일 나주시에 따르면 지난 4일 공청회에서 공개된 '제5차 국가철도망 구축계획",
       "iso_date": "2026-12-24T20:47:22+09:00",
       "published_at": "2026-12-24 20:47",
-      "relative_date": "어제",
+      "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [
         {
@@ -3836,6 +3706,22 @@
         }
       ],
       "latest_iso_date": "2026-12-24T20:47:22+09:00",
+      "image": ""
+    },
+    {
+      "id": "56e2feced22b",
+      "title": "[설계] 원주 전통시장 공영주차장 확충…94억원 규모",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MNldwdFU2cnpQOGliVjNBMVZxNEl2MUFLQlJtVXpWUXd1UXc1Q29uVWFSX0VKVGRFZ3l0Vk42b1NyN1cxYWo1Y0hMVV9VeVRxN1AtYzVnUzFFNkI0c0YxcW5wV0lXVFhUb3c?oc=5",
+      "publisher": "토목신문",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "지상 3층·120대 이상 주차시설 조성…설계비 3억6,200만원도심 밀집지역 특성상 기초·복합구조·저소음·계측공법 주목 원주시가 중앙시장과 자유시장의 주차난 해소",
+      "iso_date": "2026-12-24T19:50:16+09:00",
+      "published_at": "2026-12-24 19:50",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
       "image": ""
     },
     {
@@ -3919,6 +3805,22 @@
       "image": ""
     },
     {
+      "id": "0ac69d9cbfa1",
+      "title": "환영 현수막은 걸렸는데...고양 철도 3개 노선 착공은 언제",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16OEw2Q3QtQ0cxVmNsbzlqcUNpc1o0RGZxT1YwbDlDdGM0NkR1NVRBd0JCMDl1Q3BHTk10TGI4OUVRTmNhY2Fxd1c3U3JWQnNXakwxMFY5Q1VXT2hUUUlZRndNdXQ3Y1ZNdVE?oc=5",
+      "publisher": "고양신문",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "[고양신문] ‘제5차 국가철도망 구축계획(2026~2035)’ 초안에 고양은평선 일산(식사) 연장, 고양신사선, 수도권광역급행철도(GTX)-F 고양시 관련 3개 노선이 반영되면서 지역 곳곳에 환영 현수막이 내걸리고 있다. 하지만 국가철도망에 이름을 올렸다고 곧바로 삽을 뜨는 것은 아니다. 실제로 열차가 달리기까지는 예비타",
+      "iso_date": "2026-12-24T18:11:04+09:00",
+      "published_at": "2026-12-24 18:11",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
       "id": "930c7c649cc8",
       "title": "국가산단 짓는데 철도는 추가 검토? 광주·용인이 반발한 까닭",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5hcEU1LXFRTTlpQVkyMkxCYnVZUXpkQ3J2cVNMX2tlNkhQT1pqWEJCRjVKZkhlQlVuSWpMRmxmemNaeDJ0N2lCaHVMMW9uTnVKZk9vVHlkMklTanlCdUlPZlNyS24yaFp0RTVuTU1QS2dNdEx1VVdR0gF0QVVfeXFMT0x3cHFQUUFwRkFRU0ZIaHpoeGlUZjNkWkRvdldsMHVFVkxlUHRpQ0FCRnhkNlU1d081dFpkZ2h0WFg5YlZMdk9zVkZkY1U0eUNZb19LbE9SRWVOd29Xbm9yTFJkZmpyRW9yNjlOaEwwWXUtQ3M?oc=5",
@@ -3973,6 +3875,22 @@
       "image": ""
     },
     {
+      "id": "e0052f382d8a",
+      "title": "동부화물터미널 49층·620가구 개발",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAwcUFQcGpkcHVia2RQQUVlV1dMNlVYYkRhSmYwU2gyNzZTSW5PWUpwVEtjaGExUmNQR2hNOVhNVTRDLXFtaG04UHpTb1hBbXBoSE5wNU14WHpVcFNwNFFSRzU4R0p5S3BucHc?oc=5",
+      "publisher": "토목신문",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "서울시 제23차 건축위원회 심의 통과…연면적 약 24만2000㎡ 복합시설 건립주거·물류·문화시설 복합화 및 초고령사회 대응 도심형 노인복지시설 확충서울 동대문구",
+      "iso_date": "2026-12-24T18:00:08+09:00",
+      "published_at": "2026-12-24 18:00",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
       "id": "8335a8ec9e5f",
       "title": "광주~완도 고속도로 1단계 구간 개통! > 뉴스",
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Vdy1qcFZFanZNWnNlTHpTeVNQT1pkMF9CSVRBV1h2ZjdUS2VSLWdvSExRRjF0ZGwtM3FFVFZhWDVNeVJNSW1fRVJ0RQ?oc=5",
@@ -3980,7 +3898,7 @@
       "category_id": "smart_policy",
       "category_name": "스마트건설·정책",
       "badge_color": "indigo",
-      "snippet": "",
+      "snippet": "강진 성전~광주 벽진동 이동 거리 51km, 이동 시간 34분 단축완도군, 2단계(강진 성전~해남 남창) 구간 사업 추진 총력",
       "iso_date": "2026-12-24T17:58:54+09:00",
       "published_at": "2026-12-24 17:58",
       "relative_date": "2일 전",
@@ -4071,6 +3989,22 @@
       "image": ""
     },
     {
+      "id": "b6af06be0dd5",
+      "title": "방학역 도심복합 최고 39층·420가구",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PUVNRVzdxRG83Ym1paEUxOW5zTnlYRnZiSGw2RkVrTjIxOFFDQ3NYU3JwVUlWdEtpdEp5bzEwYTcyVlM3MEZXbnJ2aTdjQkZKb0ZKWEVYR3lROEFuRVNPYlB2MTk5TkNLa1E?oc=5",
+      "publisher": "토목신문",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "금천 아이사랑홈 200가구…주거·돌봄 결합한 양육친화주택 조성서울 도봉구 방학역 도심 공공주택 복합사업과 금천구 양육친화주택 건설사업이 통합심의를 통과하면서 총",
+      "iso_date": "2026-12-24T17:44:12+09:00",
+      "published_at": "2026-12-24 17:44",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
       "id": "9cc106465666",
       "title": "[아유경제_재개발] 상봉13구역 재개발, 시공자 선발 내용 '전달'",
       "link": "http://www.areyou.co.kr/news/articleView.html?idxno=100431",
@@ -4151,16 +4085,48 @@
       "image": ""
     },
     {
-      "id": "d7a4cca0d3ab",
+      "id": "adfca790908d",
+      "title": "서울시, 신속통합기획 매뉴얼 발간",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxemZWb3dOd3gySEhIWVk3ZnU2ZXJOYWJuLVBkZmdDeS01NWpaNlZLMWZHTGxfX1lpSV8tcmhjdlE0a3ZpMFYyaVZuN0QxRWNtRlU5cDYzQjRURmo5X2tVWVFLeHJjVDNrNEE?oc=5",
+      "publisher": "토목신문",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "5년간 축적한 현장 경험과 실무 노하우 집대성…운영·계획 매뉴얼 구성주민·행정·설계 전문가 간 공통 기준 마련…전국 지자체 확산 기대 서울시가 신속통합기획 도입",
+      "iso_date": "2026-12-24T17:30:26+09:00",
+      "published_at": "2026-12-24 17:30",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "41dbbb19786a",
       "title": "현대건설, 토목 사업 손익 일시적 감소…GTX 보강비 변수",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CWlcyVkdVRk9ReUVfcUhPNF8tZnJtWTlzYkVkV0ZpWmFfUXlqMTVuQ1VwdkwyaEVIVlppZjl2MVVXWlUzM3J1SnlyR21oYUdnRVVzS2ZYOTZ3QUN1YnlSeXE1dGQ0YzNE0gFsQVVfeXFMUGdXdGNCbm82Vi1pUlJzZ2E4MkdMdjZQWXpwMU5sVlJ6Zk9MWXh4OVBic0ZTNUVLSHRWQzRKWF9YY3BqUlFqVUtneENKdGVGNGQwRjFOZm1nX1VSY3dmUk9VOVY0czdLYjRoTmlj?oc=5",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682312",
       "publisher": "블로터",
       "category_id": "general",
       "category_name": "토목 종합",
       "badge_color": "blue",
-      "snippet": "현대건설이 콜롬비아와 싱가포르 등 해외 토목 사업장에서 발생한 추가 비용을 실적에 반영했다. 올해 3분기까지 토목 부문의 계약수익과 원가 추정치 변경에 따른 손익 감소액은 2643억원으로 전년 동기의 4.3배에 달했다. 다만 수익성이 낮은 사업장의 준공과 주택 부문의 원가율 개선에 힘",
+      "snippet": "현대엔지니어링 등 종속회사를 제외한 현대건설 자체 토목 사업의 원가 상승 폭도 컸다. 별도 기준 총계약수익 상향 조정액은 지난해 1~9월 531억원에서 올해 같은 기간 1768억원으로 늘었다. 같은 기간 총계약원가...",
       "iso_date": "2026-12-24T17:30:00+09:00",
       "published_at": "2026-12-24 17:30",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "048f72f78d84",
+      "title": "제6차 국가물류기본계획 확정",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DNVVwMzZueXJBMUZuUTIwcUUzX0JXWk1faUc0Q0trc2xITURsb1V6T2JpalJvdW9JajNZZjU0ajhVT3pMV1JvSzB0cmFHS042THREMXVBdzB4MTM0UUtlNEpKMndOcUg2eUE?oc=5",
+      "publisher": "토목신문",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "물류산업 AI 활용률 70% 목표…철도·공항·항만 복합물류 인프라 확충북극항로 특화 물류거점 구축·부산항·인천항 완전 자동화 터미널 조성정부가 인공지능(AI) 기",
+      "iso_date": "2026-12-24T17:26:21+09:00",
+      "published_at": "2026-12-24 17:26",
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
@@ -4212,6 +4178,114 @@
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "a7e64e7460ab",
+      "title": "3분기 건설 계약액 77조1000억원",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04TmQ0NGN3ZlVLS1MzVDEyeFFqRkhGU1lVVXJqWEdfRkFISTdhVmkzVndYaTN6NjJUTjZqclFONEdmRWNWTVJyTkM5S3UyXzNtYmpoYXA4cUtJaUFqME9OUnktZ2tEWFFyd1E?oc=5",
+      "publisher": "토목신문",
+      "category_id": "general",
+      "category_name": "토목 종합",
+      "badge_color": "blue",
+      "snippet": "반도체 생산시설·주택사업 영향 전년 동기 대비 28.4% 증가상위 50개사 계약액 62.3% 증가…중견건설사 수주난 여전 올해 3분기 건설공사 계약액이 민간 반도",
+      "iso_date": "2026-12-24T17:13:20+09:00",
+      "published_at": "2026-12-24 17:13",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "2373122bd64f",
+          "title": "올해 3분기 건설공사 계약액 77.1조 원…전년 동기 대비 28.4% ↑",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBUc2xBV3BsVmwyRk5LcTdCQjBENFNGOFNGbzZsWEZVTWYtMnA2ZkZNdDZlRmdNQWVsUkNTT1JuSkF6dGV5?oc=5",
+          "publisher": "국토매일",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 13:11",
+          "iso_date": "2026-12-24T13:11:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "83155ccfe817",
+          "title": "건설공사 계약액 28% 늘었는데…상위 50대 기업만 웃었다",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPd0RpS0JVQWdTT2NMSHpxTkFZSXhma28xczFkd0xfUGRUWXZyckNPamhLTW01NDUzVmNCNEpsUF9hQlgxODhoSUJWUVVPUHh4NV9fcTNVeWlGaGVvT1lJb2VXaFNaSi13dl84QWhyOWt6NHhJVWxTcVZBQ2Z3N2IzSkpjdlhySjRNNDB5SU41RFdETzZ2S3QwaHM5UmxoRjR3MXZCUkJsSHJfdW9SN2Rub3Zjem56c0VQOVJZdElma0Y2aEZYNjBLQWF6SGdiUFRMN2RGcGx2YldUOUhTY3I2aVpyVjdFVlhHRlRVYmFqZzh5b3BOVVNJTHhaU3c0eEhYWHZj?oc=5",
+          "publisher": "데일리안",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 11:20",
+          "iso_date": "2026-12-24T11:20:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "62b249726390",
+          "title": "3분기 건설공사 계약액 77.1조원…전년比 28.4% 증가",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80YWNFRU9vZzVWV3g2U3BmLUJrU3pXZjBSRkxJRHBnWjhNdS1EaUxnelAzUlBzYTNvVFlldjJkYmZEbUxMUlM5SEcwOUNBM21NYXc5QmRFX2RMQVZkS21DT0gza2FvUQ?oc=5",
+          "publisher": "건설이코노미뉴스",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:39",
+          "iso_date": "2026-12-24T10:39:29+09:00",
+          "image": ""
+        },
+        {
+          "id": "47b301b3cd1d",
+          "title": "올해 3분기 건설 공사 계약액 77조 1000억 원… 전년 동기 대비 28.4% 증가",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCSEpGV1ppcVdBNG5jVmNtLWhoVHBxN0l5bjhTV2l4VmxxWU1XZGFLUW5EbGFfb0M5eG5rOUxlVUEzRG4zM0tmVG1USWFTb0g1Y2NLaGhMLTVrbUhXdEJfNTNSdnR1NURRc18wLVYwbw?oc=5",
+          "publisher": "이코리아",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:39",
+          "iso_date": "2026-12-24T10:39:13+09:00",
+          "image": ""
+        },
+        {
+          "id": "c8c2be10776b",
+          "title": "3분기 건설공사 계약액 77.1조…전년 대비 28.4% 증가",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrYjRTalpGd0xhVzdSWV9uQ1RoalZvLXVXTF9pbWppLW1IUEF6V2lNTWlSaHhMbnFBbmIzRDNxdGJzMmcwUFNPY2pVM2NXXzh0aEtDbTdMTnd2LVBELW1nbDVWWGdoaEkzTmE2ZtIBcEFVX3lxTE5fVlF2QWZXVXZoUk1NMFNQc21QS1M3dHhsN3VWUklOZUxrZFpFWTFGNmV3dWJ0MHFWb0g1RDRxNnJCS3VuSDNNOWJlSXh5Z1Q3bWhKa0FnU2Y2T2xKTzRaeldwdVFoZTdfc2dJZzhQNy0?oc=5",
+          "publisher": "전기신문",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:44",
+          "iso_date": "2026-12-24T09:44:55+09:00",
+          "image": ""
+        },
+        {
+          "id": "6ffc44bfc3aa",
+          "title": "올해 3분기 부산 건설사 공사 계약액, 전년 동기보다 2000억 원 ↑",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXpWdnhkdGYtUXV2VzBaYlpmc09Xako2ZlI4TUk2amJpNFBRTC1CS2EyVThJMWl1Mzc0YzgxRTlHemp4LS1DSHkyMTVyck01dWw4MnQ0eWluWmRJSXZmLU5KUHUzMWpaa1ViMVR6b2dJaUhQMnQxSDl3YUFfNXVsZVZoNHMwQ1NLdm8yS0pR?oc=5",
+          "publisher": "국제신문",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:08",
+          "iso_date": "2026-12-24T09:08:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "995773131ea9",
+          "title": "국토교통부, '26년 3분기 건설공사 계약액",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5aRlJ3Z2ZFOHJBaktzeFhvbW1pVTNDVzdYODd0MG9uamd0dW9WYUIwVk5LUEtCVGYtWHJjN2dpdE9QV2VYR29EQzFGUHJkREx5ZFJUQWlfSk5UbUFGSnRmTnFCU1FHYl9TZ1hSenFB?oc=5",
+          "publisher": "하나뉴스",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 08:46",
+          "iso_date": "2026-12-24T08:46:17+09:00",
+          "image": ""
+        },
+        {
+          "id": "151d06d8785b",
+          "title": "3분기 건설공사 계약액 77.1조 원... 전년比 28.4% '껑충'",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnR0NzcUJ3UzdzUXpnNnVVd24tb3QtM0N4d1lZdkcyNzh5czZXWHhIQTE1S2d1VXZIcXBoOEFVUUJpZzI3dEluVUVhaEwyMnpZX1pBcm8yc2FtZEVX?oc=5",
+          "publisher": "피디언뉴스",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 06:16",
+          "iso_date": "2026-12-24T06:16:26+09:00",
+          "image": ""
+        },
+        {
+          "id": "5855dc036af5",
+          "title": "26년 3분기 건설공사 계약액",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FQW51Q25PRko5U3AtaHNENVZZMjBsdnBCTGpiMEdJcnhoV2gxRkUyTGJRb0FCLTg4Sy1jMHJYUEdnT3B2NmhPSEJEQk1nYXlNeThDSjlGX0hLSEVyX0NBWE1PMXY3UlZnTWxUcFFxOA?oc=5",
+          "publisher": "뉴스파이어",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 06:15",
+          "iso_date": "2026-12-24T06:15:59+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-24T17:13:20+09:00",
       "image": ""
     },
     {
@@ -4385,6 +4459,22 @@
       "image": ""
     },
     {
+      "id": "3a564633896c",
+      "title": "“햇빛 모아 이웃의 온기로” 부산항만공사, 태양광 발전기금 전달식 개최",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5Wdi0xVEhvdXp0dG5aMFprMTVReEtvN0ZjU0YybVR4T0s3enNzYXMzUGRmblhDc2J2UWVURmRDb0ZxY2Z3NkFiZXpPVDJLT3U5OV9wS2dGQ2xSU0lwd1otcVc4T1AwaFd4RmFHeDhweWFJU1N3?oc=5",
+      "publisher": "부산일보",
+      "category_id": "water_port",
+      "category_name": "수자원·하천·항만",
+      "badge_color": "cyan",
+      "snippet": "부산항만공사(BPA, 사장 송상근)가 24일 초록우산 부산지역본부에서 ‘2026년 부산항 신항 항만배후단지 태양광 발전사업 복지기금’ 전달식을 개최했다.이날...",
+      "iso_date": "2026-12-24T16:42:26+09:00",
+      "published_at": "2026-12-24 16:42",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
       "id": "6600c656d212",
       "title": "울산항만공사, 2027년도 예산 1,871억 원 확정",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85RFVCcklaU0V0NklFVVNMSE4tTmlnaVRyS3RELW80M2twMGFzYjNxUkJjMlM4SEQ2NWxJQ2I4NTgzQ050dXJ5eTVfbXE2THBQYzhESVplT0o4djU3OWRqVWN5SDA0dXlBaHhV?oc=5",
@@ -4399,16 +4489,6 @@
       "is_opinion": false,
       "related_articles": [
         {
-          "id": "4b96d4a05a81",
-          "title": "울산항만공사 내년 예산 1,871억 원…살림 줄이고 항만 개발·AI에 집중",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBYaDNiZ2NwWUM5N3Q5RUVCSnNtUWEwZENkUnR3NGdsWFFVd2V6Mjc5eHZub2RLNlN1cVNoSnJjUFZNTllhRDlhNWwwZzNaNDhsQm1qWHp6OVNkak5zQlktdHNBcDlmUQ?oc=5",
-          "publisher": "잉크뉴스",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-24 10:56",
-          "iso_date": "2026-12-24T10:56:05+09:00",
-          "image": ""
-        },
-        {
           "id": "be42173ac6c1",
           "title": "울산항만공사 내년 예산 1,871억, 예산 무게중심 건설·AI로 옮긴다",
           "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9Bc2VEZDladXZyWlhGaFNjOEJTWjNMUkNteGFvMWVxRU1ZWlBaS2d5dkJyYUtLbzRTX0IzRU5LZmtZSjREYVJxTVVCTTY1LUxQNEZ0Xy1UbDV1SUIxOENOTEtMdFpaTWlMTmtsUmhn?oc=5",
@@ -4416,16 +4496,6 @@
           "relative_date": "2일 전",
           "published_at": "2026-12-24 04:56",
           "iso_date": "2026-12-24T04:56:15+09:00",
-          "image": ""
-        },
-        {
-          "id": "2390ac7f909e",
-          "title": "울산항만공사 내년 예산 1871억원...기반 시설 확충·디지털 전환 집중",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VOFloTndPcS1Kd1NKMkFUNmRxaVRBMmlQSUwxUG5vUFFaVUY1OURPa2l4QnlZLUdNLUpXNW9NNTA2dXhYTnBLMGM4di1hSFpNNlcxMnhrUXNJT2RvelRSd1BlZWJ1Y3dCVzV3OHBB0gFyQVVfeXFMTXU3YmdVWUNTc0ZLR3NWUjQ0alVlMzh1V0ozd05zWjRERUlvUHp6M1RDQjAwd1FHTWx1dUs2SlpUQnQ5TGhuZ1otV0s0emZsTjltbGY2WTRwel9vOV96UGM0dWE0Q0ctNlZQMVNqbWRHNHNB?oc=5",
-          "publisher": "울산신문",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-23 20:10",
-          "iso_date": "2026-12-23T20:10:00+09:00",
           "image": ""
         }
       ],
@@ -4446,6 +4516,34 @@
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
+      "image": ""
+    },
+    {
+      "id": "7e3ce850f5c7",
+      "title": "해양수산부, 인천항 내항 1·8부두 재개발사업 본격 착공",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9pSW1GeFNYTmxidDN1QS1JcWUxM1dtVldXVzl4T0ZIclYtODRLLUI3MVhwaGoxc1VZMW5uWlcxc2xjYXI4QzBxb01MRWxneEtncU9EdDFBMS1VQVFLTU1vUHFKb2JJOGd2b2ZZ?oc=5",
+      "publisher": "물류신문",
+      "category_id": "water_port",
+      "category_name": "수자원·하천·항만",
+      "badge_color": "cyan",
+      "snippet": "해양수산부(장관 황종우)는 오는 12월 23일 오전 10시 인천 상상플랫폼에서 ‘인천항 내항 1·8부두 재개발사업’ 착공식을 개최한다고 밝혔다. 이날 행사에는 황종우 해양수산부 장관과 박찬대 인천광역시장을 비롯해 지역 국회의원과 관계자, 시민 등 약 300명이 참석할 예정이다.143년 만에 도심 속 닫힌 바다를 국민의 품",
+      "iso_date": "2026-12-24T16:14:46+09:00",
+      "published_at": "2026-12-24 16:14",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "30e6f0252f16",
+          "title": "인천 내항 1·8부두 재개발 착공…문화·관광 중심 해양공간 조성",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ER09kZUdHWE0yYXAydHA2YU5KYm84T2Z1UUZvOWhqRy11SDRlUHY5ZWlRbXZiZ2I1VGg0d1dZYlFPYmVQZHpHZ2NKcmY3eEFtbTNnTF9JMlRSdF9CSjJYekNvTk9nVEE?oc=5",
+          "publisher": "현대해양",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 05:43",
+          "iso_date": "2026-12-24T05:43:52+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-24T16:14:46+09:00",
       "image": ""
     },
     {
@@ -4827,6 +4925,94 @@
       "image": ""
     },
     {
+      "id": "e1c681c683a2",
+      "title": "서산시, 하천·계곡 불법시설 정비 '우수기관' 선정",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mNDRDZzdOZ3dnNnpUX3hmblVDN0lxb1pyN2pFRnBEYklKQ0ZuMi1LMFpURktfZFVWSWRka19ydjZlNEY2RUxZTGRpQTdTelk4LWdmX09CMGNqZWVtOHplQVduRmE0RG11MzlQenlUMTc?oc=5",
+      "publisher": "충청일보",
+      "category_id": "water_port",
+      "category_name": "수자원·하천·항만",
+      "badge_color": "cyan",
+      "snippet": "충남 서산시가 하천·계곡 내 불법 점용시설 정비와 사후관리 성과를 인정받아 행정안전부 장관 표창과 함께 특별교부세 1억원을 확보했다.시는 행정안전부가 주관한 '2026년 하천·계곡 불법시설 조사·정비 평가'에서 전국 기초자치단체 가운데 우수기관으로 선정된 34개 기관에 이름을 올렸다고 밝혔다.이번 평가는 전국 지방자치단체",
+      "iso_date": "2026-12-24T14:35:50+09:00",
+      "published_at": "2026-12-24 14:35",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "82f4cefc903b",
+          "title": "서산시, 하천·계곡 불법 점용시설 정비 우수기관",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5HajVpWTZhb1lCb1BCeHJuMjFlR3F2QjZqVEhTcGN0UUxVSWFwYXk3UFpqNk53VmFqVHkzbklPcGEyMkZ6ZlRmamZ6THpRTG15TFFiODJoTEpGd2NWTEU5Qy0wXy1mNHh3WXF3TWhsRVLSAXNBVV95cUxQSjZQTEJSalNLTWo5Y01tOXl2Mk5sRzhNbm5CUUlsRXhLdTZoRTUwV1k3M0c0QjZHYVBKMXExM0RZZnRsZDlNY05lSnJ5NjJIWnlvanJmekNaOWlfanpWTVFUUm5MWm4xc0hvc0lBaE5TWVE0?oc=5",
+          "publisher": "충청뉴스라인",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:38",
+          "iso_date": "2026-12-24T10:38:31+09:00",
+          "image": ""
+        },
+        {
+          "id": "d6328988561d",
+          "title": "서산시, 하천·계곡 불법시설 정비 우수기관 선정 및 특교세 1억 원 확보",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UTHYzU3VvMEJwWThHVFpYemZXZzdyQ3M1cHlJTS1qc2hSdUZmUVhzMWt4bDFadTZKbjBRSzkyVkgtR1dLSWhuYTdVSlBESVBYNGdLS25ZOF85UjB6N3UwVS0wYldkOW9VNXhpNVpaZ3XSAXRBVV95cUxPNVJQY25INFVBNGI2SlQxejVOV3A1MmNTN09IeHVyWDhsNXhuOUpWSzBNS3pMaUpoRTcyemw4cVV2R3FTVEJDVm5MbG9WZUxOUlJlRzRGeEE2NXFQV19VcWJVX2VfMU1tU05kNHNaLWYtZmtHNQ?oc=5",
+          "publisher": "뉴스워커",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:35",
+          "iso_date": "2026-12-24T10:35:00+09:00",
+          "image": ""
+        },
+        {
+          "id": "b82d0c976b62",
+          "title": "서산시, 하천·계곡 불법 점용시설 정비 우수기관 선정",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZSktqV2tNdFlvcGZoaS1NN2lQb3BMTUJNcGkybDFOM3paak5PWW5PZWowTzZST3NJaXc0UXlORVEwM1hLR0dJa1RZVFpHSDlNdEJtbzlaQzJLYkVCcHN6YTB6akh2bjVBTkRpYktTRjY1dw?oc=5",
+          "publisher": "LG헬로비전",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 10:20",
+          "iso_date": "2026-12-24T10:20:11+09:00",
+          "image": ""
+        },
+        {
+          "id": "61c7035b7a2d",
+          "title": "서산, 하천·계곡 불법시설 걷어내 특교세 1억 확보",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0RXFWWkJNUzlEQy16R2RORkZSTV9jdVd1UTJXSm1EYXNHbktkV2h3YmdJWEtYWkxRTVM0UVA2TTA3dmJzVllESEZpLUYzczlqOVRZeVQtNmlBWlFwWW9YclRaOFkyMUF6V3B1cGo0Qnkzdw?oc=5",
+          "publisher": "투데이충남",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:43",
+          "iso_date": "2026-12-24T09:43:44+09:00",
+          "image": ""
+        },
+        {
+          "id": "355d4f2189eb",
+          "title": "[사진] 겨울철 갈수기 틈타 하천 정비 중인 작업자들",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtMFlrR1JtSW9YM0NxTVFXSGNZU1FkeW50UXJvT2tRY0YwRzZkSnI3UEJQdVpsZm9vYm8ycVJVcUYxQmcwTnVTUEpBQnFtSGd0ZF91bUtIcVB3bnZYeHlGcFVMczlpSDFidTBfY3lGVkdDR3M?oc=5",
+          "publisher": "동방일보",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:42",
+          "iso_date": "2026-12-24T09:42:24+09:00",
+          "image": ""
+        },
+        {
+          "id": "4c3883b249d8",
+          "title": "서산시 하천·계곡 불법시설 정비 91% 달성…행안부 우수기관 선정",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VenBsOVphakwyZFo4WUl2OFNnVi1fZmU2aHBIamdOTzUyZm5kZ3BOTU5jWHJWaWZ5NDVTeFNOekk5M2NFRERTU3BJQlFtTk4xWHpjSmdEMFJ4Zk53dGlCNg?oc=5",
+          "publisher": "뉴스1",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:08",
+          "iso_date": "2026-12-24T09:08:34+09:00",
+          "image": ""
+        },
+        {
+          "id": "53c23b36921a",
+          "title": "[서산소식] 하천·계곡 불법시설 정비 우수기관 선정 외",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uZl9SRlJIeGo1cXk1SVpPaUxBdDNFYVVwdUJKdkxGVHBEeGVsU0VMYnQybnRJTlE2TTFXd2JPUktUSlEyZlZHQXlOanJ6WlRGY3FJbnlKOXpYYjZRaE9aMF9DY2s1LVFfd1dCczVFONIBc0FVX3lxTE11dEhqWFk3SWdud1g1U1Y0dkpGd01oX2FkaDNiVXU5NVVZZWIzM2NDdklOUWJ1VEJOUlNua3RfTHBYQmloNWVYdDktRk1RQXl2S3F0WFNNZEFyVGFHdU5tanc1RFVJVVFvVzg1Y09fckhMM1E?oc=5",
+          "publisher": "데일리한국",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 08:45",
+          "iso_date": "2026-12-24T08:45:56+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-24T14:35:50+09:00",
+      "image": ""
+    },
+    {
       "id": "0bfc104665cf",
       "title": "‘화순~담양 고속도로’ 국책 반영…교통혁신 본격화",
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40ZFh4aTlveENiRDRZNTl6OWI1XzQtYU5SY1o5Q0h0WDlqMGtKTXZWR3JrX2xDQjVyWFhORklBZzZLQ0xjVjBQREhyM21rd0IwcGx6emxNUWNVRkFUejNNMDFweF9HQQ?oc=5",
@@ -4855,6 +5041,22 @@
       "image": ""
     },
     {
+      "id": "09d0ece35394",
+      "title": "고령군, 소하천 공사비 6765만원 과다 계상…2791만원 감액 지연",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBONzYtMV9GLU4yc3pMTlJrT1ZaRWFxTUloTWVlbnRnX3lmdGgxMlNBMjRGRTd4NWlIdXZockEzLUN2X1AwSDU3aE5aZUcwMlM3OFhnWXJrZ2xmWDc2UjFZSkhoWFBLNkVoM1M1RGtFWnfSAXRBVV95cUxNdGJwdjE5RzNxVDdjclZOemVjZVRhSkQyb250Z0tGOFA5d2xCYlNabWU5WGtiQ0lwZnNWNm5EOWxIaDh1Z29yZUNLV1VJcXRUSTZQS1laWlZ1MVgxSFAzem5EV2VPZWlLa3JPSVI5Rndlbm16WQ?oc=5",
+      "publisher": "주간한국",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "[대구경북=주간한국 강신후 기자] 경북 고령군이 경상북도 종합감사에서 소하천 정비공사비 6765만3000원을 과다 계상한 사실이 드러났지만 감사 결과 공개 이후 3개월이 넘도록 이 중 2791만 3000원을 감액하지 않은 것으로 확인됐다.24일 고령군 처분요구사항 이행 현황 자료에 따르면 공사비 과다 계상이 지적된 사업은",
+      "iso_date": "2026-12-24T14:23:17+09:00",
+      "published_at": "2026-12-24 14:23",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [],
+      "image": ""
+    },
+    {
       "id": "4f12f0672c02",
       "title": "[시민기자]대한토목학회 75돌… 창립한 부산서 자축",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMFZmS1FnN1BJZlJWRkY2ejU2c1Y3Tl82WmpPb2xkdGNRTHpDN3hETURHdDgxZUlRa0hvY1prTkIxMWlEZ2V0U3lYeTJaU05aWl9nN3k2cndrWGtHVDBaaGZjOTRndEtJMkdnWklYOWVPQ3RDYjV6M09odWt3b2pIU3VBZjNfS3VWekduZzZpNVRpTlk?oc=5",
@@ -4875,9 +5077,9 @@
       "title": "대방건설, 수익성 개선 발판 삼아 미래 성장 동력 확보…주택·공공사업 경쟁력 강화",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xcHpMZjRwNXl3Smc0STJwdWFNSFdXdWNyNXVnTjc3MXZLV3dTT3RxMEpvdUFwY3ZRNnpzRDRmMWFJbUlDVzlUZkZHZ3R1ZzBhSE00V0k0dm1vVWxKV2tkVWhrbDVQMkNUY1ZxMdIBb0FVX3lxTE5HME5sdWt6bTNuVmtaT3BmWk1PdGNEajl4RjI4eXpLaEZscFRuenNfdlpLMXpERGE1YVlzMmQ4eXhwRVl0eUl6LXBUTDBuWWxuRWFCT1Z2LVNLcjJ5eUxPdGxHQ2RYajU1ZUo0Q01rZw?oc=5",
       "publisher": "금융경제신문",
-      "category_id": "general",
-      "category_name": "토목 종합",
-      "badge_color": "blue",
+      "category_id": "tunnel_geo",
+      "category_name": "터널·지반·안전",
+      "badge_color": "amber",
       "snippet": "[기획] 대방건설, 수익성 개선 발판 삼아 미래 성장 동력 확보…주택·공공사업 경쟁력 강화",
       "iso_date": "2026-12-24T14:15:05+09:00",
       "published_at": "2026-12-24 14:15",
@@ -4951,22 +5153,6 @@
       "image": ""
     },
     {
-      "id": "485ccab38ad8",
-      "title": "두산건설, 철도를 만들고 운영하며 역사와 함께하다",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByYjBvRHR5bkc5b080dndERVQ5aC1QWDB1ZnB0NlMzTkFVSTJaN0JqelBuRzhlZ3BxeGdyTWlZOWhPS1plNUpTR1VIRTRfOHI0MW90bzNjZzNGVDB4RWRzSVRrSVp1c3BIa0xr?oc=5",
-      "publisher": "한국건설신문",
-      "category_id": "general",
-      "category_name": "토목 종합",
-      "badge_color": "blue",
-      "snippet": "올해로 창립 66주년을 맞은 두산건설은 전국을 연결하는 고속도로와 고속철도부터 주요 도시의 대중교통망에 이르기까지 대한민국 인프라 발전의 역사와 함께해 왔다.특히 단순 시공을 넘어 사업의 기획과 제안, 투자, 운영까지 아우르는 사업 수행 역량과 국내 최초의 시공 사례를 만들어 온 기술력은 두산건설의 차별화된 경쟁력으로 꼽",
-      "iso_date": "2026-12-24T13:51:01+09:00",
-      "published_at": "2026-12-24 13:51",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
       "id": "6f2d677f3b99",
       "title": "부두에서 행정실까지 ‘상향식 AI 혁신’ 시동…여수광양항만공사의 실험",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NOFlwX2FFZDltUk03aEJPUWl1V0l3T0tOQWhOUkpNaEFfQWoxWVNyMVVDelZoNGdMb3BQTEZGU1R4dmk4UWFyUHAzT1RiZlpQc3VjY0JiMlBxWnd6VmYwcHloMWNSQ24yQmFNcHZWRVPSAXRBVV95cUxOOElzMjNwMVlJYTExOURaaWhRdllZYS1SZUF5SlgzQ1FUOVBGbjhzRVFGQTB2WTlCaVJyc0M4alEtYU5pbHQ3OGpfVnJQaExTOVJNRWFITUM1U0UtZEpXc09Na2FQaUM1bW5HdzVjUFoxV0ZkLQ?oc=5",
@@ -5008,22 +5194,6 @@
         }
       ],
       "latest_iso_date": "2026-12-24T13:32:17+09:00",
-      "image": ""
-    },
-    {
-      "id": "7405820c3c5b",
-      "title": "[건설사 체력점검 – 태영건설③] 공공공사에 건 승부수, 새 일감은 언제 매출되나",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nMWlWc0oxR2Uwa1MtZ0RoS3Bzd1ZiWHFyNURTcEV0bW1TZjR1dmpVLXM4QXA1TUZ5OExLaVpzTDdDdEFqdTdVbkxMTnNaTm4xcGhpZ0RuVV8?oc=5",
-      "publisher": "뷰어스",
-      "category_id": "general",
-      "category_name": "토목 종합",
-      "badge_color": "blue",
-      "snippet": "태영건설이 도로와 환경시설, 공공주택 등에서 일감을 확보하며 공공부문에 힘을 싣고 있다. 민간 주택사업도 이어가고 있지만 신규 수주에서 공공공사가 차지하는 비중은 과거보다 크게 높아졌다.공공공사 확대가 실적 회복으로 이어지려면 확보한 일감을 계획대로 소화해야 한다. 특히 선급금 없이 공정에 따라 대금을 받는 현장에서는 계",
-      "iso_date": "2026-12-24T13:00:15+09:00",
-      "published_at": "2026-12-24 13:00",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
       "image": ""
     },
     {
@@ -5071,6 +5241,34 @@
       "image": ""
     },
     {
+      "id": "fe8d0b769ce4",
+      "title": "「덕천(화명) 양산간 도로교통체계 개선공사」 대림쌍용강변타운 아파트 앞 지하차도 전면통제",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE00LTZnZEJPWC1nc1F0bkFwbndRblNoZnc5WllkOXktWHh2VFI2dDItZXhJQkhJeDJPOGxVME4tSkFUV0RkY1IxWjJrOTZJMTlRYVE?oc=5",
+      "publisher": "시사우리신문",
+      "category_id": "road_rail",
+      "category_name": "도로·교량·철도",
+      "badge_color": "emerald",
+      "snippet": "[시사우리신문]부산시 건설본부는 「덕천(화명)~양산간 도로교통체계 개선공사」 구간 내 양산방면 교량 램프(Ramp) 설치를 위한 기존 지하차도 통로암거 연장(2.4m) 공사 시행에 따라, 대림쌍용강변타운 아파트 앞 화명생태공원 진출입 지하차도를 양방향 전면 통제한다고 밝혔다.   통제 기간은 오는 12월 28일 오전 10",
+      "iso_date": "2026-12-24T12:15:00+09:00",
+      "published_at": "2026-12-24 12:15",
+      "relative_date": "2일 전",
+      "is_opinion": false,
+      "related_articles": [
+        {
+          "id": "35634e4a44a4",
+          "title": "덕천~양산 도로교통체계 개선공사로 대림쌍용강변타운 앞 지하차도 전면 통제",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQNjcxZ3ZjYXBjOWFrNmRqTGcybzY4bEktS01SWHpBM3JabUpMbzNEUmtESDA2YlpVckdSQl9LNWpNbE9XVEN3X2l4dlhnWU9JYUNxVnVDZXVCdzBHYXo4U1o2V1g2VGs2MGVVZmNzOXJ1QQ?oc=5",
+          "publisher": "웹이코노미",
+          "relative_date": "2일 전",
+          "published_at": "2026-12-24 09:03",
+          "iso_date": "2026-12-24T09:03:51+09:00",
+          "image": ""
+        }
+      ],
+      "latest_iso_date": "2026-12-24T12:15:00+09:00",
+      "image": ""
+    },
+    {
       "id": "1cecb2c52968",
       "title": "경의선 운정~야당 지하화 추진…업무·상업·주거시설 조성 구상",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NVGlTaGZMSzFkRVRaNVNzek5yWF9IdEdBaHM0eEZISGI5eG91dm1mdGpsM2ZqZFlYbFk0dTg4alhDYVVnekZSeFRkWUhNdml5WFM4VGd2aVM2cHBIbmdqbEZaaGF4M25ZTURYSi1fcDM?oc=5",
@@ -5081,22 +5279,6 @@
       "snippet": "[한국철도일보 박지현 기자] 국토교통부가 지난 23일 확정·고시한 '제1차 철도지하화통합개발 종합계획'에 경의선 철도지하화 사업이 신규 추진사업으로 포함됐다.이번 종합계획은 지난 11월 19일 공청회에서 공개된 계획안을 토대로 마련됐으며, '철도지하화 및 철도부지 통합개발에 관한 특별",
       "iso_date": "2026-12-24T11:59:05+09:00",
       "published_at": "2026-12-24 11:59",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "d84cbb1f6921",
-      "title": "연말 HJ중공업 등 토목사업본부장 인사, 서울시립대 출신 약진-매일건설신문",
-      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB3eXNkTF9pdjlscUNtcWx1bzFUeU54SnVuNVAtQ2tidDEyWDJ0RlRuak8xLWxhTGstT2JJ?oc=5",
-      "publisher": "Howl.link",
-      "category_id": "general",
-      "category_name": "토목 종합",
-      "badge_color": "blue",
-      "snippet": "",
-      "iso_date": "2026-12-24T11:50:57+09:00",
-      "published_at": "2026-12-24 11:50",
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
@@ -5367,22 +5549,6 @@
       "image": ""
     },
     {
-      "id": "61c7035b7a2d",
-      "title": "서산, 하천·계곡 불법시설 걷어내 특교세 1억 확보",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0RXFWWkJNUzlEQy16R2RORkZSTV9jdVd1UTJXSm1EYXNHbktkV2h3YmdJWEtYWkxRTVM0UVA2TTA3dmJzVllESEZpLUYzczlqOVRZeVQtNmlBWlFwWW9YclRaOFkyMUF6V3B1cGo0Qnkzdw?oc=5",
-      "publisher": "투데이충남",
-      "category_id": "water_port",
-      "category_name": "수자원·하천·항만",
-      "badge_color": "cyan",
-      "snippet": "[서산] 문현춘 기자 = 서산시가 하천과 계곡을 무단으로 점용한 시설물 439건의 자진 철거를 이끌어내 행정안전부 장관 표창을 받고 특별교부세 1억 원을 확보했다",
-      "iso_date": "2026-12-24T09:43:44+09:00",
-      "published_at": "2026-12-24 09:43",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
       "id": "73f7f2a5f88b",
       "title": "TS·국토부, ‘철도안전관리체계 수시검사 간담회’ 개최",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5uc1dTWTJfa2M3bnBkSWZpRnBROVYwb1pHbHZpWG9LS3BMMVVtbENzREFiVUNkNEpUMmxGZllSeXJJQ1hUY2VYV2k1RHdrejBSbkdhOURmaTJJV01lT1JMNFFVa0pvcFhUWXBZVENHZ0I?oc=5",
@@ -5421,22 +5587,6 @@
       "snippet": "[에너지데일리 조남준 기자 ] 전국 국가하천 안전점검에서 시설 손상과 토사퇴적, 수문 작동불량 등 관리가 필요한 사항 406건이 확인됐다. 기후에너지환경부는 이",
       "iso_date": "2026-12-24T09:38:16+09:00",
       "published_at": "2026-12-24 09:38",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "422d030d81bb",
-      "title": "〈PR 마당〉두산건설, 국가 교통망 구축 앞장",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BWHo3VlJVbW9mV00yRC1iYWFtMk5KSnhXMThFS2FycGNWYXU2NnpDc0F0R2NMOXBmdHNTb0FwbzdFbUxSYnhxVWF5cTI0bHl1UTRtUnJVdVQ4cnVsc3QydXFHZnpQazZLcUHSAW5BVV95cUxPNG1EMmQyQ2c5bzh0U1I1SE5HYWZvME5fNVpZMjNuY0txQUxRUE96VWNTT2ZRc2tLSGJZWUlENzJEa0JKbk9FbkowS2ZpZGJzX2ItOGZxQ2U2ZEhmd0tqZkJZUkN6RU5CZEduR3ZrUQ?oc=5",
-      "publisher": "국토경제",
-      "category_id": "general",
-      "category_name": "토목 종합",
-      "badge_color": "blue",
-      "snippet": "[국토경제신문 박태선 기자]두산건설이 창립 66주년을 맞아 철도와 도로 등 국가 주요 인프라 구축 과정에서 축적한 기술력과 민간투자사업 수행 역량을 바탕으로 토목사업 확대에 나선다. 서울 강남과 경기 남부를 연결하는 신분당선과 서울 남부지역의 동서를 잇는 강남순환도시고속도로는 두산건설의 대표적인 민자사업이다. 개통 15주",
-      "iso_date": "2026-12-24T09:36:45+09:00",
-      "published_at": "2026-12-24 09:36",
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
@@ -5702,24 +5852,12 @@
       "category_id": "road_rail",
       "category_name": "도로·교량·철도",
       "badge_color": "emerald",
-      "snippet": "",
+      "snippet": "화순~담양 고속도로 30.4㎞ 신설, 국지도 60호선 창평~대덕 4차로 확장광역 교통망 확충과 지역 접근성 향상으로 미래 성장 기반 마련",
       "iso_date": "2026-12-23T22:57:31+09:00",
       "published_at": "2026-12-23 22:57",
       "relative_date": "2일 전",
       "is_opinion": false,
-      "related_articles": [
-        {
-          "id": "bcb59edb2fcd",
-          "title": "담양, 고속도로·간선도로 2개 사업 국가계획 반영… 2조2천억 교통망 확충",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1yUjBvam9oT0NvSVQ1SzVnNVFvbmNBT185SmYySW1xdXktM2R2WXcyZmFBTzktZi1mOTR2QVdtS1RHeWtO?oc=5",
-          "publisher": "일등방송",
-          "relative_date": "2일 전",
-          "published_at": "2026-12-23 20:13",
-          "iso_date": "2026-12-23T20:13:00+09:00",
-          "image": ""
-        }
-      ],
-      "latest_iso_date": "2026-12-23T22:57:31+09:00",
+      "related_articles": [],
       "image": ""
     },
     {
@@ -5765,54 +5903,6 @@
       "snippet": "한국교통안전공단(이하 TS)이 현장 중심의 안전관리 중요성을 강조하고, 철도사고 재발 방지를 위해 철도운영기관과 논의의 장을 마련했다.TS는 국토교통부와 함께 23일 서울역 인근에서 ‘2026년 철도안전관리체계 수시검사 간담회’를 개최했다.이날 간담회에는 한국철도공사, 국가철도공단, 서울교통공사 등 철도운영·시설관리기관(",
       "iso_date": "2026-12-23T21:03:54+09:00",
       "published_at": "2026-12-23 21:03",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "2f8eafeb25fe",
-      "title": "부산 강서구, 한국수자원공사 방문… 에코델타시티 주민 애로 해소·교통인프라 확충 건의",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hc2dRbVFaU19pSzROQkR5aFBjR3FWQ3V0djlGbEU2QkFSOExpV0laQUZFaE5LYlFIRnM1bE8wVElOODRteFlXUUdUQk4xUTNXV29WM2Y1Z0dOaThXYnZnN2N0TmtvZ01UbVE?oc=5",
-      "publisher": "경인뉴스통신",
-      "category_id": "water_port",
-      "category_name": "수자원·하천·항만",
-      "badge_color": "cyan",
-      "snippet": "경인뉴스통신 정재용 기자 | 부산 강서구는 22일 한국수자원공사 대전 본사를 방문해 양승조 사장과 면담을 갖고, 부산 에코델타시티(EDC) 조성에 따른 주민 권익 보호와 교통인프라 확충을 위한 주요 현안을 건의했다. 이번 방문은 에코델타시티 개발 과정에서 발생한 원주민들의 애로사항을 해소하고, 입주민 증가에 따른 교통 불",
-      "iso_date": "2026-12-23T20:26:24+09:00",
-      "published_at": "2026-12-23 20:26",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "07795cf18ed0",
-      "title": "울산항만공사, 장애인 복지증진 3300만원",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5maFA2N3NMblNGX3BJSVVyMm5LdlZ2cVdyX1dQZzdIY0ZTc2M0elZMRTc2OXppSmoyQ3JIWjRienYwdlJNUE85d1FUYnVfandNaElsazJNdFlIY3oxSDBlZk9vU3FZRUxzTkVlbld30gFyQVVfeXFMTmZqOUVCdHRiLWlaajJSQlpmdkJzNEpfM1FXdnFNZExKQnpMejNXb3VyNEkwZW5wRWJmdUlpdXFzY3FnMWNndDFSYl9KT1lGNFljMmdBMjhXbi05d25xMFQ1TF8tTTFLVjNrTnB1VUg3ZWZn?oc=5",
-      "publisher": "울산신문",
-      "category_id": "water_port",
-      "category_name": "수자원·하천·항만",
-      "badge_color": "cyan",
-      "snippet": "울산항만공사(사장 직무대행 정우용)는 23일 울산사회복지공동모금회를 방문해 장애인 복지증진을 위한 희망2027나눔캠페인 성금 3,300만원을 전달했다. 이날 전달된 성금은 울산시 시각장애인복지관과 울산시 수어통역센터에 지원돼 시각장애인의 자립과 복지서비스 향상은 물론, 청각·언어장애인",
-      "iso_date": "2026-12-23T20:10:00+09:00",
-      "published_at": "2026-12-23 20:10",
-      "relative_date": "2일 전",
-      "is_opinion": false,
-      "related_articles": [],
-      "image": ""
-    },
-    {
-      "id": "41dcf2a8614a",
-      "title": "인천공항공사, 2026년 동계 성수기 항공안전캠페인 개최",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE94OEdWekZybTJMamtvU1MxMmZNUXhSS0N6Wnp0ZXZCU1hDTW1QYVQ5dUZ3ZXN5cndTeGNGV1hzRWhTUW5FemNLeGdrSmNGMV9nUXNqUUFHMmk5LUNwRnc?oc=5",
-      "publisher": "한국방송뉴스",
-      "category_id": "water_port",
-      "category_name": "수자원·하천·항만",
-      "badge_color": "cyan",
-      "snippet": "[인천/최동민기자] 인천국제공항공사(사장 박남춘)는 22일 연말연시 성수기와 한파에 대비해 항공기 이동지역 내 안전사고를 예방하고 무결점 운항을 확보하기 위해 '2026년 동계 합동 항공안전 캠페인'을 실시했다고 밝혔다. 공사는 매년 성수기마다 항공사, 조업사와 합동 캠페인을 진행하며 협력적 안전 문화를 정착시키기 위해",
-      "iso_date": "2026-12-23T20:03:10+09:00",
-      "published_at": "2026-12-23 20:03",
       "relative_date": "2일 전",
       "is_opinion": false,
       "related_articles": [],
@@ -6119,7 +6209,7 @@
           "title": "양승조 수자원공사 사장, 지천댐 건설 예정지 찾아",
           "link": "http://www.cctimes.kr/news/articleView.html?idxno=943549",
           "publisher": "충청타임즈",
-          "relative_date": "4일 전",
+          "relative_date": "5일 전",
           "published_at": "2026-12-21 20:16",
           "iso_date": "2026-12-21T20:16:00+09:00",
           "image": ""
