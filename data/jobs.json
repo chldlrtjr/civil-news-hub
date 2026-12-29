@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29 14:01",
-  "last_updated_display": "2026년 12월 29일 14:01",
+  "last_updated": "2026-12-29 15:01",
+  "last_updated_display": "2026년 12월 29일 15:01",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 22,
+  "total_count": 23,
   "failed_sources": [],
   "categories": [
     {
@@ -52,6 +52,38 @@
         "서류전형",
         "면접전형",
         "개별면접"
+      ]
+    },
+    {
+      "id": "alio-308441",
+      "source": "잡알리오",
+      "company": "한전KPS(주)",
+      "company_type": "공공기관",
+      "category_id": "public",
+      "category_name": "공기업·공공기관",
+      "title": "한전KPS(주)강원충북전력지사 단기노무원(신청주지점 현장안전관리보조)채용 공고(27년 1차)",
+      "fields": [
+        "건설",
+        "전기.전자",
+        "환경.에너지.안전"
+      ],
+      "career": "신입·경력",
+      "is_intern": false,
+      "intern_type": "",
+      "civil_match": "건설 분야 · 공고문 확인",
+      "location": "충북",
+      "period": "2026.12.29 ~ 2026.12.31",
+      "deadline_date": "2026-12-31",
+      "tags": [
+        "건설 분야 · 공고문 확인",
+        "비정규직",
+        "1명"
+      ],
+      "link": "https://www.kps.co.kr",
+      "summary": "채용예정일 즉시 근무가능한 자",
+      "steps": [
+        "신체검사",
+        "면접전형"
       ]
     },
     {
