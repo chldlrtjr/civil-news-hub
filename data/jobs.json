@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29 13:01",
-  "last_updated_display": "2026년 12월 29일 13:01",
+  "last_updated": "2026-12-29 14:01",
+  "last_updated_display": "2026년 12월 29일 14:01",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 20,
+  "total_count": 22,
   "failed_sources": [],
   "categories": [
     {
@@ -453,6 +453,35 @@
       ]
     },
     {
+      "id": "w24-190525",
+      "source": "고용24 공채속보",
+      "company": "지에스건설",
+      "company_type": "",
+      "category_id": "builder",
+      "category_name": "건설·민간기업",
+      "title": "2026년 정규직 경력사원 채용 (현장안전)",
+      "fields": [
+        "[CSSO] 현장 안전"
+      ],
+      "career": "경력",
+      "is_intern": false,
+      "intern_type": "",
+      "location": "서울",
+      "period": "2026.12.11 ~ 2027.01.10",
+      "deadline_date": "2027-01-10",
+      "tags": [
+        "정규직"
+      ],
+      "link": "https://gsenc.recruiter.co.kr/career/jobs/137222",
+      "summary": "- 전공 : 안전, 건축, 토목 공학 등 관련 전공자 (4년제 학사 이상) - 산업안전보건법에 따른 법적 선임 자격 (기사 이상 / 건설안전기사, 산업안전기사) - 안전관리자 수행 경력 7년 이상",
+      "steps": [
+        "서류전형",
+        "인·적성검사",
+        "면접전형",
+        "최종합격"
+      ]
+    },
+    {
       "id": "alio-308354",
       "source": "잡알리오",
       "company": "한국환경공단",
@@ -485,6 +514,36 @@
         "서류전형",
         "2차 전형",
         "면접전형"
+      ]
+    },
+    {
+      "id": "w24-190492",
+      "source": "고용24 공채속보",
+      "company": "포항산업과학연구원",
+      "company_type": "",
+      "category_id": "public",
+      "category_name": "공기업·공공기관",
+      "title": "2026년 하반기 수시 연구직 채용",
+      "fields": [
+        "부산물 활용 시멘트 및 콘크리트 소재 자원화 기술"
+      ],
+      "career": "신입·경력",
+      "is_intern": false,
+      "intern_type": "",
+      "location": "경북",
+      "period": "2026.12.14 ~ 2027.01.18",
+      "deadline_date": "2027-01-18",
+      "tags": [
+        "정규직"
+      ],
+      "link": "https://recruit.posco.com/h22a01-front/H22A1001.html?id=758004",
+      "summary": "- 관련전공 : 건축공학, 토목공학(시멘트 및 콘크리트) - 학력 : 석사, 박사",
+      "steps": [
+        "서류 접수",
+        "1차 면접(전공 면접)",
+        "영어 스피킹 테스트",
+        "2차 면접(임원 면접)",
+        "최종합격자 발표"
       ]
     },
     {
