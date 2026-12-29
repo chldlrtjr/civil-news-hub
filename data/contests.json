@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29 12:01:28",
-  "last_updated_display": "12월 29일 12:01",
-  "total_count": 45,
-  "featured_count": 45,
+  "last_updated": "2026-12-29 13:01:38",
+  "last_updated_display": "12월 29일 13:01",
+  "total_count": 46,
+  "featured_count": 46,
   "categories": [
     "ALL",
     "토목",
@@ -809,6 +809,35 @@
       "link": "https://bdai.co.kr/lectures/contest/18/",
       "image": "",
       "is_active": true,
+      "dday_info": {
+        "text": "D-12",
+        "days": 12,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "contestkorea-202612250001",
+      "source_name": "콘테스트코리아",
+      "title": "2027 제6회 전국 장애·非장애 대학(원)생 창업경진대회",
+      "organizer": "한경국립대학교, 충북대학교, 부산대학교",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "start_date": "2026-12-11",
+      "period": "2026.12.11 ~ 01.10 마감",
+      "deadline_date": "2027-01-10",
+      "deadline_time": "23:59",
+      "fields": [],
+      "description": "한경국립대학교, 충북대학교, 부산대학교 주최",
+      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031410001&str_no=202612250001",
+      "image": "",
+      "is_active": true,
+      "source": "contestkorea_idea",
+      "track": "idea",
       "dday_info": {
         "text": "D-12",
         "days": 12,
