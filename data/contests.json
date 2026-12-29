@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29 09:01:39",
-  "last_updated_display": "12월 29일 09:01",
-  "total_count": 44,
-  "featured_count": 44,
+  "last_updated": "2026-12-29 10:01:30",
+  "last_updated_display": "12월 29일 10:01",
+  "total_count": 45,
+  "featured_count": 45,
   "categories": [
     "ALL",
     "토목",
@@ -202,6 +202,35 @@
       "prize_total": "다양한 혜택",
       "homepage": "https://www.roboost.gg/winterjam/",
       "result_date": "2027-01-27",
+      "track": "it",
+      "dday_info": {
+        "text": "D-2",
+        "days": 2,
+        "is_urgent": true,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "contestkorea-202612280001",
+      "source_name": "콘테스트코리아",
+      "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+      "organizer": "국립경국대학교",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "start_date": "2026-12-28",
+      "period": "2026.12.28 ~ 12.31 마감",
+      "deadline_date": "2026-12-31",
+      "deadline_time": "23:59",
+      "fields": [],
+      "description": "국립경국대학교 주최",
+      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001",
+      "image": "",
+      "is_active": true,
+      "source": "contestkorea_it",
       "track": "it",
       "dday_info": {
         "text": "D-2",
