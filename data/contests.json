@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-29 22:01:34",
-  "last_updated_display": "12월 29일 22:01",
-  "total_count": 46,
-  "featured_count": 46,
+  "last_updated": "2026-12-29 23:01:41",
+  "last_updated_display": "12월 29일 23:01",
+  "total_count": 47,
+  "featured_count": 47,
   "categories": [
     "ALL",
     "토목",
@@ -510,6 +510,41 @@
       "link": "https://hackon.kr/e/629ff289",
       "image": "",
       "is_active": true,
+      "dday_info": {
+        "text": "D-6",
+        "days": 6,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-113103",
+      "source": "wevity_idea",
+      "source_name": "위비티",
+      "title": "2026 AI X Solution 로컬창업 IR경진대회",
+      "organizer": "국립공주대학교 앵커사업단",
+      "category": "아이디어·AI",
+      "badge_color": "amber",
+      "prize": "",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.23 ~ 01.04 마감",
+      "deadline_date": "2027-01-04",
+      "deadline_time": "23:59",
+      "fields": [
+        "취업/창업"
+      ],
+      "description": "국립공주대학교 앵커사업단 주최 · 분야: 취업/창업",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=88&gbn=view&ix=113103",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-23",
+      "prize_total": "1천만원이하",
+      "prize_first": "50만원",
+      "homepage": "https://www.kongju.ac.kr/KNU/16909/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGS05VJTJGMjEzMiUyRjQzNzEwNCUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
+      "track": "idea",
       "dday_info": {
         "text": "D-6",
         "days": 6,
