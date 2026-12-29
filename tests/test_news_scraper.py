@@ -328,6 +328,12 @@ class FailureHandlingTest(unittest.TestCase):
                 scraper.scrape_civil_news()
             replace.assert_not_called()
 
+    def test_api_hub_request_stays_within_2027_limits(self):
+        with mock.patch.object(scraper.urllib.request, "urlopen", side_effect=OSError) as urlopen:
+            scraper.fetch_naver_news_for_term("교량", "id", "secret")
+        url = urlopen.call_args[0][0].full_url
+        self.assertIn("&display=20&sort=sim", url)
+
     def test_api_hub_failure_falls_back_to_direct_and_is_reported(self):
         now = rfc822(datetime.now(KST))
         direct = [{"title": "국도 77호선 교량 착공", "link": "https://e.com/n1", "originallink": "https://e.com/n1",

@@ -237,18 +237,19 @@ def extract_naver_publisher(link, originallink, title):
 
     return "네이버뉴스"
 
-def fetch_naver_news_for_term(term, client_id, client_secret, display=15):
+def fetch_naver_news_for_term(term, client_id, client_secret, display=20):
     """
     네이버 뉴스 검색 API 수집 (요청 실패 시 None)
     - 2026년 검색 API가 개발자센터(openapi.naver.com)에서 네이버 클라우드 NAVER API HUB로 이관됨
       → 키는 NCP 콘솔 > NAVER API HUB > Application의 인증 정보 (개발자센터 키는 사용 불가)
     - API HUB는 한시적 무료, 유료 전환 시 사전 공지 예정
+    - 2027-01-25 16시부터 display 20 초과·sort=date는 오류, 하루 5,000건·초당 20건 한도
     """
     if not client_id or not client_secret:
         return []
 
     encoded_q = urllib.parse.quote(term)
-    url = f"https://naverapihub.apigw.ntruss.com/search/v1/news?query={encoded_q}&display={display}&sort=date"
+    url = f"https://naverapihub.apigw.ntruss.com/search/v1/news?query={encoded_q}&display={display}&sort=sim"
 
     req = urllib.request.Request(
         url,
@@ -526,7 +527,7 @@ def scrape_civil_news():
             # 2. 네이버 뉴스 수집 (API 키가 있으면 API HUB, 없거나 실패하면 직접 웹 스크래핑)
             naver_items = None
             if has_naver_api:
-                naver_items = fetch_naver_news_for_term(term, naver_client_id, naver_client_secret, display=15)
+                naver_items = fetch_naver_news_for_term(term, naver_client_id, naver_client_secret)
                 request_stats["네이버 API HUB"][0 if naver_items is not None else 1] += 1
             if naver_items is None:
                 naver_items = scrape_naver_news_direct(term, max_items=10, now_kst=datetime.now(kst))
