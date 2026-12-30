@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30 16:01",
-  "last_updated_display": "2026년 12월 30일 16:01",
+  "last_updated": "2026-12-30 17:02",
+  "last_updated_display": "2026년 12월 30일 17:02",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 27,
+  "total_count": 28,
   "failed_sources": [],
   "categories": [
     {
@@ -678,6 +678,37 @@
         "서류전형",
         "2차 전형",
         "면접전형"
+      ]
+    },
+    {
+      "id": "alio-308510",
+      "source": "잡알리오",
+      "company": "한국환경보전원",
+      "company_type": "공공기관",
+      "category_id": "public",
+      "category_name": "공기업·공공기관",
+      "title": "한국환경보전원 광역울타리관리팀 기간제 직원 채용 공고",
+      "fields": [
+        "환경.에너지.안전"
+      ],
+      "career": "신입·경력",
+      "is_intern": false,
+      "intern_type": "",
+      "civil_match": "토목 명시",
+      "location": "서울, 대구, 대전",
+      "period": "2026.12.30 ~ 2027.01.13",
+      "deadline_date": "2027-01-13",
+      "tags": [
+        "토목 명시",
+        "비정규직",
+        "6명"
+      ],
+      "link": "https://www.keci.or.kr/common/bbs/selectBbs.do?bbs_code=A1003&bbs_seq=8895&sch_sort_col=&sch_sort=&sch_type=&row_per_page=&sch_text=&currentPage=1",
+      "summary": "- 「국가공무원법」 제33조 각 호에 해당되지 않는 자",
+      "steps": [
+        "서류전형",
+        "면접전형",
+        "역량면접"
       ]
     },
     {
