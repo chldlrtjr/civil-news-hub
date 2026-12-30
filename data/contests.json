@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-30 10:01:39",
-  "last_updated_display": "12월 30일 10:01",
+  "last_updated": "2026-12-30 11:01:51",
+  "last_updated_display": "12월 30일 11:01",
   "total_count": 46,
   "featured_count": 46,
   "categories": [
@@ -75,35 +75,6 @@
       "dday_info": {
         "text": "오늘마감",
         "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "campus-220380",
-      "source": "campus",
-      "source_name": "교내공지",
-      "title": "2026학년도 J-ABLE 활용 학습 수기 공모전",
-      "organizer": "교육혁신본부 교육혁신부",
-      "category": "전북대",
-      "badge_color": "teal",
-      "prize": "총 상금 280만원 (최우수상 30만원 등 20명)",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.27 ~ 12.31 (23:59 마감)",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "result_date": "2027-01-15",
-      "description": "J-ABLE 프로그램에 참여한 계기와 과정, AI 맞춤형 보완 학습을 활용한 방법, 참여 전후의 변화를 수기로 써서 LMS 레포트로 제출",
-      "link": "https://www.jbnu.ac.kr/web/Board/220380/detailView.do",
-      "is_active": true,
-      "image": "https://www.jbnu.ac.kr/common/file.do?file=5VWGtgZFlrU8GU01RXC+Y8Ps8Ynycjtvg/STGzsnrDabogArox7F3zTHPRWuKQj7",
-      "image_bytes": 209316,
-      "track": "campus",
-      "dday_info": {
-        "text": "D-1",
-        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -723,8 +694,8 @@
       "organizer": "교육혁신본부 교육혁신부",
       "category": "전북대",
       "badge_color": "teal",
-      "prize": "우수상 4명 각 200,000원 (800,000원), 장려상 12명 각 100,000원 (1,200,000원), 총 상금 2,000,000원 및 증서(교육혁신본부장상)",
-      "target": "학부 재학생 (초과학기 재학생, 휴학생, 대학원생 제외)",
+      "prize": "",
+      "target": "",
       "status": "접수중",
       "status_color": "emerald",
       "period": "2026.12.30 ~ 01.08 (23:59 마감)",
@@ -873,6 +844,36 @@
       "dday_info": {
         "text": "D-12",
         "days": 12,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "campus-221629",
+      "source": "campus",
+      "source_name": "교내공지",
+      "title": "2026학년도 J-ABLE 활용 학습 수기 공모전 운영 안내(접수기간: ~ 2027. 1. 13.(수))",
+      "organizer": "교육혁신본부 교육혁신부",
+      "category": "전북대",
+      "badge_color": "teal",
+      "prize": "총 상금 280만원 (최우수상 30만원 등 20명)",
+      "target": "",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.30 ~ 01.13 (23:59 마감)",
+      "deadline_date": "2027-01-13",
+      "deadline_time": "23:59",
+      "result_date": "2027-01-15",
+      "result_label": "",
+      "description": "2026학년도 J-ABLE 활용 학습 수기 공모전 운영 안내(접수기간: ~ 2027. 1. 13.(수))",
+      "link": "https://www.jbnu.ac.kr/web/Board/221629/detailView.do",
+      "image": "https://www.jbnu.ac.kr/common/file.do?file=Ud7mAmzcIVWhEvnRvvJbP6baA4PyKAEMZ1fT/LBv91CAs+MhdZOdeWdAzuV0LPjy",
+      "is_active": true,
+      "image_bytes": 209223,
+      "track": "campus",
+      "dday_info": {
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
