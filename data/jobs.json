@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30 13:01",
-  "last_updated_display": "2026년 12월 30일 13:01",
+  "last_updated": "2026-12-30 14:01",
+  "last_updated_display": "2026년 12월 30일 14:01",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 26,
+  "total_count": 27,
   "failed_sources": [],
   "categories": [
     {
@@ -207,6 +207,37 @@
       "steps": [
         "1차 서류전형",
         "2차 면접전형"
+      ]
+    },
+    {
+      "id": "w24-190668",
+      "source": "고용24 공채속보",
+      "company": "지에스이피에스",
+      "company_type": "",
+      "category_id": "builder",
+      "category_name": "건설·민간기업",
+      "title": "'27년 상반기 경력 수시채용",
+      "fields": [
+        "발전소 시설물 관리"
+      ],
+      "career": "경력",
+      "is_intern": false,
+      "intern_type": "",
+      "location": "서울, 충남, 서울,충남",
+      "period": "2026.12.23 ~ 2027.01.05",
+      "deadline_date": "2027-01-05",
+      "tags": [
+        "정규직"
+      ],
+      "link": "https://gseps.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=276126",
+      "summary": "- 토목시설물 시설관리 관련 실무 경력 4년 이상 - 시설물 현장점검 및 점검 결과에 따른 보수·보강 업무 경험 - 점검 결과와 보수 이력을 문서화하고 유관부서 및 협력업체와 작업을 조율할 수 있는 역량",
+      "steps": [
+        "서류전형",
+        "인성검사(온라인)",
+        "1차면접",
+        "2차면접",
+        "채용검진/신원조회",
+        "최종합격"
       ]
     },
     {
