@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-30 17:02:00",
-  "last_updated_display": "12월 30일 17:02",
-  "total_count": 46,
-  "featured_count": 46,
+  "last_updated": "2026-12-30 18:01:43",
+  "last_updated_display": "12월 30일 18:01",
+  "total_count": 47,
+  "featured_count": 47,
   "categories": [
     "ALL",
     "토목",
@@ -380,6 +380,40 @@
       "link": "https://event-us.kr/no1startrun/event/143187",
       "image": "",
       "is_active": true,
+      "dday_info": {
+        "text": "D-4",
+        "days": 4,
+        "is_urgent": false,
+        "is_closed": false
+      }
+    },
+    {
+      "id": "wevity-113157",
+      "source": "wevity_it",
+      "source_name": "위비티",
+      "title": "2027년 인문사회·예체능 AI 아이디어 경진대회",
+      "organizer": "국립창원대학교 DRIVE 부트캠프사업단",
+      "category": "컴퓨터공학",
+      "badge_color": "blue",
+      "prize": "",
+      "target": "대학생",
+      "status": "접수중",
+      "status_color": "emerald",
+      "period": "2026.12.28 ~ 01.03 마감",
+      "deadline_date": "2027-01-03",
+      "deadline_time": "23:59",
+      "fields": [
+        "기획/아이디어"
+      ],
+      "description": "국립창원대학교 DRIVE 부트캠프사업단 주최 · 분야: 기획/아이디어",
+      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=113157",
+      "image": "",
+      "is_active": true,
+      "deadline_source": "wevity_detail",
+      "start_date": "2026-12-28",
+      "prize_total": "다양한 혜택",
+      "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113157",
+      "track": "it",
       "dday_info": {
         "text": "D-4",
         "days": 4,
