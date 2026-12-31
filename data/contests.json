@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-31 20:01:59",
-  "last_updated_display": "12월 31일 20:01",
+  "last_updated": "2026-12-31 21:01:41",
+  "last_updated_display": "12월 31일 21:01",
   "total_count": 45,
   "featured_count": 45,
   "categories": [
@@ -1072,7 +1072,7 @@
       "category": "컴퓨터공학",
       "badge_color": "blue",
       "prize": "",
-      "target": "",
+      "target": "대학생, 기타",
       "status": "접수중",
       "status_color": "emerald",
       "period": "2026.12.17 ~ 01.22 마감",
@@ -1088,6 +1088,9 @@
       "link": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro",
       "image": "",
       "is_active": true,
+      "prize_total": "1천만원이하",
+      "prize_first": "500만원",
+      "homepage": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0",
       "dday_info": {
         "text": "D-22",
         "days": 22,
