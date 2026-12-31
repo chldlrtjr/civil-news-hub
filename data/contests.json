@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31 23:02:09",
-  "last_updated_display": "12월 31일 23:02",
-  "total_count": 45,
-  "featured_count": 45,
+  "last_updated": "2027-01-01 00:02:09",
+  "last_updated_display": "01월 01일 00:02",
+  "total_count": 39,
+  "featured_count": 39,
   "categories": [
     "ALL",
     "토목",
@@ -12,206 +12,6 @@
     "아이디어·AI"
   ],
   "contests": [
-    {
-      "id": "devevent-4e28da74e8",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "코드트리 양떼 목장 (4주 코테 습관 만들기)",
-      "organizer": "코드트리",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.09.01 ~ 12.31 마감",
-      "start_date": "2026-09-01",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "fields": [
-        "온라인",
-        "대회"
-      ],
-      "description": "코드트리 주최 · 온라인, 무료, 대회",
-      "link": "https://www.codetree.ai/ko/sheep-sheep-sheep",
-      "image": "",
-      "is_active": true,
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-113113",
-      "source": "wevity_it",
-      "source_name": "위비티",
-      "title": "스마트플레이 로블록스 윈터 잼 (로블록스 게임 개발 공모전)",
-      "organizer": "스마트플레이",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "일반인, 대학생, 청소년",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.18 ~ 12.31 (23:59 마감)",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "fields": [
-        "게임/소프트웨어"
-      ],
-      "description": "스마트플레이 주최 · 분야: 게임/소프트웨어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&ix=113113",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-18",
-      "prize_total": "다양한 혜택",
-      "homepage": "https://www.roboost.gg/winterjam/",
-      "result_date": "2027-01-27",
-      "track": "it",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "contestkorea-202612280001",
-      "source_name": "콘테스트코리아",
-      "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
-      "organizer": "국립경국대학교",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "",
-      "status": "접수중",
-      "status_color": "emerald",
-      "start_date": "2026-12-28",
-      "period": "2026.12.28 ~ 12.31 마감",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "fields": [],
-      "description": "국립경국대학교 주최",
-      "link": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612280001",
-      "image": "",
-      "is_active": true,
-      "source": "contestkorea_it",
-      "track": "it",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112988",
-      "source": "wevity_idea",
-      "source_name": "위비티",
-      "title": "한전KPS Interesting KPS - 윤리·인권 아이디어 공모전",
-      "organizer": "한전KPS",
-      "category": "아이디어·AI",
-      "badge_color": "amber",
-      "prize": "",
-      "target": "제한없음",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.14 ~ 12.31 마감",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "fields": [
-        "기획/아이디어"
-      ],
-      "description": "한전KPS 주최 · 분야: 기획/아이디어",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&ix=112988",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-12-14",
-      "prize_total": "1천만원이하",
-      "prize_first": "30만원",
-      "homepage": "https://www.kps.co.kr/web/Board/49414/detailView.do?pageIndex=1&menu=2467",
-      "track": "idea",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-111800",
-      "source": "wevity_idea",
-      "source_name": "위비티",
-      "title": "2026 AI 플레이 콘텐츠 제작 공모전",
-      "organizer": "중앙대학교",
-      "category": "아이디어·AI",
-      "badge_color": "amber",
-      "prize": "",
-      "target": "중앙대학교 K-MOOC 강좌를 이수한 누구나",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.10.20 ~ 12.31 마감",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "fields": [
-        "웹/모바일/IT"
-      ],
-      "description": "중앙대학교 주최 · 분야: 웹/모바일/IT",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&ix=111800",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-10-20",
-      "prize_total": "1천만원이하",
-      "prize_first": "30만원",
-      "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=111800",
-      "track": "idea",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
-    {
-      "id": "wevity-112585",
-      "source": "wevity_idea",
-      "source_name": "위비티",
-      "title": "[인사혁신처] 우리가 쓰는 국민추천제 첫 문장 - 국민추천제 홍보 문구 공모",
-      "organizer": "인사혁신처",
-      "category": "아이디어·AI",
-      "badge_color": "amber",
-      "prize": "",
-      "target": "제한없음",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.11.30 ~ 12.31 마감",
-      "deadline_date": "2026-12-31",
-      "deadline_time": "23:59",
-      "fields": [
-        "네이밍/슬로건"
-      ],
-      "description": "인사혁신처 주최 · 분야: 네이밍/슬로건",
-      "link": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&ix=112585",
-      "image": "",
-      "is_active": true,
-      "deadline_source": "wevity_detail",
-      "start_date": "2026-11-30",
-      "prize_total": "다양한 혜택",
-      "homepage": "https://www.mpm.go.kr/mpm/comm/noti/newsNoitice/?boardId=bbs_0000000000000020&mode=view&cntId=1931&category=&pageIdx=",
-      "track": "idea",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "devevent-830244f698",
       "source": "devevent",
@@ -244,8 +44,8 @@
       "homepage": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
       "result_date": "2027-01-11",
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -277,8 +77,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -311,8 +111,8 @@
       "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113157",
       "track": "it",
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -344,9 +144,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -377,9 +177,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -412,9 +212,9 @@
       "homepage": "https://www.kongju.ac.kr/KNU/16909/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGS05VJTJGMjEzMiUyRjQzNzEwNCUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
       "track": "idea",
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -447,8 +247,8 @@
       "homepage": "https://www.kpr.co.kr/praward/",
       "track": "idea",
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -478,8 +278,8 @@
       "image_bytes": 252081,
       "track": "campus",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -511,8 +311,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -544,8 +344,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -577,8 +377,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-7",
-        "days": 7,
+        "text": "D-6",
+        "days": 6,
         "is_urgent": false,
         "is_closed": false
       }
@@ -609,8 +409,8 @@
       "prize_total": "3천만원~1천만원",
       "homepage": "https://inclusive-startup.ai.studio",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       },
@@ -640,8 +440,8 @@
       "image_bytes": 1818091,
       "track": "campus",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -676,8 +476,8 @@
       "prize_first": "1,000만원",
       "homepage": "https://challenge.deepx.ai",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -711,8 +511,8 @@
       "homepage": "https://blog.naver.com/buyeoblog/224517465447",
       "track": "idea",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -745,8 +545,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-10",
-        "days": 10,
+        "text": "D-9",
+        "days": 9,
         "is_urgent": false,
         "is_closed": false
       }
@@ -774,8 +574,8 @@
       "source": "contestkorea_idea",
       "track": "idea",
       "dday_info": {
-        "text": "D-10",
-        "days": 10,
+        "text": "D-9",
+        "days": 9,
         "is_urgent": false,
         "is_closed": false
       }
@@ -807,8 +607,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -821,14 +621,14 @@
       "organizer": "교육혁신본부 교육혁신부",
       "category": "전북대",
       "badge_color": "teal",
-      "prize": "총 상금 280만원 (최우수상 30만원 등 20명)",
+      "prize": "",
       "target": "",
       "status": "접수중",
       "status_color": "emerald",
       "period": "2026.12.30 ~ 01.13 (23:59 마감)",
       "deadline_date": "2027-01-13",
       "deadline_time": "23:59",
-      "result_date": "2027-01-15",
+      "result_date": "",
       "result_label": "",
       "description": "2026학년도 J-ABLE 활용 학습 수기 공모전 운영 안내(접수기간: ~ 2027. 1. 13.(수))",
       "link": "https://www.jbnu.ac.kr/web/Board/221629/detailView.do",
@@ -837,8 +637,8 @@
       "image_bytes": 209223,
       "track": "campus",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -868,8 +668,8 @@
       "image_bytes": 2165177,
       "track": "campus",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -901,8 +701,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -932,8 +732,8 @@
       "image_bytes": 264719,
       "track": "campus",
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -961,8 +761,8 @@
       "source": "contestkorea",
       "track": "civil",
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -996,8 +796,8 @@
       "homepage": "https://sangjufestival.com/",
       "track": "idea",
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1025,8 +825,8 @@
       "source": "contestkorea_idea",
       "track": "idea",
       "dday_info": {
-        "text": "D-15",
-        "days": 15,
+        "text": "D-14",
+        "days": 14,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1056,8 +856,8 @@
       "image_bytes": 1318841,
       "track": "campus",
       "dday_info": {
-        "text": "D-18",
-        "days": 18,
+        "text": "D-17",
+        "days": 17,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1092,8 +892,8 @@
       "prize_first": "500만원",
       "homepage": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0",
       "dday_info": {
-        "text": "D-22",
-        "days": 22,
+        "text": "D-21",
+        "days": 21,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1125,8 +925,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-23",
-        "days": 23,
+        "text": "D-22",
+        "days": 22,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1158,8 +958,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-26",
-        "days": 26,
+        "text": "D-25",
+        "days": 25,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1191,8 +991,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1224,8 +1024,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1257,8 +1057,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1290,8 +1090,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1323,8 +1123,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-31",
-        "days": 31,
+        "text": "D-30",
+        "days": 30,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1356,8 +1156,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-31",
-        "days": 31,
+        "text": "D-30",
+        "days": 30,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1386,8 +1186,8 @@
       "image_bytes": 790481,
       "track": "campus",
       "dday_info": {
-        "text": "D-38",
-        "days": 38,
+        "text": "D-37",
+        "days": 37,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1422,8 +1222,8 @@
       "prize_first": "2,000만원",
       "homepage": "https://contest.com2us.com/gamecontest/guide",
       "dday_info": {
-        "text": "D-56",
-        "days": 56,
+        "text": "D-55",
+        "days": 55,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1457,8 +1257,8 @@
       "homepage": "https://slssp.co.kr/contest",
       "track": "idea",
       "dday_info": {
-        "text": "D-56",
-        "days": 56,
+        "text": "D-55",
+        "days": 55,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1485,8 +1285,8 @@
       "image_bytes": 778906,
       "track": "campus",
       "dday_info": {
-        "text": "D-59",
-        "days": 59,
+        "text": "D-58",
+        "days": 58,
         "is_urgent": false,
         "is_closed": false
       }

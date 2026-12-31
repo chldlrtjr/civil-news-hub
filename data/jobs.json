@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-31 23:02",
-  "last_updated_display": "2026년 12월 31일 23:02",
+  "last_updated": "2027-01-01 00:02",
+  "last_updated_display": "2027년 01월 01일 00:02",
   "source": "잡알리오(공공기관 채용정보) · 고용24 공채속보 Open API · 기관 공식 채용 페이지",
-  "total_count": 32,
+  "total_count": 29,
   "failed_sources": [],
   "categories": [
     {
@@ -23,99 +23,6 @@
     }
   ],
   "jobs": [
-    {
-      "id": "alio-308441",
-      "source": "잡알리오",
-      "company": "한전KPS(주)",
-      "company_type": "공공기관",
-      "category_id": "public",
-      "category_name": "공기업·공공기관",
-      "title": "한전KPS(주)강원충북전력지사 단기노무원(신청주지점 현장안전관리보조)채용 공고(27년 1차)",
-      "fields": [
-        "건설",
-        "전기.전자",
-        "환경.에너지.안전"
-      ],
-      "career": "신입·경력",
-      "is_intern": false,
-      "intern_type": "",
-      "civil_match": "건설 분야 · 공고문 확인",
-      "location": "충북",
-      "period": "2026.12.29 ~ 2026.12.31",
-      "deadline_date": "2026-12-31",
-      "tags": [
-        "건설 분야 · 공고문 확인",
-        "비정규직",
-        "1명"
-      ],
-      "link": "https://www.kps.co.kr",
-      "summary": "채용예정일 즉시 근무가능한 자",
-      "steps": [
-        "신체검사",
-        "면접전형"
-      ]
-    },
-    {
-      "id": "alio-308421",
-      "source": "잡알리오",
-      "company": "주택관리공단(주)",
-      "company_type": "공공기관",
-      "category_id": "public",
-      "category_name": "공기업·공공기관",
-      "title": "채용형 인턴 채용공고(주택관리공단 경남지사)",
-      "fields": [
-        "건설",
-        "기계",
-        "전기.전자",
-        "환경.에너지.안전"
-      ],
-      "career": "인턴",
-      "is_intern": true,
-      "intern_type": "채용형",
-      "civil_match": "건설 분야 · 공고문 확인",
-      "location": "경남",
-      "period": "2026.12.24 ~ 2026.12.31",
-      "deadline_date": "2026-12-31",
-      "tags": [
-        "채용형 인턴",
-        "건설 분야 · 공고문 확인",
-        "2명"
-      ],
-      "link": "https://job.alio.go.kr/recruitview.do?idx=308421",
-      "summary": "○ 응시자격 · 학력, 어학, 성별, 연령 : 제한없음 · 병역 : ?병역법? 제76조에서 정한 병역의무 불이행 사실이 없는 자 * 단, 최종 합격자 발표일까지 전역예정자로서 전형절차에 응시 가능자 지원 가능 · 기타 : 공단 직원채용 결격사유에 해당되지 않는 자",
-      "steps": [
-        "1차 서류전형",
-        "2차 면접전형"
-      ]
-    },
-    {
-      "id": "w24-190238",
-      "source": "고용24 공채속보",
-      "company": "에이치에스화성",
-      "company_type": "중견기업",
-      "category_id": "builder",
-      "category_name": "건설·민간기업",
-      "title": "경력직 현장별 채용(건축, 토목, 전기, 회계)",
-      "fields": [
-        "[건축] 시공 外"
-      ],
-      "career": "경력",
-      "is_intern": false,
-      "intern_type": "",
-      "location": "경기",
-      "period": "2026.12.04 ~ 2026.12.31",
-      "deadline_date": "2026-12-31",
-      "tags": [
-        "중견기업"
-      ],
-      "link": "https://www.hwasung.com/index.php/p/recruit/rec_list/?hcode=005.003.002&act=read&id=665",
-      "summary": "[건축] - 시공 / 공무 / 품질 / 시공·공무·토목·품질·기계·안전 / 현장대리인 [토목] - 시공 / 공무 [전기] - 시공 [회계] - 현장 관리(회계) ※ 모집분야별 상세 내용은 채용 홈페이지 참조하시기 바랍니다.",
-      "steps": [
-        "지원서 접수(당사 홈페이지)",
-        "실무면접",
-        "최종합격"
-      ]
-    },
     {
       "id": "w24-190193",
       "source": "고용24 공채속보",
