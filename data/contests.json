@@ -1,8 +1,8 @@
 {
-  "last_updated": "2027-01-02 23:01:38",
-  "last_updated_display": "01월 02일 23:01",
-  "total_count": 39,
-  "featured_count": 39,
+  "last_updated": "2027-01-03 00:02:13",
+  "last_updated_display": "01월 03일 00:02",
+  "total_count": 38,
+  "featured_count": 38,
   "categories": [
     "ALL",
     "토목",
@@ -12,44 +12,6 @@
     "아이디어·AI"
   ],
   "contests": [
-    {
-      "id": "devevent-830244f698",
-      "source": "devevent",
-      "source_name": "데브이벤트",
-      "track": "it",
-      "title": "2026 천안시 AI 기본사회를 위한 아이디어 경진대회",
-      "organizer": "한국기술교육대학교 앵커사업단",
-      "category": "컴퓨터공학",
-      "badge_color": "blue",
-      "prize": "",
-      "target": "대학생",
-      "status": "접수중",
-      "status_color": "emerald",
-      "period": "2026.12.08 ~ 01.02 마감",
-      "start_date": "2026-12-08",
-      "deadline_date": "2027-01-02",
-      "deadline_time": "23:59",
-      "fields": [
-        "온라인",
-        "오프라인",
-        "대회",
-        "AI"
-      ],
-      "description": "한국기술교육대학교 앵커사업단 주최 · 온라인, 오프라인, 무료, 대회, AI",
-      "link": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
-      "image": "",
-      "is_active": true,
-      "prize_total": "1천만원이하",
-      "prize_first": "150만원",
-      "homepage": "https://walla.my/v/tl4z1eDix3EfJ11qyOrR",
-      "result_date": "2027-01-11",
-      "dday_info": {
-        "text": "오늘마감",
-        "days": 0,
-        "is_urgent": true,
-        "is_closed": false
-      }
-    },
     {
       "id": "devevent-1047473706",
       "source": "devevent",
@@ -77,8 +39,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -111,8 +73,8 @@
       "homepage": "https://www.wevity.com/?c=find&s=1&gbn=view&gp=1&ix=113157",
       "track": "it",
       "dday_info": {
-        "text": "D-1",
-        "days": 1,
+        "text": "오늘마감",
+        "days": 0,
         "is_urgent": true,
         "is_closed": false
       }
@@ -144,8 +106,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -177,8 +139,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -212,8 +174,8 @@
       "homepage": "https://www.kongju.ac.kr/KNU/16909/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGS05VJTJGMjEzMiUyRjQzNzEwNCUyRmFydGNsVmlldy5kbyUzRg%3D%3D",
       "track": "idea",
       "dday_info": {
-        "text": "D-2",
-        "days": 2,
+        "text": "D-1",
+        "days": 1,
         "is_urgent": true,
         "is_closed": false
       }
@@ -247,8 +209,8 @@
       "homepage": "https://www.kpr.co.kr/praward/",
       "track": "idea",
       "dday_info": {
-        "text": "D-3",
-        "days": 3,
+        "text": "D-2",
+        "days": 2,
         "is_urgent": true,
         "is_closed": false
       }
@@ -278,9 +240,9 @@
       "image_bytes": 252081,
       "track": "campus",
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -311,9 +273,9 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-4",
-        "days": 4,
-        "is_urgent": false,
+        "text": "D-3",
+        "days": 3,
+        "is_urgent": true,
         "is_closed": false
       }
     },
@@ -344,8 +306,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -377,8 +339,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-5",
-        "days": 5,
+        "text": "D-4",
+        "days": 4,
         "is_urgent": false,
         "is_closed": false
       }
@@ -409,8 +371,8 @@
       "prize_total": "3천만원~1천만원",
       "homepage": "https://inclusive-startup.ai.studio",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       },
@@ -440,8 +402,8 @@
       "image_bytes": 1818091,
       "track": "campus",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -476,8 +438,8 @@
       "prize_first": "1,000만원",
       "homepage": "https://challenge.deepx.ai",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -511,8 +473,8 @@
       "homepage": "https://blog.naver.com/buyeoblog/224517465447",
       "track": "idea",
       "dday_info": {
-        "text": "D-6",
-        "days": 6,
+        "text": "D-5",
+        "days": 5,
         "is_urgent": false,
         "is_closed": false
       }
@@ -545,8 +507,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -574,8 +536,8 @@
       "source": "contestkorea_idea",
       "track": "idea",
       "dday_info": {
-        "text": "D-8",
-        "days": 8,
+        "text": "D-7",
+        "days": 7,
         "is_urgent": false,
         "is_closed": false
       }
@@ -607,8 +569,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-9",
-        "days": 9,
+        "text": "D-8",
+        "days": 8,
         "is_urgent": false,
         "is_closed": false
       }
@@ -637,8 +599,8 @@
       "image_bytes": 209223,
       "track": "campus",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -668,8 +630,8 @@
       "image_bytes": 2165177,
       "track": "campus",
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -701,8 +663,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-11",
-        "days": 11,
+        "text": "D-10",
+        "days": 10,
         "is_urgent": false,
         "is_closed": false
       }
@@ -732,8 +694,8 @@
       "image_bytes": 264719,
       "track": "campus",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -761,8 +723,8 @@
       "source": "contestkorea",
       "track": "civil",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -796,8 +758,8 @@
       "homepage": "https://sangjufestival.com/",
       "track": "idea",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -825,8 +787,8 @@
       "source": "contestkorea_idea",
       "track": "idea",
       "dday_info": {
-        "text": "D-13",
-        "days": 13,
+        "text": "D-12",
+        "days": 12,
         "is_urgent": false,
         "is_closed": false
       }
@@ -856,8 +818,8 @@
       "image_bytes": 1318841,
       "track": "campus",
       "dday_info": {
-        "text": "D-16",
-        "days": 16,
+        "text": "D-15",
+        "days": 15,
         "is_urgent": false,
         "is_closed": false
       }
@@ -892,8 +854,8 @@
       "prize_first": "500만원",
       "homepage": "https://openapi.kiwoom.com/m/hackathon/hackathonIntro?dummyVal=0",
       "dday_info": {
-        "text": "D-20",
-        "days": 20,
+        "text": "D-19",
+        "days": 19,
         "is_urgent": false,
         "is_closed": false
       }
@@ -925,8 +887,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-21",
-        "days": 21,
+        "text": "D-20",
+        "days": 20,
         "is_urgent": false,
         "is_closed": false
       }
@@ -958,8 +920,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-24",
-        "days": 24,
+        "text": "D-23",
+        "days": 23,
         "is_urgent": false,
         "is_closed": false
       }
@@ -991,8 +953,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-27",
-        "days": 27,
+        "text": "D-26",
+        "days": 26,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1024,8 +986,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-27",
-        "days": 27,
+        "text": "D-26",
+        "days": 26,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1057,8 +1019,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-27",
-        "days": 27,
+        "text": "D-26",
+        "days": 26,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1090,8 +1052,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-27",
-        "days": 27,
+        "text": "D-26",
+        "days": 26,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1123,8 +1085,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1156,8 +1118,8 @@
       "image": "",
       "is_active": true,
       "dday_info": {
-        "text": "D-29",
-        "days": 29,
+        "text": "D-28",
+        "days": 28,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1186,8 +1148,8 @@
       "image_bytes": 790481,
       "track": "campus",
       "dday_info": {
-        "text": "D-36",
-        "days": 36,
+        "text": "D-35",
+        "days": 35,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1222,8 +1184,8 @@
       "prize_first": "2,000만원",
       "homepage": "https://contest.com2us.com/gamecontest/guide",
       "dday_info": {
-        "text": "D-54",
-        "days": 54,
+        "text": "D-53",
+        "days": 53,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1257,8 +1219,8 @@
       "homepage": "https://slssp.co.kr/contest",
       "track": "idea",
       "dday_info": {
-        "text": "D-54",
-        "days": 54,
+        "text": "D-53",
+        "days": 53,
         "is_urgent": false,
         "is_closed": false
       }
@@ -1285,8 +1247,8 @@
       "image_bytes": 778906,
       "track": "campus",
       "dday_info": {
-        "text": "D-57",
-        "days": 57,
+        "text": "D-56",
+        "days": 56,
         "is_urgent": false,
         "is_closed": false
       }
